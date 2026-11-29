@@ -4484,6 +4484,33 @@
   "us": false
  },
  {
+  "a": "TV-L E13; appointments of 18 months to three years, extendable",
+  "added": "2026-11-29",
+  "c": "Group postdoc",
+  "checked": "2026-11-29",
+  "d": "2027-01-31",
+  "dt": "Application deadline Jan 31, 2027 (Quantiki listing); the ad stays open until the positions are filled",
+  "e": "Three postdocs in the quantum information theory group of Jens Eisert in Berlin, on topics including quantum error correction, benchmarking and quantum learning, and quantum algorithms. Open to researchers who hold or are close to completing a PhD in physics, mathematics, computer science or a related field; no citizenship limits stated.",
+  "f": "Freie Universität Berlin, Dahlem Center for Complex Quantum Systems (Eisert group)",
+  "fields": [
+   "qp"
+  ],
+  "id": "fu-berlin-eisert-quantum-computing-postdocs",
+  "n": "Freie Universität Berlin: Three postdoctoral research positions in quantum computing (Eisert group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-fu-berlin-eisert-qc-postdocs",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://quantiki.org/position/three-postdoctoral-research-positions-quantum-computing",
+  "unv": "Seen only on the Quantiki listing; no separate university vacancy notice found. Applications go by email as stated in the ad.",
+  "us": false
+ },
+ {
   "a": "Varies by country/award",
   "added": "2026-09-28",
   "c": "Sabbatical",
