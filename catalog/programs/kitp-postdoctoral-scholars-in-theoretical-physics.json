@@ -12,9 +12,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "d": null,
- "dt": "Last deadline Nov 15, 2026 (for primary consideration; positions start Sep 1, 2027); the next cycle is not posted yet.",
+ "dt": "Primary consideration was Nov 15, 2026 (positions start Sep 1, 2027); later applications are considered as long as openings exist",
  "e": "Theoretical physicists (condensed matter and quantum included).",
  "f": "Kavli Institute for Theoretical Physics, UCSB",
  "fields": [
@@ -33,11 +33,11 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "watch",
+ "s": "rolling",
  "stages": [
   "pd"
  ],
  "u": "https://www.kitp.ucsb.edu/about-us/careers/postdoctoral-scholars-in-theoretical-physics",
- "unv": "The KITP page does not say whether applications after Nov 15, 2026 are still considered.",
+ "unv": "The AJO posting (#32412, read Nov 30, 2026) lists no application deadline and says later applications are considered only as long as openings exist.",
  "us": false
 }

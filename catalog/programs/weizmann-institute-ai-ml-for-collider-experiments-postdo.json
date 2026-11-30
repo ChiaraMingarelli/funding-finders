@@ -5,9 +5,9 @@
   "yale"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-09",
- "d": "2026-11-29",
- "dt": "Nov 29, 2026 (INSPIRE listing); review began immediately and continues until filled",
+ "checked": "2026-11-30",
+ "d": null,
+ "dt": "Review began immediately and continues until the position is filled (INSPIRE listing deadline was Nov 29, 2026)",
  "e": "Machine learning for collider experiments. Requires a PhD in physics or CS, ML experience and PyTorch.",
  "f": "Weizmann Institute of Science; PI Eilam Gross",
  "fields": [
@@ -18,12 +18,12 @@
  "n": "Weizmann Institute: AI/ML for collider experiments postdoc",
  "nom": false,
  "pt": "group",
- "s": "open",
+ "s": "rolling",
  "src": "inspire:3158953",
  "stages": [
   "pd"
  ],
  "u": "https://www.weizmann.ac.il/particle/gross/",
- "unv": "The ad is on INSPIRE only (still open with a Nov 29, 2026 deadline on Nov 23, 2026); the group page rejected automated requests on Nov 9 and Nov 23 and returned HTTP 503 on Nov 16, 2026.",
+ "unv": "The ad is on INSPIRE only; INSPIRE marked it closed at its Nov 29, 2026 deadline field, but the ad says review continues until the position is filled, and the group's Join Us page still said postdoc positions are available on Nov 30, 2026.",
  "us": false
 }

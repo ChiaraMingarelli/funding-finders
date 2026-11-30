@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Federal grant",
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "d": null,
- "dt": "Last deadline Sep 9, 2026 (RFA-RM-27-001); the next call is not posted yet",
+ "dt": "Last deadline Sep 9, 2026 (RFA-RM-27-001). Forecast on grants.gov as RFA-RM-28-001: posting expected about Mar 15, 2027, applications due about Sep 9, 2027 (estimated dates)",
  "e": "Any career stage; single PI who commits more than 51% effort in years 1–3. The project must be a substantially new direction, and foreign organizations are ineligible.",
  "f": "NIH Common Fund",
  "fields": [
@@ -18,6 +18,12 @@
  ],
  "id": "nih-director-s-pioneer-award-dp1",
  "n": "NIH Director's Pioneer Award (DP1)",
+ "nofo": [
+  {
+   "opp": "RFA-RM-28-001",
+   "u": "https://simpler.grants.gov/opportunity/cd1b1428-b2f0-445c-a54f-abeb4a9e9fbd"
+  }
+ ],
  "nom": false,
  "s": "watch",
  "stages": [
@@ -25,5 +31,6 @@
   "tt"
  ],
  "u": "https://commonfund.nih.gov/pioneer",
+ "unv": "Dates are grants.gov forecast estimates; the Common Fund Pioneer page shows no new call yet.",
  "us": false
 }

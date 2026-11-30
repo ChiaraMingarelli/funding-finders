@@ -5,9 +5,9 @@
   "ng"
  ],
  "c": "Faculty job",
- "checked": "2026-10-12",
- "d": null,
- "dt": "Review begins Nov 16, 2026; open until filled",
+ "checked": "2026-11-30",
+ "d": "2026-12-10",
+ "dt": "Review began Nov 16, 2026, rolling until filled; the Interfolio posting closes Dec 10, 2026",
  "e": "Astronomical instrumentation, preferably using McDonald Observatory/GMT. Start as early as Aug 2027.",
  "f": "Dept. of Astronomy, University of Texas at Austin",
  "fields": [
@@ -18,12 +18,12 @@
  "nfit": "Medium",
  "nom": false,
  "region": "US",
- "s": "rolling",
+ "s": "open",
  "src": "aas:2d1b76f2",
  "stages": [
   "fj"
  ],
  "u": "https://apply.interfolio.com/193003",
- "unv": "Not re-verified on Nov 9, Nov 16 or Nov 23, 2026: the AAS Job Register blocks automated access (403) and the Interfolio page needs JavaScript; a web-search summary of the AAS ad gives the Nov 16, 2026 review date with rolling consideration afterwards.",
+ "unv": "Read on Nov 30, 2026 from the data the Interfolio page loads (its posting record); it lists an end date of Dec 10, 2026, after which Interfolio stops taking applications.",
  "us": false
 }

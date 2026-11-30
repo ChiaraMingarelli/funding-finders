@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-11-23",
- "d": null,
- "dt": "Applications received by Nov 1, 2026 (11:59 pm) got full consideration, with letters due Nov 8; later applications are considered until all positions are filled",
+ "checked": "2026-11-30",
+ "d": "2026-11-30",
+ "dt": "Applications received by Nov 1, 2026 got full consideration (letters due Nov 8); later applications are considered until all positions are filled, but AJO accepts no new applications after Nov 30, 2026, 11:59 pm",
  "e": "PhD before the Sep 2027 start.",
  "f": "CIERA / KICP",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "rolling",
+ "s": "open",
  "stages": [
   "pd"
  ],

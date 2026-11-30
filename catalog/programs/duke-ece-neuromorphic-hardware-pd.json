@@ -5,9 +5,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-23",
- "d": null,
- "dt": "No deadline listed; posting listed until Nov 30, 2026",
+ "checked": "2026-11-30",
+ "d": "2026-11-30",
+ "dt": "Last day to apply Nov 30, 2026, 11:59 pm (AJO); no new applications after that",
  "e": "Circuit- and system-level design, tapeout and testing of energy-efficient spiking-neural-network hardware (analog/mixed-signal CMOS neurons and synapses). PhD in EE/CE/microelectronics.",
  "f": "Duke University, Department of Electrical and Computer Engineering",
  "fields": [
@@ -18,7 +18,7 @@
  "n": "Duke ECE: Postdoc in Neuromorphic Computing Hardware",
  "nom": false,
  "pt": "group",
- "s": "rolling",
+ "s": "open",
  "src": "ajo:32862",
  "stages": [
   "pd"

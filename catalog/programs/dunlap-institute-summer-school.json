@@ -3,13 +3,14 @@
  "added": "2026-10-01",
  "aud": [
   "ng",
-  "ast"
+  "ast",
+  "radar"
  ],
  "c": "Training",
- "checked": "2026-11-23",
- "d": null,
- "dt": "2026 school ran Jul 20–24, 2026 (deadline Feb 6, 2026); 2027 not yet announced",
- "e": "For students who have completed at least 3rd-year undergrad or are early graduate students. The 2026 topic was optical astronomy, and topics rotate (past editions covered radio), so check whether the 2027 topic is useful for PTA students.",
+ "checked": "2026-11-30",
+ "d": "2027-01-29",
+ "dt": "2027 school Aug 9-13, 2027 (radio astronomy); application and travel subsidy deadline Jan 29, 2027; applications not yet open",
+ "e": "For students who have completed at least 3rd-year undergrad or are early graduate students. The 2027 school is an introduction to radio astronomy and instrumentation, including building a small radio telescope.",
  "f": "Dunlap Institute, University of Toronto",
  "fields": [
   "astro",
@@ -17,16 +18,16 @@
  ],
  "id": "dunlap-institute-summer-school",
  "n": "Dunlap Institute Summer School",
- "nfit": "Medium",
+ "nfit": "High",
  "nom": false,
  "region": "Canada",
- "s": "watch",
+ "s": "open",
  "src": "other:dunlap",
  "stages": [
   "ug",
   "gr"
  ],
  "u": "https://www.dunlap.utoronto.ca/training/summer‐school/",
- "unv": "2027 topic/dates unknown",
+ "unv": "The page says applications will open soon; the application form was not yet linked on Nov 30, 2026.",
  "us": false
 }
