@@ -1,0 +1,38 @@
+{
+ "a": "GPU cloud credits, Token Factory tokens and Tavily search credits; amount set per proposal",
+ "added": "2026-11-30",
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ap",
+  "ast"
+ ],
+ "c": "Compute",
+ "checked": "2026-11-30",
+ "d": null,
+ "dt": "Rolling: applications open year-round; proposals received by the last day of a month are reviewed the next month, with decisions by the end of that month",
+ "e": "Free GPU cloud time for academic projects that use GPUs for AI, machine learning, data analytics or HPC. Graduate students, postdocs and faculty at accredited academic institutions, and researchers at non-profit research organizations, may apply; one applicant per project, and recipients must acknowledge Nebius support publicly.",
+ "f": "Nebius",
+ "fields": [
+  "ds",
+  "all"
+ ],
+ "id": "nebius-research-grants",
+ "n": "Nebius Research Grants (GPU cloud credits)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "other",
+ "region": "International",
+ "s": "rolling",
+ "src": "other:nebius-research-grants",
+ "stages": [
+  "tt",
+  "ten",
+  "pd",
+  "gr"
+ ],
+ "u": "https://nebius.com/nebius-research-grants",
+ "unv": "The program page states no fixed credit amount and no country limits; the separate grant-priorities page was not read.",
+ "us": false
+}

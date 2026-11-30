@@ -1,0 +1,40 @@
+{
+ "a": "Not stated in the summary; see the B.9 call text on NSPIRES",
+ "added": "2026-11-30",
+ "asub": [
+  "star",
+  "inst"
+ ],
+ "aud": [
+  "yale",
+  "ast"
+ ],
+ "c": "Federal grant",
+ "checked": "2026-11-30",
+ "d": "2027-01-22",
+ "dt": "Required Step-1 proposals due Jan 22, 2027; Step-2 proposals due Jun 25, 2027, only from Step-1 submitters (ROSES-25 Amendment 83)",
+ "e": "Funds heliophysics science and science-enabling investigations on SmallSats (including CubeSats) and hosted payloads such as ISS-attached payloads, plus technology development for heliophysics questions; this year it adds a special topic on characterizing small space debris and dusty plasmas in low Earth orbit. Binding two-step submission with dual-anonymous review; NASA generally funds only US institutions, and non-US groups may take part without exchange of funds.",
+ "f": "NASA Science Mission Directorate, Heliophysics Division",
+ "fields": [
+  "astro",
+  "inst"
+ ],
+ "id": "nasa-roses25-b9-heliophysics-hfort",
+ "n": "NASA ROSES-2025 B.9 Heliophysics Flight Opportunities in Research and Technology (H-FORT)",
+ "nofo": [
+  {
+   "opp": "NNH25ZDA001N-HFORT",
+   "u": "https://simpler.grants.gov/opportunity/60fe4fa5-044f-4616-9d80-7fa7be4d954b"
+  }
+ ],
+ "nom": false,
+ "s": "open",
+ "src": "grants:NNH25ZDA001N-HFORT",
+ "stages": [
+  "tt",
+  "ten"
+ ],
+ "u": "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-83-new-opportunity-b-9-heliophysics-flight-opportunities-in-research-and-technology/",
+ "unv": "The B.9 call text PDF on NSPIRES did not download, so award size and number of awards are not given.",
+ "us": false
+}

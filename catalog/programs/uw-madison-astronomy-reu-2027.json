@@ -1,0 +1,30 @@
+{
+ "a": "$7,800 stipend and food allowance, plus travel to and from Madison and housing",
+ "added": "2026-11-30",
+ "aud": [
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-11-30",
+ "d": "2027-02-10",
+ "dt": "Applications received by Feb 10, 2027 get full consideration; first offers about Mar 1, 2027",
+ "e": "NSF-funded 10-week astronomy research program in Madison, June 1 to August 7, 2027, with projects in cosmology, X-ray and neutrino astrophysics, neutron stars, white dwarfs and black holes, stars, star formation, galaxies, the ISM, astrochemistry and exoplanets. US citizens or permanent residents only.",
+ "f": "University of Wisconsin-Madison, Department of Astronomy (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "uw-madison-astronomy-reu-2027",
+ "n": "UW-Madison Astronomy REU (Summer 2027)",
+ "nfit": "High",
+ "region": "US",
+ "s": "open",
+ "src": "other:uw-madison-astro-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.astro.wisc.edu/undergraduate-program/uw-madison-reu-program/",
+ "unv": "Applications go through either the UW-Madison SROP portal or NSF ETAP; the page did not say whether the portal is already accepting 2027 applications.",
+ "us": true
+}

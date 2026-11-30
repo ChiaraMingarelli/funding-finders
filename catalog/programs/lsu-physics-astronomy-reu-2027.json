@@ -1,0 +1,31 @@
+{
+ "a": "$7,000 stipend, university housing at no direct cost, up to $900 travel",
+ "added": "2026-11-30",
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ap",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-11-30",
+ "d": "2027-02-01",
+ "dt": "Complete applications (via NSF ETAP) due Feb 1, 2027; no late applications; first offers about Mar 1",
+ "e": "10-week summer research program, May 24 to July 31, 2027, with mentors in astronomy, high-energy astrophysics, gravitation and LIGO, nuclear, condensed matter, AMO and quantum optics, and medical physics; includes a field trip to LIGO Livingston. US citizens or permanent residents only (NSF funding).",
+ "f": "Louisiana State University, Department of Physics and Astronomy (NSF/DoD ASSURE REU site)",
+ "fields": [
+  "all"
+ ],
+ "id": "lsu-physics-astronomy-reu-2027",
+ "n": "LSU Physics and Astronomy REU (Summer 2027)",
+ "nfit": "High",
+ "region": "US",
+ "s": "open",
+ "src": "other:lsu-physics-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.lsu.edu/physics/undergraduate/research-experience.php",
+ "us": true
+}
