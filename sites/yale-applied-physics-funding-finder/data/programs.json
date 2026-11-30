@@ -7425,6 +7425,30 @@
   "us": true
  },
  {
+  "a": "$7,000 stipend, university housing at no direct cost, up to $900 travel",
+  "added": "2026-11-30",
+  "c": "Summer program",
+  "checked": "2026-11-30",
+  "d": "2027-02-01",
+  "dt": "Complete applications (via NSF ETAP) due Feb 1, 2027; no late applications; first offers about Mar 1",
+  "e": "10-week summer research program, May 24 to July 31, 2027, with mentors in astronomy, high-energy astrophysics, gravitation and LIGO, nuclear, condensed matter, AMO and quantum optics, and medical physics; includes a field trip to LIGO Livingston. US citizens or permanent residents only (NSF funding).",
+  "f": "Louisiana State University, Department of Physics and Astronomy (NSF/DoD ASSURE REU site)",
+  "fields": [
+   "all"
+  ],
+  "id": "lsu-physics-astronomy-reu-2027",
+  "n": "LSU Physics and Astronomy REU (Summer 2027)",
+  "nfit": "High",
+  "region": "US",
+  "s": "open",
+  "src": "other:lsu-physics-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.lsu.edu/physics/undergraduate/research-experience.php",
+  "us": true
+ },
+ {
   "a": "2 years, extendable; salary not stated",
   "added": "2026-11-11",
   "c": "Group postdoc",
@@ -8360,6 +8384,37 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32555",
+  "us": false
+ },
+ {
+  "a": "GPU cloud credits, Token Factory tokens and Tavily search credits; amount set per proposal",
+  "added": "2026-11-30",
+  "c": "Compute",
+  "checked": "2026-11-30",
+  "d": null,
+  "dt": "Rolling: applications open year-round; proposals received by the last day of a month are reviewed the next month, with decisions by the end of that month",
+  "e": "Free GPU cloud time for academic projects that use GPUs for AI, machine learning, data analytics or HPC. Graduate students, postdocs and faculty at accredited academic institutions, and researchers at non-profit research organizations, may apply; one applicant per project, and recipients must acknowledge Nebius support publicly.",
+  "f": "Nebius",
+  "fields": [
+   "ds",
+   "all"
+  ],
+  "id": "nebius-research-grants",
+  "n": "Nebius Research Grants (GPU cloud credits)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:nebius-research-grants",
+  "stages": [
+   "tt",
+   "ten",
+   "pd",
+   "gr"
+  ],
+  "u": "https://nebius.com/nebius-research-grants",
+  "unv": "The program page states no fixed credit amount and no country limits; the separate grant-priorities page was not read.",
   "us": false
  },
  {
@@ -13036,6 +13091,31 @@
   }
  },
  {
+  "a": "$7,000 for the 10-week program",
+  "added": "2026-11-30",
+  "c": "Summer program",
+  "checked": "2026-11-30",
+  "d": null,
+  "dt": "Application opens Dec 7, 2026 on NSF ETAP; the page gives the deadline as Jan 29 without a year",
+  "e": "NSF-funded 10-week summer research program, May 25 to July 30, 2027, for ten students, with mentors in astronomy and astrophysics, cosmology, particle, nuclear and plasma physics, optics, condensed matter and quantum information. US citizens or permanent residents only.",
+  "f": "University of Rochester, Department of Physics and Astronomy (NSF REU site)",
+  "fields": [
+   "all"
+  ],
+  "id": "rochester-physics-astronomy-reu-2027",
+  "n": "University of Rochester Physics and Astronomy REU (Summer 2027)",
+  "nfit": "Low",
+  "region": "US",
+  "s": "open",
+  "src": "other:rochester-pas-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.pas.rochester.edu/undergraduate/reu/index.html",
+  "unv": "The page states the deadline as \"January 29th\" without a year, so no date is set here. Some details on the page may still be from summer 2026.",
+  "us": true
+ },
+ {
   "a": "$63,968 minimum",
   "added": "2026-11-11",
   "c": "Group postdoc",
@@ -15595,6 +15675,32 @@
   ],
   "u": "https://quantum.umich.edu/call-for-application-2026/",
   "unv": "The official page blocked automated access (HTTP 403, \"Just a moment\" check) on Oct 12, Oct 21, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23 and Nov 30, 2026; a web search summary of quantum.umich.edu on Nov 30 still said the next cycle opens early 2027.",
+  "us": false
+ },
+ {
+  "a": "PLN 210,000 gross per year; 12 months, extendable up to 36 months",
+  "added": "2026-11-30",
+  "c": "Group postdoc",
+  "checked": "2026-11-30",
+  "d": "2026-12-20",
+  "dt": "Application deadline Dec 20, 2026; start Feb 1, 2027",
+  "e": "Theory postdoc on dynamical entanglement in multipartite and open quantum systems (entanglement criteria and witnesses, resource theories, non-Markovian dynamics, numerical simulation). PhD in physics, mathematical physics, mathematics or a related field awarded no more than 12 years before employment, plus the NCN mobility rule (PhD from another institution or a 9-month research stay abroad). No citizenship limit stated.",
+  "f": "Nicolaus Copernicus University in Toruń (Giovanni Scala, NCN SONATA 21 project DyResQ)",
+  "fields": [
+   "qp"
+  ],
+  "id": "umk-torun-scala-quantum-info-postdoc",
+  "n": "Nicolaus Copernicus University (Toruń): Postdoc in quantum information and open quantum systems (DyResQ, Scala group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-umk-scala-dyresq",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.umk.pl/en/jobs/?task=offer&action=one&id=5014",
   "us": false
  },
  {

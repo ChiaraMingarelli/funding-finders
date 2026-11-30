@@ -792,6 +792,26 @@
   ]
  },
  {
+  "id": "aspire-amsterdam-summer-program-2027",
+  "n": "ASPIRE 2027: Astrophysics Summer Program for International Research Education (Amsterdam)",
+  "f": "Anton Pannekoek Institute for Astronomy, University of Amsterdam",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2026-12-18",
+  "dt": "Application deadline Dec 18, 2026",
+  "a": "Fully funded: all expenses covered by the program",
+  "e": "Six-week on-site research summer school in Amsterdam, June 28 to August 6, 2027, with mentored projects in exoplanets, massive star explosions, transients, black holes, neutron stars, star and planet formation and high-energy astrophysics. Open to students currently in or recently finished with an MSc programme, from any country.",
+  "u": "https://aspire.science.uva.nl/",
+  "unv": "The page addresses MSc students only; it does not say whether PhD students or undergraduates may apply.",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "astrocent-warsaw-theory-postdocs-2027",
   "n": "Astrocent (Polish Academy of Sciences, Warsaw): Postdocs in Theoretical Particle Physics, Cosmology and Astroparticle Physics",
   "f": "Astrocent Institute, Polish Academy of Sciences",
@@ -2542,6 +2562,28 @@
   ]
  },
  {
+  "id": "csem-unige-einstein-telescope-laser-phd-2027",
+  "n": "CSEM Neuchâtel / University of Geneva: PhD on ultra-stable 1550 nm lasers for the Einstein Telescope",
+  "f": "CSEM SA (Instrumentation unit, Neuchâtel) with the University of Geneva",
+  "c": "Graduate program",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "Application deadline Dec 15, 2026, 23:59 CET (per the LISA Consortium post); start early 2027",
+  "a": "Four-year PhD position employed by CSEM; salary not stated",
+  "e": "Experimental PhD developing frequency- and intensity-noise suppression for 1550 nm lasers for the Einstein Telescope low-frequency interferometer; the student is employed at CSEM and enrolled in the University of Geneva PhD programme. Master's degree in physics, photonics, electrical or quantum engineering or a related field, with laser or optics lab experience; no citizenship limit stated.",
+  "u": "https://www.csem.ch/en/jobs/198219/",
+  "unv": "The CSEM job page states no closing date; the Dec 15, 2026 deadline comes from the LISA Consortium positions post (Nov 23, 2026). Salary not stated.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "csu-ece-integrated-photonics-optoelectronics-postdoc",
   "n": "Colorado State University: Postdoctoral Fellow, Integrated Photonics and Optoelectronic Systems",
   "f": "Colorado State University, Department of Electrical and Computer Engineering (ECSyD Laboratory)",
@@ -3054,6 +3096,29 @@
   "nfit": "High",
   "checked": "2026-11-30",
   "added": "2026-10-28",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "elte-budapest-gw-extragalactic-postdoc-2027",
+  "n": "Eötvös Loránd University (Budapest): Postdoc in gravitational-wave and extragalactic astrophysics",
+  "f": "Eötvös Loránd University, Institute of Physics and Astronomy, Extragalactic Astrophysics Research Group (Zsolt Frei)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2026-12-31",
+  "dt": "Three reference letters due Dec 31, 2026; online interviews of shortlisted candidates in January 2027; start Mar 1 to Sep 1, 2027",
+  "a": "Two years with a possible third; salary competitive, amount not stated",
+  "e": "Postdoc in the group's LIGO Scientific Collaboration and Rubin LSST programmes (GW data analysis, compact binary populations, host galaxies and the GLADE+ catalogue, counterparts, GW cosmology, LSST transients and large-scale structure), with substantial independent research time and no teaching. PhD in astronomy, physics or a related field by the start date; apply by email to Prof. Zsolt Frei. No citizenship limit stated.",
+  "u": "https://wiki.ligo.org/LAAC/JobPostings",
+  "unv": "No host web page found; details from the LIGO LAAC job-postings page (posted Nov 30, 2026). The ad gives Dec 31, 2026 for reference letters and does not state a separate deadline for the application itself.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
   "stages": [
    "pd"
   ]
@@ -8252,6 +8317,28 @@
   "d": null
  },
  {
+  "id": "ifae-gravnet-hfgw-theory-phd-2027",
+  "n": "IFAE Barcelona: ERC-funded PhD positions in theory for high-frequency gravitational-wave searches in cavities (GravNet)",
+  "f": "Institut de Física d'Altes Energies (IFAE), Theory Division (Diego Blas)",
+  "c": "Training",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Full consideration for applications sent before Jan 15, 2027; start spring to fall 2027",
+  "a": "Funded four-year PhD contract (ERC Synergy Grant GravNet); salary not stated",
+  "e": "One to two PhD positions modelling detector response, sensitivity and network strategy for high-frequency gravitational-wave searches with electromagnetic cavities and quantum sensing, enrolled in the UAB physics PhD program. Requires a master's degree in physics or equivalent; no citizenship limits stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33211",
+  "unv": "Salary amount not stated in the posting.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "ifae-gravnet-hfgw-theory-postdoc",
   "n": "IFAE Barcelona: ERC GravNet Postdoc in High-Frequency Gravitational-Wave Theory",
   "f": "IFAE (ERC Synergy Grant GravNet)",
@@ -8362,6 +8449,28 @@
   "added": "2026-11-05",
   "stages": [
    "pd"
+  ]
+ },
+ {
+  "id": "igfae-accellens-cosmology-phd-2027",
+  "n": "IGFAE (Santiago de Compostela): PhD positions in Cosmology (ERC ACCELLENS)",
+  "f": "IGFAE, University of Santiago de Compostela (Antón Baleato Lizancos)",
+  "c": "Training",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "Apply by Dec 15, 2026 for full consideration; late applications may be considered until all positions are filled; start Sep 1, 2027",
+  "a": "Funded four-year PhD contracts (ERC Starting Grant ACCELLENS); salary not stated",
+  "e": "Several PhD positions developing theory and data-analysis tools to test inflation and the dark sector with CMB lensing and galaxy surveys, with possible membership in Simons Observatory and/or DESI. Requires a master's degree in astronomy, astrophysics, physics or a related field by the start; no citizenship limits stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33140",
+  "unv": "Salary amount not stated in the posting.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "gr"
   ]
  },
  {
@@ -10686,6 +10795,26 @@
   "d": null
  },
  {
+  "id": "lsu-physics-astronomy-reu-2027",
+  "n": "LSU Physics and Astronomy REU (Summer 2027)",
+  "f": "Louisiana State University, Department of Physics and Astronomy (NSF/DoD ASSURE REU site)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "Complete applications (via NSF ETAP) due Feb 1, 2027; no late applications; first offers about Mar 1",
+  "a": "$7,000 stipend, university housing at no direct cost, up to $900 travel",
+  "e": "10-week summer research program, May 24 to July 31, 2027, with mentors in astronomy, high-energy astrophysics, gravitation and LIGO, nuclear, condensed matter, AMO and quantum optics, and medical physics; includes a field trip to LIGO Livingston. US citizens or permanent residents only (NSF funding).",
+  "u": "https://www.lsu.edu/physics/undergraduate/research-experience.php",
+  "us": true,
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "ug"
+  ]
+ },
+ {
   "id": "lsu-schrade-cmt-altermagnetism-postdoc",
   "n": "Louisiana State University: Postdoctoral Researcher, Theoretical Condensed Matter Physics (Schrade group)",
   "f": "LSU Department of Physics & Astronomy",
@@ -11746,6 +11875,28 @@
   ]
  },
  {
+  "id": "nbia-theoretical-gw-astrophysics-phd-2027",
+  "n": "Niels Bohr International Academy: PhD Fellowships in Theoretical and Gravitational-Wave Astrophysics (Pessah and Chael groups)",
+  "f": "Niels Bohr International Academy, Niels Bohr Institute, University of Copenhagen",
+  "c": "Training",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "Expressions of interest by Dec 15, 2026; later ones may also be considered; start fall 2027",
+  "a": "Three-year funded PhD fellowship with salary, pension, travel funding and HPC access; amount not stated",
+  "e": "Three-year PhD fellowships on compact-binary environments in AGN disks and gravitational-wave astrophysics (Martin Pessah) or near-horizon black-hole astrophysics and EHT/BHEX imaging (Andrew Chael). Requires an MSc in astrophysics, physics or a related field by the start; no citizenship limits stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33213",
+  "unv": "Salary amount not stated in the posting.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "ncbj-warsaw-gpd-qcd-postdoc-2027",
   "n": "NCBJ Warsaw: Postdoc in QCD, Generalised Parton Distributions",
   "f": "National Centre for Nuclear Research (NCBJ), Theoretical Physics Division (Pawel Sznajder)",
@@ -11856,6 +12007,30 @@
   "stages": [
    "pd"
   ]
+ },
+ {
+  "id": "nebius-research-grants",
+  "n": "Nebius Research Grants (GPU cloud credits)",
+  "f": "Nebius",
+  "c": "Compute",
+  "s": "rolling",
+  "dt": "Rolling: applications open year-round; proposals received by the last day of a month are reviewed the next month, with decisions by the end of that month",
+  "a": "GPU cloud credits, Token Factory tokens and Tavily search credits; amount set per proposal",
+  "e": "Free GPU cloud time for academic projects that use GPUs for AI, machine learning, data analytics or HPC. Graduate students, postdocs and faculty at accredited academic institutions, and researchers at non-profit research organizations, may apply; one applicant per project, and recipients must acknowledge Nebius support publicly.",
+  "u": "https://nebius.com/nebius-research-grants",
+  "unv": "The program page states no fixed credit amount and no country limits; the separate grant-priorities page was not read.",
+  "us": false,
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "pd",
+   "gr"
+  ],
+  "d": null
  },
  {
   "id": "nicpb-tallinn-phd-bsm-colliders-gw",
@@ -13998,6 +14173,27 @@
   "stages": [
    "ug"
   ]
+ },
+ {
+  "id": "rochester-physics-astronomy-reu-2027",
+  "n": "University of Rochester Physics and Astronomy REU (Summer 2027)",
+  "f": "University of Rochester, Department of Physics and Astronomy (NSF REU site)",
+  "c": "Summer program",
+  "s": "open",
+  "dt": "Application opens Dec 7, 2026 on NSF ETAP; the page gives the deadline as Jan 29 without a year",
+  "a": "$7,000 for the 10-week program",
+  "e": "NSF-funded 10-week summer research program, May 25 to July 30, 2027, for ten students, with mentors in astronomy and astrophysics, cosmology, particle, nuclear and plasma physics, optics, condensed matter and quantum information. US citizens or permanent residents only.",
+  "u": "https://www.pas.rochester.edu/undergraduate/reu/index.html",
+  "unv": "The page states the deadline as \"January 29th\" without a year, so no date is set here. Some details on the page may still be from summer 2026.",
+  "us": true,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "ug"
+  ],
+  "d": null
  },
  {
   "id": "rodger-doxsey-travel-prize-aas-249",
@@ -17130,6 +17326,50 @@
   ]
  },
  {
+  "id": "umk-torun-scala-quantum-info-postdoc",
+  "n": "Nicolaus Copernicus University (Toruń): Postdoc in quantum information and open quantum systems (DyResQ, Scala group)",
+  "f": "Nicolaus Copernicus University in Toruń (Giovanni Scala, NCN SONATA 21 project DyResQ)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2026-12-20",
+  "dt": "Application deadline Dec 20, 2026; start Feb 1, 2027",
+  "a": "PLN 210,000 gross per year; 12 months, extendable up to 36 months",
+  "e": "Theory postdoc on dynamical entanglement in multipartite and open quantum systems (entanglement criteria and witnesses, resource theories, non-Markovian dynamics, numerical simulation). PhD in physics, mathematical physics, mathematics or a related field awarded no more than 12 years before employment, plus the NCN mobility rule (PhD from another institution or a 9-month research stay abroad). No citizenship limit stated.",
+  "u": "https://www.umk.pl/en/jobs/?task=offer&action=one&id=5014",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "umn-coughlin-time-domain-multimessenger-postdoc",
+  "n": "University of Minnesota: Post-Doctoral Associate in time-domain and multi-messenger astronomy (Coughlin group)",
+  "f": "University of Minnesota Twin Cities, School of Physics and Astronomy (Michael Coughlin)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Open until filled; review of applications begins early January 2027",
+  "a": "$62,232–$70,000 per year; one year, renewable annually up to three years",
+  "e": "Postdoc on real-time software for the Schmidt Observatory System (Argus, DSA, Lazuli, LFAST), machine-learning classification of ZTF and Rubin transients, and Bayesian light-curve inference for kilonovae, GRB afterglows and tidal disruption events, working with gravitational-wave, optical and radio time-domain teams. PhD in physics, astronomy, computer science, statistics, mathematics or a related field by the start date. No citizenship limit stated.",
+  "u": "https://hr.myu.umn.edu/jobs/ext/376894",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "umn-experimental-quantum-materials-postdoc",
   "n": "University of Minnesota: Post-Doctoral Associate, experimental quantum materials",
   "f": "University of Minnesota",
@@ -17892,6 +18132,27 @@
   "added": "2026-10-14",
   "stages": [
    "pd"
+  ]
+ },
+ {
+  "id": "uw-madison-astronomy-reu-2027",
+  "n": "UW-Madison Astronomy REU (Summer 2027)",
+  "f": "University of Wisconsin-Madison, Department of Astronomy (NSF REU site)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "Applications received by Feb 10, 2027 get full consideration; first offers about Mar 1, 2027",
+  "a": "$7,800 stipend and food allowance, plus travel to and from Madison and housing",
+  "e": "NSF-funded 10-week astronomy research program in Madison, June 1 to August 7, 2027, with projects in cosmology, X-ray and neutrino astrophysics, neutron stars, white dwarfs and black holes, stars, star formation, galaxies, the ISM, astrochemistry and exoplanets. US citizens or permanent residents only.",
+  "u": "https://www.astro.wisc.edu/undergraduate-program/uw-madison-reu-program/",
+  "unv": "Applications go through either the UW-Madison SROP portal or NSF ETAP; the page did not say whether the portal is already accepting 2027 applications.",
+  "us": true,
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-11-30",
+  "added": "2026-11-30",
+  "stages": [
+   "ug"
   ]
  },
  {
