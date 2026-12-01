@@ -1,0 +1,35 @@
+{
+ "a": "35,650.44 euros gross in the first year",
+ "added": "2026-12-01",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2026-12-11",
+ "dt": "Applications close 11 December 2026, 23:59 UTC; 1+1 year position starting January 2027.",
+ "e": "Requires a PhD, ideally in physics or engineering; experience with NV centers, electronics, RF, signal processing or optics is valued. No citizenship limit stated.",
+ "f": "Materials Physics Center (CFM, CSIC-EHU), Quantum Nanophotonics Lab and Quantum Sensing group",
+ "fields": [
+  "qp",
+  "dev",
+  "inst",
+  "cmx"
+ ],
+ "id": "cfm-nv-center-quantum-sensing-postdoc",
+ "n": "Materials Physics Center (CFM, San Sebastian): Postdoc in Quantum Sensing with Diamond NV Centers for Particle Physics",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:cfm-nv-quantum-sensing-pd-2026",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://euraxess.ec.europa.eu/jobs/483801",
+ "unv": "Posted 28 Nov 2026 on EURAXESS (listed 27 Nov on cfm.ehu.es/about-cfm/job-offers); EURAXESS shows an EXPIRED status label despite the 11 Dec deadline, and the CFM page still lists it as open. Apply via jobs.cfm@ehu.eus per the ad.",
+ "us": false
+}

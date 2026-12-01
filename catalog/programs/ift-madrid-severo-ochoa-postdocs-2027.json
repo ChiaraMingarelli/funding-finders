@@ -1,0 +1,39 @@
+{
+ "a": "Three years of guaranteed funding; salary not stated (\"competitive\"), with medical insurance and research travel support",
+ "added": "2026-12-01",
+ "asub": [
+  "cos"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2027-01-08",
+ "dt": "Jan 8, 2027; start October 2027",
+ "e": "Three-year postdocs in any IFT research area: particle phenomenology, astroparticle physics, nuclear physics, strings, gravitation and cosmology, QFT and quantum information. No citizenship limit stated.",
+ "f": "Instituto de Física Teórica (IFT UAM-CSIC), Madrid",
+ "fields": [
+  "ppt",
+  "grav",
+  "astro",
+  "nut",
+  "qp"
+ ],
+ "id": "ift-madrid-severo-ochoa-postdocs-2027",
+ "n": "IFT UAM-CSIC Madrid: Severo Ochoa postdoctoral positions (CEX2025)",
+ "nfit": "Medium",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3234259",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://calls.ift.uam-csic.es/convocatoria/NjM=",
+ "unv": "Number of positions and salary not stated. INSPIRE lists it twice (3234259 and 3234751); also on the LISA positions page.",
+ "us": false
+}

@@ -1,0 +1,38 @@
+{
+ "a": "Not stated",
+ "added": "2026-12-01",
+ "asub": [
+  "he"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2027-03-31",
+ "dt": "Mar 31, 2027 (INSPIRE)",
+ "e": "Postdoc on JUNO reactor, supernova and atmospheric neutrino analysis and on preparing data processing for the TRIDENT deep-sea neutrino telescope's first phase. Needs a PhD in physics, astrophysics or related by the start; no citizenship limit stated.",
+ "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+ "fields": [
+  "ppx",
+  "astro",
+  "inst"
+ ],
+ "id": "tdli-juno-trident-neutrino-postdoc-morton-blake",
+ "n": "Tsung-Dao Lee Institute: Postdoc in experimental neutrino physics (JUNO and TRIDENT, Morton-Blake group)",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3234304",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://inspirehep.net/jobs/3234304",
+ "unv": "No host-site ad found; salary and start date not stated. Different group from the catalog's TRIDENT postdoc (inspire:3188738).",
+ "us": false
+}

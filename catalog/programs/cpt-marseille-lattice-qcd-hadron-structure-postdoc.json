@@ -1,0 +1,32 @@
+{
+ "a": "€3,131.32 to €4,341.70 per month depending on experience (CNRS ad); 24 months, possible +1",
+ "added": "2026-12-01",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2026-12-17",
+ "dt": "Dec 17, 2026, 23:59 (CNRS portal); start Sep 1, 2027",
+ "e": "Postdoc running lattice QCD simulations to extract parton distributions and GPDs, funded by Savvas Zafeiropoulos's ERC Consolidator grant. No citizenship limit stated.",
+ "f": "Centre de Physique Théorique (CNRS / Aix-Marseille University)",
+ "fields": [
+  "ppt",
+  "nut"
+ ],
+ "id": "cpt-marseille-lattice-qcd-hadron-structure-postdoc",
+ "n": "CPT Marseille: Postdoc in lattice QCD and hadron structure (HADaSTRaLS ERC)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3234072",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://emploi.cnrs.fr/Offres/CDD/UMR7332-CATLEV-066/Default.aspx?lang=EN",
+ "unv": "Whether the CNRS monthly figure is gross was not confirmed.",
+ "us": false
+}

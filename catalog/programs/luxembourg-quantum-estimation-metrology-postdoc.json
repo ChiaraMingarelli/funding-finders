@@ -1,0 +1,32 @@
+{
+ "a": "Not stated",
+ "added": "2026-12-01",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2027-01-15",
+ "dt": "Jan 15, 2027 (Quantiki)",
+ "e": "Theory postdoc in quantum estimation, measurement, filtering, metrology and control with Adolfo del Campo's group. Needs a PhD in physics, applied mathematics, engineering or related; no citizenship limit stated.",
+ "f": "University of Luxembourg, Quantum Theory Group",
+ "fields": [
+  "qp"
+ ],
+ "id": "luxembourg-quantum-estimation-metrology-postdoc",
+ "n": "University of Luxembourg: Postdoc in quantum estimation theory and metrology (del Campo group)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:quantiki-uni-lu-quantum-metrology",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.uni.lu/en/jobs/postdoctoral-researcher-in-quantum-estimation-theory-and-metrology/",
+ "unv": "uni.lu page returned HTTP 202 with no content; contract length and salary not seen.",
+ "us": false
+}

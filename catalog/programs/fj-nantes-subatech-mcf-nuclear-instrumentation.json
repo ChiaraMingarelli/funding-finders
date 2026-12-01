@@ -1,0 +1,30 @@
+{
+ "a": "Permanent Maître de Conférences (associate professor); salary not stated",
+ "added": "2026-12-01",
+ "aud": [
+  "ng"
+ ],
+ "c": "Faculty job",
+ "checked": "2026-12-01",
+ "d": "2026-12-11",
+ "dt": "CNU qualification must be requested by Dec 11, 2026; Odyssee application by Mar 2, 2027",
+ "e": "Permanent lecturer post from Sep 2027 in nuclear instrumentation (detectors, electronics, metrology), joining the PRISMA or Xenon teams and teaching 192 hours a year in French. Requires the French CNU qualification and French teaching ability; no citizenship limit stated.",
+ "f": "Nantes Université, Subatech",
+ "fields": [
+  "nux",
+  "inst"
+ ],
+ "id": "fj-nantes-subatech-mcf-nuclear-instrumentation",
+ "n": "Nantes Université / Subatech: Maître de Conférences in nuclear physics instrumentation",
+ "nfit": "Low",
+ "nom": false,
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3235250",
+ "stages": [
+  "fj"
+ ],
+ "u": "https://inspirehep.net/jobs/3235250",
+ "unv": "Official Odyssee/university posting not yet published.",
+ "us": false
+}

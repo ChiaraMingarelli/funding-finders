@@ -1,0 +1,31 @@
+{
+ "a": "Per university postdoc regulations, plus bonus/housing support; amount not stated",
+ "added": "2026-12-01",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-01",
+ "d": "2027-08-31",
+ "dt": "Aug 31, 2027 (INSPIRE)",
+ "e": "Postdocs in perturbative and non-perturbative QCD, hadron structure and heavy-flavor decays and CP violation. No citizenship limit stated.",
+ "f": "Nanjing Normal University, School of Physics and Technology",
+ "fields": [
+  "ppt"
+ ],
+ "id": "nanjing-normal-flavor-qcd-postdocs",
+ "n": "Nanjing Normal University: Postdocs in flavor physics and QCD",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3234311",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://inspirehep.net/jobs/3234311",
+ "unv": "No host-site ad; salary not stated. Separate from the catalog's NNU/TDLI joint phenomenology postdoc.",
+ "us": false
+}
