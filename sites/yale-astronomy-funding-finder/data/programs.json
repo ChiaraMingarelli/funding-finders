@@ -2309,8 +2309,8 @@
   ],
   "c": "Observing time",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Monthly Phase-1 deadlines at 23:59 CET/CEST on the last day of each month; next 30 Nov 2026. Large programmes only in the April and October cycles.",
+  "d": "2026-12-31",
+  "dt": "Monthly Phase-1 deadlines at 23:59 CET/CEST on the last day of each month; next 31 Dec 2026. Large programmes only in the April and October cycles.",
   "e": "ESA's rolling call for CHEOPS observing time during the second extended mission. Open to the worldwide scientific community regardless of nationality or institutional affiliation; undergraduate and PhD students may apply with their supervisor as a Co-I.",
   "f": "ESA / CHEOPS Science Operations Centre",
   "fields": [
@@ -2544,38 +2544,6 @@
   "us": false
  },
  {
-  "a": "Economy travel plus hotel accommodation for part or all of a 1–6 week visit",
-  "added": "2026-10-07",
-  "asub": [
-   "he"
-  ],
-  "c": "Travel",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Call open Oct 1 – Nov 30, 2026; results by Jan 1, 2027",
-  "e": "Grants for short research visits to the Center of Gravity in Copenhagen or AEI Potsdam (ACR), for projects agreed with a CoG or ACR member, starting after April 2027 and ending before Oct 1, 2027. Open to scientists in the community, with preference for early-career researchers; a home-institution support letter is required.",
-  "f": "Center of Gravity, Niels Bohr Institute (DNRF Center of Excellence), with the AEI Astrophysical and Cosmological Relativity Department",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "cog-nbi-aei-short-term-scientific-missions-2027",
-  "n": "Center of Gravity (NBI Copenhagen) / AEI ACR: Short-Term Scientific Mission grants (visits Apr–Sep 2027)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "other",
-  "region": "International",
-  "s": "open",
-  "src": "other:lisa-cog-stsm-2027",
-  "stages": [
-   "gr",
-   "pd",
-   "tt"
-  ],
-  "u": "https://www.aei.mpg.de/1514289/the-center-of-gravity-exchange-of-researchers-working-on-gravitational-physics",
-  "us": false
- },
- {
   "a": "3 years",
   "added": "2026-09-30",
   "asub": [
@@ -2780,8 +2748,8 @@
   ],
   "c": "Summer program",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Applications Oct 15–Nov 30, 2026, 11:59 pm CET; reference letters due Dec 15, 2026; internships start May 15–Jul 15, 2027",
+  "d": null,
+  "dt": "Last application deadline Nov 30, 2026; the next cycle is not posted yet",
   "e": "For undergraduates (2+ years completed) at universities in the US, Canada, UK or Ireland, in physics and other sciences. Summer research in Germany, e.g. with PhD-student mentors at MPIfR Bonn or AEI.",
   "f": "DAAD (German Academic Exchange Service)",
   "fields": [
@@ -2793,7 +2761,7 @@
   "nfit": "Medium",
   "nom": false,
   "region": "International",
-  "s": "open",
+  "s": "watch",
   "src": "other:daad",
   "stages": [
    "ug"
@@ -3783,39 +3751,6 @@
   "us": false
  },
  {
-  "a": "competitive; 2 years, extendable to 3",
-  "added": "2026-09-30",
-  "asub": [
-   "cos",
-   "exo",
-   "xgal",
-   "he"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-09-30",
-  "d": "2026-11-30",
-  "dt": "Nov 30, 2026",
-  "e": "Accretion, lensing, cosmology, galaxy formation, planet formation and AI in astrophysics. Requires a PhD within 5 years of the start.",
-  "f": "Fudan University, Center for Astronomy and Astrophysics; contact Huan Cao",
-  "fields": [
-   "astro"
-  ],
-  "id": "fudan-u-cfaa-postdoctoral-fellowship",
-  "n": "Fudan U.: CfAA Postdoctoral Fellowship",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "aas:2f04eb74",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://aas.org/jobregister/ad/2f04eb74",
-  "unv": "The AAS Job Register blocked automated access (HTTP 403) on Oct 21, Oct 26, Nov 2 and Nov 9, 2026, so the deadline and details were not reconfirmed. Still blocked on Nov 23, 2026; search snippets of the ad do not show a deadline. On Nov 30, 2026 AAS still returned 403; the Fudan CfAA postdoc page still shows the older (fall 2025 start) call, and searches did not show the current deadline.",
-  "us": false
- },
- {
   "a": "Varies by country/award",
   "added": "2026-09-28",
   "c": "Sabbatical",
@@ -4054,8 +3989,8 @@
   "asub": [],
   "c": "Observing time",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Monthly, due on the last day of each month at noon HST; next one is 30 Nov 2026",
+  "d": "2026-12-31",
+  "dt": "Monthly, due on the last day of each month at noon HST; next one is 31 Dec 2026",
   "e": "A monthly call for short Gemini programs, reviewed by the other proposers. Open to researchers at Gemini participant institutions, which include US institutions; a graduate student may be PI with a PhD co-I as mentor.",
   "f": "International Gemini Observatory",
   "fields": [
@@ -4574,38 +4509,6 @@
   ],
   "u": "https://academicpositions.harvard.edu/postings/16741",
   "unv": "The posting (16741) redirects to the Harvard job list after the Nov 1, 2026 deadline; the ITC website blocks automated access (HTTP 403, again on Nov 23, 2026). Posting 16741 still redirects to the job list and the ITC site returned HTTP 403 again on Nov 30, 2026.",
-  "us": false
- },
- {
-  "a": "$78,000–88,000/yr; 1-year appointment, renewable for a second and third year",
-  "added": "2026-10-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Nov 30, 2026 (letters by the same date); apply on the Harvard Academic Positions site, not AJO",
-  "e": "Fellowship starting fall 2027 to pursue the fellow's own research in theoretical physics (particle physics, cosmology, quantum field theory, quantum gravity and string theory, holography, condensed matter theory), with ties across the Leinweber network. Applications go through Harvard's academic positions site.",
-  "f": "Harvard University, Leinweber Institute for Theoretical Physics",
-  "fields": [
-   "ppt",
-   "grav",
-   "astro",
-   "cmt"
-  ],
-  "id": "harvard-litp-leinweber-physics-postdoc-fellow-2027",
-  "n": "Harvard LITP: Leinweber Physics Postdoctoral Fellow",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33286",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicpositions.harvard.edu/postings/16981",
   "us": false
  },
  {
@@ -5370,6 +5273,37 @@
   "us": false
  },
  {
+  "a": "About CNY 320,000/yr before tax plus travel funds; 2 years, possible 3rd",
+  "added": "2026-12-01",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-03-01",
+  "dt": "AJO deadline Mar 1, 2027; review begins early Jan 2027, open until filled",
+  "e": "Postdoc with Jun Zhang in GW detection, GW cosmology, data analysis and/or numerical relativity. Requires a PhD in theoretical physics; no citizenship limit stated.",
+  "f": "University of Chinese Academy of Sciences, ICTP Asia-Pacific (Jun Zhang)",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "ictp-ap-ucas-gw-physics-postdoc-2027",
+  "n": "ICTP-AP (UCAS): Postdoctoral position in gravitational-wave physics (2027, Jun Zhang)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33562",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33562",
+  "unv": "New 2027-cycle posting (code PDZJ2601, posted 2026-11-30); the catalog already has the earlier Jun Zhang GW postdoc (ajo:32144 and inspire:3164763), so this may be better handled as an update of those entries than a new row.",
+  "us": false
+ },
+ {
   "a": "About 320,000 CNY/yr before tax; 2 years, possible third; travel funds and up to 3 months/yr of covered visits abroad",
   "added": "2026-10-30",
   "asub": [
@@ -5397,37 +5331,6 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33287",
-  "us": false
- },
- {
-  "a": null,
-  "added": "2026-10-21",
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Apply by 30 Nov 2026 (06:30); letters by 15 Dec 2026",
-  "e": "Theoretical postdoc positions across ICTS areas including astrophysical relativity (LIGO collaboration), string theory, condensed matter and biological physics; includes one Simons cosmic-magnetism postdoc and consideration for the Vaish prize fellowship. Two-year appointments starting around 1 Sep 2027; funding-dependent.",
-  "f": "International Centre for Theoretical Sciences (ICTS-TIFR), Bengaluru",
-  "fields": [
-   "astro",
-   "grav",
-   "cmt",
-   "ppt",
-   "bio"
-  ],
-  "id": "icts-tifr-postdoctoral-program-2027-fall",
-  "n": "ICTS-TIFR: Postdoctoral Program 2027 (Fall Cycle)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33081",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33081",
-  "unv": "Stipend not stated for regular positions",
   "us": false
  },
  {
@@ -5552,6 +5455,40 @@
   ],
   "u": "https://inspirehep.net/jobs/3227098",
   "unv": "Stipend set by FAPESP rates; not stated in the posting.",
+  "us": false
+ },
+ {
+  "a": "Three years of guaranteed funding; salary not stated (\"competitive\"), with medical insurance and research travel support",
+  "added": "2026-12-01",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-01-08",
+  "dt": "Jan 8, 2027; start October 2027",
+  "e": "Three-year postdocs in any IFT research area: particle phenomenology, astroparticle physics, nuclear physics, strings, gravitation and cosmology, QFT and quantum information. No citizenship limit stated.",
+  "f": "Instituto de Física Teórica (IFT UAM-CSIC), Madrid",
+  "fields": [
+   "ppt",
+   "grav",
+   "astro",
+   "nut",
+   "qp"
+  ],
+  "id": "ift-madrid-severo-ochoa-postdocs-2027",
+  "n": "IFT UAM-CSIC Madrid: Severo Ochoa postdoctoral positions (CEX2025)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234259",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://calls.ift.uam-csic.es/convocatoria/NjM=",
+  "unv": "Number of positions and salary not stated. INSPIRE lists it twice (3234259 and 3234751); also on the LISA positions page.",
   "us": false
  },
  {
@@ -6219,36 +6156,6 @@
   ],
   "u": "https://exoplanetes.umontreal.ca/en/job/2027-data-instrumentation-and-astrophysical-research-postdoctoral-fellowship/",
   "unv": "Found via CASCA; host page not opened, and CASCA gives two different application form links. The host page returned HTTP 503 on Nov 2, Nov 9 and Nov 16, 2026 (also a connection failure on Nov 16), again 503 / connection failure on Nov 23, 2026, and 503 / connection failure again on Nov 30, 2026.",
-  "us": false
- },
- {
-  "a": "3-year position; level depends on experience",
-  "added": "2026-10-08",
-  "asub": [
-   "he"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Send CV, publication list and research statement to David Hilditch (subject \"FCT-Application-2026\") before December 2026, when the FCT call opens; start around Summer 2027",
-  "e": "The grit gravity group will support a few candidates applying to the upcoming FCT individual researcher contract call. Open to researchers at different experience levels; no citizenship limits stated.",
-  "f": "Instituto Superior Tecnico, Lisbon, CENTRA gravity group (grit); contact David Hilditch",
-  "fields": [
-   "grav"
-  ],
-  "id": "ist-lisbon-grit-fct-research-fellowship-eoi",
-  "n": "Instituto Superior Tecnico (Lisbon): Expressions of interest for FCT research fellowships in gravitational physics",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "other:hyperspace-ist-lisbon-fct-eoi",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://hyperspace.uni-frankfurt.de/2026/10/08/research-fellowships-in-gravitational-physics-lisbon-portugal-2/",
-  "unv": "The board lists a deadline of 2027-01-12, which conflicts with the text (send materials before December 2026, when the FCT call opens); exact EOI date and FCT eligibility rules not confirmed.",
   "us": false
  },
  {
@@ -7355,7 +7262,7 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
+  "d": "2027-02-02",
   "dt": "Nov 30, 2026 for the winter 2027 fellowship round; other positions by Feb 2, 2027",
   "e": "Theory and computation: supernovae, kilonovae, GRBs, accretion, stars and cosmology. PhD within 5 years with simulation experience.",
   "f": "Los Alamos National Laboratory, CTA",
@@ -9076,37 +8983,6 @@
   "unv": "Whether a PI without DOE funding can get a Mission Science award, and who may serve as PI, not checked; late-request success depends on remaining hours."
  },
  {
-  "a": "Fully funded PhD position with salary for four academic years",
-  "added": "2026-10-26",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "c": "Graduate program",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Nov 30, 2026; applications reviewed on arrival, early start preferred",
-  "e": "Fully funded PhD in theoretical particle physics on BSM model building (flavour, neutrino masses, dark matter), linking collider signals to phase-transition gravitational-wave signals at LISA and the Einstein Telescope. Requires a Master's degree in physics and fluency in English; no citizenship limit stated.",
-  "f": "National Institute of Chemical Physics and Biophysics (NICPB), Laboratory of High Energy and Computational Physics; degree from Tallinn University of Technology (Carlo Marzo, Ville Vaskonen)",
-  "fields": [
-   "ppt",
-   "grav"
-  ],
-  "id": "nicpb-tallinn-phd-bsm-colliders-gw",
-  "n": "NICPB Tallinn: PhD position in BSM particle physics at colliders and in gravitational-wave observations",
-  "nfit": "High",
-  "nom": false,
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3216413",
-  "stages": [
-   "gr"
-  ],
-  "u": "https://inspirehep.net/jobs/3216413",
-  "unv": "The ad is posted on INSPIRE and the LISA Consortium positions page; no separate host page found.",
-  "us": false
- },
- {
   "a": "Budget not capped; ~6 awards",
   "added": "2026-10-03",
   "c": "Federal grant",
@@ -9362,8 +9238,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Applications received by Nov 1, 2026 got full consideration (letters due Nov 8); later applications are considered until all positions are filled, but AJO accepts no new applications after Nov 30, 2026, 11:59 pm",
+  "d": null,
+  "dt": "Last deadline Nov 1, 2026 (AJO closed Nov 30, 2026); the next cycle is not posted yet",
   "e": "PhD before the Sep 2027 start.",
   "f": "CIERA / KICP",
   "fields": [
@@ -9376,11 +9252,43 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "stages": [
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/fellowship/32622",
+  "us": false
+ },
+ {
+  "a": "£32,722 to £48,337 per year (minimum £36,320 with relevant PhD); 2-year STFC-funded post, Oct 1, 2027 to Sep 30, 2029",
+  "added": "2026-12-01",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-01-05",
+  "dt": "Closing date Jan 5, 2027 (reference SCI021626)",
+  "e": "Two-year postdoc on physics beyond General Relativity and the Standard Model in strong gravity: black hole perturbation theory, binaries and fundamental fields in numerical relativity, within the Nottingham Centre of Gravity. Needs a PhD (or near completion) in physics, mathematics or related; no citizenship limit stated.",
+  "f": "University of Nottingham (Gravity group, School of Mathematical Sciences; Particle Cosmology group, School of Physics and Astronomy)",
+  "fields": [
+   "grav",
+   "astro",
+   "ppt"
+  ],
+  "id": "nottingham-strong-gravity-research-associate",
+  "n": "University of Nottingham: Research Associate/Fellow in Fundamental Physics and Strong Gravity",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234741",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.nottingham.ac.uk/Vacancy.aspx?id=56812&forced=2",
+  "unv": "Visa sponsorship not checked. INSPIRE lists the same ad twice (3234741 and 3234051).",
   "us": false
  },
  {
@@ -10442,6 +10350,37 @@
   "us": false
  },
  {
+  "a": "2+1 years from Fall 2027; salary not stated (\"competitive\")",
+  "added": "2026-12-01",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-02-15",
+  "dt": "Feb 15, 2027 (INSPIRE); ad says open until filled",
+  "e": "Research fellow at the intersection of high-energy physics, particle astrophysics and cosmology, helping build Hongwan Liu's new group. No citizenship limit stated.",
+  "f": "Nanyang Technological University, School of Physical and Mathematical Sciences",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "ntu-singapore-particle-cosmology-research-fellow",
+  "n": "NTU Singapore: Research Fellow in Particle Physics and Cosmology (Hongwan Liu)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234287",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/NTU-Main-Campus%2C-Singapore/Research-Fellow--Particle-Physics---Cosmology-_R00026424-1",
+  "unv": "Workday page not loaded (needs JavaScript); details from INSPIRE only.",
+  "us": false
+ },
+ {
   "a": "Salary not stated; travel support",
   "added": "2026-10-15",
   "asub": [
@@ -10562,6 +10501,37 @@
   "us": false
  },
  {
+  "a": "Three years from Sep 1, 2027; salary not stated (housing and child education subsidies)",
+  "added": "2026-12-01",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-01-31",
+  "dt": "Jan 31, 2027 (INSPIRE); ad says reviewed until filled",
+  "e": "Three-year postdoc on particle theory beyond the Standard Model and its cosmological applications with Gian Giudice. Needs a PhD in theoretical particle physics from the past five years; no citizenship limit stated.",
+  "f": "New York University Abu Dhabi, Division of Science",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "nyuad-giudice-bsm-cosmology-postdoc",
+  "n": "NYU Abu Dhabi: Postdoc in BSM theory and cosmology (Giudice group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234767",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://facultysearch.interfolio.com/13789/positions/197076",
+  "unv": "Interfolio page not loaded (JavaScript); details from INSPIRE.",
+  "us": false
+ },
+ {
   "a": "$67,000/yr + $10,000/yr research + $3,000 relocation; 3 years",
   "added": "2026-09-30",
   "asub": [
@@ -10597,7 +10567,7 @@
   "added": "2026-10-17",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
+  "d": "2026-12-16",
   "dt": "Faculty Form of Intent Nov 30, 2026; full nomination Dec 16, 2026",
   "e": "University-wide two-year postdoctoral fellowship in any field; candidates are nominated by an Ohio State tenure-track faculty sponsor (one nominee per sponsor) and must have a PhD earned after Dec 1, 2024. No citizenship limit stated.",
   "f": "Ohio State University",
@@ -10794,39 +10764,6 @@
   "us": true
  },
  {
-  "a": "Grade 7RS, £40,178–£48,700 a year; 36 months",
-  "added": "2026-09-30",
-  "asub": [
-   "cos",
-   "xgal",
-   "he"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Closing Nov 30, 2026, 12:00 (Oxford recruitment page; AJO lists 23:59 with no time zone). Apply through Oxford's recruitment site, not AJO.",
-  "e": "CMB, cosmology, galaxy formation, early universe, gravitational physics/GWs and ML methods. Doctorate in physics or related.",
-  "f": "University of Oxford, Department of Physics, Beecroft Institute of Particle Astrophysics and Cosmology (Pedro G. Ferreira)",
-  "fields": [
-   "astro",
-   "grav",
-   "ds"
-  ],
-  "id": "oxford-beecroft-fellow-in-cosmology",
-  "n": "Oxford: Beecroft Fellow in Cosmology",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:32694",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32694",
-  "us": false
- },
- {
   "a": "Two years fixed term, possible third year; salary not stated in the AJO ad",
   "added": "2026-11-27",
   "asub": [
@@ -10885,6 +10822,39 @@
    "u": "https://research.yale.edu/funding-opportunities-newsletter-archive",
    "unv": "Jan 26, 2026 is confirmed from the Jan 21, 2026 newsletter. The next cycle's date is unconfirmed."
   }
+ },
+ {
+  "a": "Two years, possible extension; salary not stated (\"competitive\")",
+  "added": "2026-12-01",
+  "asub": [
+   "cos",
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-01-10",
+  "dt": "Jan 10, 2027, including letters (expression of interest via Google form)",
+  "e": "Two-year postdoc on primordial black holes and gravitational waves, with priority for theoretical astroparticle, gravitational-wave or early-Universe cosmology expertise. Needs a PhD in theoretical physics (or near completion); no citizenship limit stated.",
+  "f": "University of Padua, Theoretical Physics Group (FIS Starting Grant, PI Gabriele Franciolini)",
+  "fields": [
+   "grav",
+   "astro",
+   "ppt"
+  ],
+  "id": "padua-franciolini-pbh-gw-postdoc",
+  "n": "University of Padua: Postdoc on primordial black holes in the gravitational-wave era (Franciolini)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234261",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://forms.gle/2nDLzLTc3y7aM6BH7",
+  "unv": "No separate university ad found; the application form is the official route given by the PI. Salary not stated.",
+  "us": false
  },
  {
   "a": "One year, renewable up to three; salary, benefits and research allowance; start September 2027",
@@ -11998,8 +11968,8 @@
   "added": "2026-09-29",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "2027 Panofsky Fellowship application due Nov 30, 2026, 8:59 pm PT (via AcademicJobsOnline #32984)",
+  "d": null,
+  "dt": "Last deadline Nov 30, 2026; the next cycle is not posted yet",
   "e": "Early-career PhDs; postdoc experience not strictly required. Fields across the SLAC mission, including particle physics and astrophysics.",
   "f": "SLAC National Accelerator Laboratory",
   "fields": [
@@ -12015,7 +11985,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "stages": [
    "pd"
   ],
@@ -12481,37 +12451,6 @@
   "us": false
  },
  {
-  "a": "competitive (comparable to US); 2+1 years",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Nov 30, 2026 (an earlier INSPIRE record, 3173262, lists Oct 31)",
-  "e": "Neutrino physics, dark matter and astrophysics with JUNO, SNO+ and TRIDENT. Requires a PhD in physics or astronomy.",
-  "f": "SUSTech, Shenzhen; PI Ziping Ye",
-  "fields": [
-   "ppx",
-   "astro"
-  ],
-  "id": "sustech-postdoc-in-neutrino-dark-matter-physics",
-  "n": "SUSTech: Postdoc in neutrino & dark matter physics",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3179554",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://phy.sustech.edu.cn/faculty/detail/id/5298.html?lang=en-us",
-  "unv": "The SUSTech page (reached Nov 23, 2026) is Ziping Ye's faculty profile and gives no ad details; the Nov 30, 2026 deadline comes from INSPIRE 3179554 (still open on Nov 23, 2026).",
-  "us": false
- },
- {
   "a": "competitive (US-comparable) + housing/research support; 2 years, renewable to 5",
   "added": "2026-09-30",
   "asub": [
@@ -12666,6 +12605,38 @@
    "pd"
   ],
   "u": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Postdoctoral-Research-Associate_R-098225-1",
+  "us": false
+ },
+ {
+  "a": "Not stated",
+  "added": "2026-12-01",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-01",
+  "d": "2027-03-31",
+  "dt": "Mar 31, 2027 (INSPIRE)",
+  "e": "Postdoc on JUNO reactor, supernova and atmospheric neutrino analysis and on preparing data processing for the TRIDENT deep-sea neutrino telescope's first phase. Needs a PhD in physics, astrophysics or related by the start; no citizenship limit stated.",
+  "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+  "fields": [
+   "ppx",
+   "astro",
+   "inst"
+  ],
+  "id": "tdli-juno-trident-neutrino-postdoc-morton-blake",
+  "n": "Tsung-Dao Lee Institute: Postdoc in experimental neutrino physics (JUNO and TRIDENT, Morton-Blake group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3234304",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3234304",
+  "unv": "No host-site ad found; salary and start date not stated. Different group from the catalog's TRIDENT postdoc (inspire:3188738).",
   "us": false
  },
  {
@@ -13651,37 +13622,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33412",
   "unv": "Salary not stated.",
-  "us": false
- },
- {
-  "a": "2 years, renewable for a third",
-  "added": "2026-10-01",
-  "asub": [
-   "xgal",
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-10-01",
-  "d": "2026-11-30",
-  "dt": "Deadline Nov 30, 2026",
-  "e": "High-redshift galaxies and black holes with JWST Large Program 9645 plus HST, Keck and VLT data, with some time for independent research. PhD required; JWST/HST experience preferred.",
-  "f": "University of California, Los Angeles, Physics and Astronomy (Tommaso Treu)",
-  "fields": [
-   "astro"
-  ],
-  "id": "ucla-postdoctoral-scholar-in-astronomy-treu-group",
-  "n": "UCLA: Postdoctoral Scholar in Astronomy (Treu group, JWST high-z galaxies)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "aas:1ce29275",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://aas.org/jobregister/ad/1ce29275",
-  "unv": "The AAS Job Register blocked automated access (HTTP 403) on Oct 21, Oct 26, Nov 2 and Nov 9, 2026, and the UCLA Physics & Astronomy open-positions page returned HTTP 503 on Nov 9, 2026, so the deadline and details were not reconfirmed on the ad; a Nov 9 web search snippet of the AAS ad still shows Nov 30, 2026. On Nov 23, 2026 AAS returned 403 and the UCLA open-positions page returned 503 again; search snippets still show Nov 30, 2026. On Nov 30, 2026 AAS returned 403 and the UCLA open-positions page returned 503 again.",
   "us": false
  },
  {
@@ -14958,38 +14898,6 @@
   ],
   "u": "https://apply.interfolio.com/195539",
   "unv": "Read on Nov 30, 2026 from the data the Interfolio page loads (its posting record); it gives the Dec 5, 2026 deadline. Salary not stated.",
-  "us": false
- },
- {
-  "a": "Competitive salary and benefits plus research and travel allowance; 2 years, possible third",
-  "added": "2026-10-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-11-30",
-  "dt": "Nov 30, 2026 (AJO); first-round offers in January",
-  "e": "McDonald Institute and MI-CITA theory fellowships at the Waterloo Centre for Astrophysics on astroparticle physics and cosmology (neutrino mass, dark matter, galaxy surveys and lensing), with links to Canadian experiments such as SNO+ and SuperCDMS. PhD in physics, astronomy or a related field by a start no later than Sep 30, 2027.",
-  "f": "University of Waterloo, Waterloo Centre for Astrophysics / McDonald Institute",
-  "fields": [
-   "astro",
-   "nut",
-   "ppt"
-  ],
-  "id": "waterloo-mcdonald-institute-theory-fellowship-2027",
-  "n": "University of Waterloo (WCA): McDonald Institute Theory Postdoctoral Fellowships in Astroparticle Physics and Cosmology",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "Canada",
-  "s": "open",
-  "src": "ajo:33280",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33280",
-  "unv": "Salary not listed.",
   "us": false
  },
  {
