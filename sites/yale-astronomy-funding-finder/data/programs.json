@@ -1003,8 +1003,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Deadline Dec 1, 2026; later applications kept in a reserve pool until filled",
+  "d": null,
+  "dt": "Deadline was Dec 1, 2026; later applications go into a reserve pool, reviewed until filled",
   "e": "Theory postdoc on generation, evolution and observation of primordial/cosmic magnetic fields within a multi-institution Targeted Simons Research Group, based in Tempe. Candidates must be within five years of PhD.",
   "f": "Arizona State University, Department of Physics (Vachaspati group; Simons Foundation)",
   "fields": [
@@ -1017,7 +1017,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3217207",
   "stages": [
    "pd"
@@ -3552,8 +3552,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 (INSPIRE #3222742); later applications may be considered until the position is filled",
+  "d": null,
+  "dt": "Deadline was Dec 1, 2026; later applications may be considered until the position is filled",
   "e": "Postdoc starting autumn 2027 at the Institute for Quantum Gravity (Giesel, Sahlmann, Thiemann) on non-perturbative quantum gravity, including quantum cosmology, quantum black holes and numerical quantum gravity. Open to PhDs in theoretical physics or mathematics.",
   "f": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
   "fields": [
@@ -3566,7 +3566,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3222742",
   "stages": [
    "pd"
@@ -4042,38 +4042,6 @@
   "us": false
  },
  {
-  "a": "Three years (2 + 1 contingent), start Fall 2027, with discretionary research fund; salary not stated",
-  "added": "2026-10-23",
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration by Dec 1, 2026",
-  "e": "Inaugural independent fellowship in any School of Physics research area (theory, experiment, observation, instrumentation); applicants propose their own program and name a faculty host. Requires a PhD by the start date; no citizenship restriction stated.",
-  "f": "Georgia Institute of Technology, School of Physics",
-  "fields": [
-   "astro",
-   "cmx",
-   "cmt",
-   "amo",
-   "bio",
-   "ppt"
-  ],
-  "id": "georgia-tech-physics-prize-postdoc-2027",
-  "n": "Georgia Tech School of Physics: Prize Postdoctoral Fellowship (inaugural)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "inspire:3217202",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3217202",
-  "unv": "Host ad on Georgia Tech careers portal not located; details from INSPIRE posting.",
-  "us": false
- },
- {
   "a": "Upgraded GMRT time at 120-1460 MHz, including pulsar beamformer modes and the SPOTLIGHT FRB/pulsar backend; no funding",
   "added": "2026-10-07",
   "c": "Observing time",
@@ -4215,35 +4183,6 @@
   ],
   "u": "https://sites.research.google/trc/about/",
   "unv": "Eligibility rules (career stage, country) and allocation size are not stated on the program page"
- },
- {
-  "a": "Funded PhD position (ERC Advanced Grant)",
-  "added": "2026-10-07",
-  "asub": [
-   "he"
-  ],
-  "c": "Graduate program",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026; start spring–fall 2027",
-  "e": "One or more PhD positions modelling compact binaries in astrophysical and dark-matter environments and interpreting LISA and next-generation ground-based GW observations. Requires an MSc in physics, astronomy or a related field by the start date; apply via AcademicJobsOnline.",
-  "f": "GRAPPA, University of Amsterdam (Gianfranco Bertone)",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "grappa-uva-phd-gw-astrophysics-dark-matter",
-  "n": "GRAPPA, University of Amsterdam: PhD in gravitational-wave astrophysics and dark matter (ERC De Tenebris)",
-  "nfit": "High",
-  "nom": false,
-  "region": "International",
-  "s": "open",
-  "src": "ajo:32885",
-  "stages": [
-   "gr"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32885",
-  "us": false
  },
  {
   "a": "First prize $4,000; second $700, third $600, fourth $500, fifth $400",
@@ -5180,37 +5119,6 @@
   "us": false
  },
  {
-  "a": "Approx. EUR 43,000-55,000 gross/yr; 3 years",
-  "added": "2026-10-21",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Apply by email by 1 Dec 2026, 23:59 CET (subject COSMOPD2026 + surname); 3 letters to both addresses by same date",
-  "e": "Two 3-year postdocs funded by an ERC StG and a Spanish national project, on simulation-based inference for weak lensing/CMB (Euclid, LSST, CMB) and differentiable galaxy-halo models; start early autumn 2027 (flexible). Open to PhD holders in cosmology, astrophysics or physics; no nationality limits stated.",
-  "f": "Institute of Space Sciences (ICE-CSIC), Barcelona (Marco Gatti, Alex Alarcon)",
-  "fields": [
-   "astro",
-   "ds"
-  ],
-  "id": "ice-csic-barcelona-sbi-cosmology-postdocs",
-  "n": "ICE-CSIC Barcelona: Two Postdocs in Simulation-Based Inference for Cosmology",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3216432",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3216432",
-  "unv": "No separate host ad found; application is by email to mgatti@ice.csic.es and alarcon@ice.csic.es",
-  "us": false
- },
- {
   "a": "One-week in-person workshop; ICERM offers limited funding for some participants (amounts not stated)",
   "added": "2026-11-09",
   "asub": [
@@ -5424,37 +5332,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33198",
   "unv": "Salary amount not stated",
-  "us": false
- },
- {
-  "a": "FAPESP postdoctoral fellowship, at least 36 months, extendable by 12 months",
-  "added": "2026-11-12",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Applications received after Dec 1, 2026 will not be considered",
-  "e": "Postdoc on simulations, numerical methods and machine learning for high-energy cosmic rays, neutrinos and gamma rays in the FAPESP project Astroparticle Physics at the Extremes; the group works with GRAND, CTAO, H.E.S.S. and SWGO. Apply by email.",
-  "f": "University of São Paulo, São Carlos Institute of Physics (Rafael Alves Batista)",
-  "fields": [
-   "astro",
-   "ppx"
-  ],
-  "id": "ifsc-usp-sao-carlos-astroparticle-postdoc-apex",
-  "n": "IFSC-USP São Carlos: Postdoc in computational astroparticle physics (APEx)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3227098",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3227098",
-  "unv": "Stipend set by FAPESP rates; not stated in the posting.",
   "us": false
  },
  {
@@ -6380,8 +6257,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Review begins Dec 1, 2026 (11:59 pm, time zone not stated) and continues until all positions are filled",
+  "d": null,
+  "dt": "Review began Dec 1, 2026; continues until all positions are filled",
   "e": "Berti group; fellows are encouraged to join the Simons Collaboration on Black Holes and Strong Gravity. Send a CV, research statement, publication list and three letters.",
   "f": "Johns Hopkins University, Dept. of Physics & Astronomy (Emanuele Berti group)",
   "fields": [
@@ -6394,7 +6271,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32881",
   "stages": [
    "pd"
@@ -7017,8 +6894,8 @@
   ],
   "c": "Graduate program",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration Dec 1, 2026 for the Fall 2027 position; review may continue until filled",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026 for the Fall 2027 position; review may continue until filled",
   "e": "Funded MSc position starting September 2027 in cosmology, quantum gravity, foundations of quantum mechanics or physics in curved spacetimes; selected candidates must also apply formally to the School of Graduate Studies. Requires a BSc in physics or a related field; the Fall 2027 position is open to domestic and international applicants.",
   "f": "University of Lethbridge, Department of Physics and Astronomy (Heliudson Bernardo)",
   "fields": [
@@ -7029,7 +6906,7 @@
   "nfit": "Medium",
   "nom": false,
   "region": "Canada",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3191140",
   "stages": [
    "gr"
@@ -8694,8 +8571,8 @@
   ],
   "c": "Training",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Upload materials and two reference letters by Dec 1, 2026; search stays open until completed; preferred start April–September 2027",
+  "d": null,
+  "dt": "Materials were due Dec 1, 2026; search stays open until completed",
   "e": "Three-year PhD fellowships at the Center of Gravity for research on quantum aspects of black holes and spacetime via string theory and holography, within a center that also works on gravitational waves and the two-body problem. Applicants send a CV, BSc and MSc transcripts, a motivation letter and two reference letters via AcademicJobsOnline; no citizenship limits stated.",
   "f": "Niels Bohr Institute, University of Copenhagen, Center of Gravity",
   "fields": [
@@ -8707,7 +8584,7 @@
   "nfit": "High",
   "nom": false,
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32719",
   "stages": [
    "ug",
@@ -8725,8 +8602,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Apply via AJO by Dec 1, 2026; later expressions of interest may be considered",
+  "d": null,
+  "dt": "AJO deadline was Dec 1, 2026; later expressions of interest may be considered",
   "e": "Two-year postdoc (possible third year) from fall 2027 in Andrew Chael's group on black hole accretion, jets and GRMHD simulations tied to Event Horizon Telescope and Black Hole Explorer data. No citizenship restriction stated.",
   "f": "Niels Bohr International Academy, Niels Bohr Institute, University of Copenhagen (Andrew Chael group)",
   "fields": [
@@ -8739,7 +8616,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32991",
   "stages": [
    "pd"
@@ -9260,6 +9137,36 @@
   "us": false
  },
  {
+  "a": "£32,722–£48,337 per year (minimum £36,320 with a relevant PhD)",
+  "added": "2026-12-02",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-02",
+  "d": "2027-01-05",
+  "dt": "Closing date Jan 5, 2027",
+  "e": "STFC-funded 3-year postdoc (Oct 2027 to Sept 2030) in the Particle Cosmology group, on quantum fields in cosmology, out-of-equilibrium QFT and phase transitions, or string cosmology and naturalness. Open to those with, or close to, a PhD in physics, mathematics or a related subject; no citizenship limits stated.",
+  "f": "University of Nottingham",
+  "fields": [
+   "ppt",
+   "grav"
+  ],
+  "id": "nottingham-quantum-fields-strings-cosmology-ra",
+  "n": "University of Nottingham: Research Associate/Fellow in Quantum Fields and Strings (cosmology)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3235746",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.nottingham.ac.uk/Vacancy.aspx?id=56814&forced=2",
+  "us": false
+ },
+ {
   "a": "£32,722 to £48,337 per year (minimum £36,320 with relevant PhD); 2-year STFC-funded post, Oct 1, 2027 to Sep 30, 2029",
   "added": "2026-12-01",
   "asub": [
@@ -9469,37 +9376,6 @@
   ],
   "u": "https://science.nrao.edu/opportunities/student-programs/ReberFellowships",
   "unv": "Stipend amount, citizenship rules and exact 2027 deadline not stated",
-  "us": false
- },
- {
-  "a": "Typical salary $67,500; 2-3 year appointment",
-  "added": "2026-11-17",
-  "asub": [
-   "inst"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-17",
-  "d": "2026-12-01",
-  "dt": "Application deadline 1 December 2026 (per AAS Job Register listing)",
-  "e": "NRAO has two postdoctoral fellowships supporting ngVLA design and development: up to 50% of time on the ngVLA Science Support IPT and the rest on the fellow's own research. Work is in person. Citizenship limits were not seen.",
-  "f": "National Radio Astronomy Observatory (AUI)",
-  "fields": [
-   "astro",
-   "inst"
-  ],
-  "id": "nrao-ngvla-postdoctoral-fellows",
-  "n": "NRAO: ngVLA Postdoctoral Fellows",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "aas:98271d30",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://aas.org/jobregister/ad/98271d30",
-  "unv": "The AAS ad returned 403, so details (deadline, salary, term) come from search-engine snippets of the AAS listing. The posting date, NRAO's own careers link and eligibility are unverified. AAS still returned 403 on Nov 23, 2026; search snippets still show Dec 1, 2026. On Nov 30, 2026 AAS still returned 403 and the NRAO careers page did not list the ad; search snippets still show Dec 1, 2026.",
   "us": false
  },
  {
@@ -10532,37 +10408,6 @@
   "us": false
  },
  {
-  "a": "$67,000/yr + $10,000/yr research + $3,000 relocation; 3 years",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Applications strongly preferred by Nov 23, 2026; accepted until Dec 1, 2026 (AJO listed until Dec 1). Apply through Ohio State's Workday portal, not AJO",
-  "e": "Independent fellowship in any area of cosmology, astroparticle physics or astrophysics (dark energy, LSS, CMB, lensing, dark matter, cosmic rays, neutrinos).",
-  "f": "Ohio State University, Center for Cosmology and AstroParticle Physics (CCAPP), Depts. of Astronomy and Physics",
-  "fields": [
-   "astro",
-   "ppt",
-   "ppx"
-  ],
-  "id": "ohio-state-ccapp-postdoctoral-fellows",
-  "n": "Ohio State: CCAPP Postdoctoral Fellows",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32448",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32448",
-  "us": false
- },
- {
   "a": "Minimum $62,232 plus $5,000/yr research funds",
   "added": "2026-10-17",
   "c": "Fellowship",
@@ -11173,8 +11018,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "All materials must be received by Dec 1, 2026 for full consideration; AJO listing deadline Dec 31, 2026",
+  "d": "2026-12-31",
+  "dt": "Full consideration was Dec 1, 2026; AJO application deadline Dec 31, 2026",
   "e": "Postdoctoral research associate (or more senior rank) in the Simons Dark Matter Dynamics group, working with Lisanti, Brooks (Rutgers) and Essig (Stony Brook) on simulations linking dark-matter particle models to galactic observables; start summer/fall 2027. Requires PhD in physics/astronomy; not eligible for H-1B sponsorship requiring consular processing.",
   "f": "Princeton University, Department of Physics (Simons Foundation)",
   "fields": [
@@ -11285,38 +11130,6 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33276",
-  "us": false
- },
- {
-  "a": "Competitive with North American postdoc salaries (amount not stated)",
-  "added": "2026-10-16",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Deadline Dec 1, 2026",
-  "e": "Three-year independent theory fellowships in astroparticle theory, particle phenomenology, cosmology, dark-matter astrophysics and high-energy theory, starting 2027-28, in the Bramante/Vincent group. PhD in physics or astronomy required by start; all may apply, with priority to Canadians and permanent residents.",
-  "f": "Queen's University, Arthur B. McDonald Canadian Astroparticle Physics Research Institute",
-  "fields": [
-   "ppt",
-   "astro"
-  ],
-  "id": "queens-mcdonald-institute-theory-fellowship-2027",
-  "n": "Queen's University / McDonald Institute: McDonald Institute and MI-CITA Theory Fellowships (astroparticle theory)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "Canada",
-  "s": "open",
-  "src": "ajo:33096",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33096",
-  "unv": "Exact salary not stated.",
   "us": false
  },
  {
@@ -11653,37 +11466,6 @@
   ],
   "u": "https://rescorp.org/scialog/terrestrial-and-extraterrestrial-atmospheres/",
   "unv": "Co-sponsors, seed award amounts and any country limit are not stated on the initiative page (RCSA generally funds US and Canadian institutions).",
-  "us": false
- },
- {
-  "a": "GBP 39,560-41,885; full-time, 12-month fixed term",
-  "added": "2026-11-04",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Closes Dec 1, 2026",
-  "e": "One-year postdoc with Eleonora Di Valentino on the Royal Society-funded H0TTEST project, studying the Hubble tension and extensions to LCDM. Requires a PhD in physics, astronomy, cosmology or a related field; the ad states no citizenship limit.",
-  "f": "University of Sheffield, Cosmology, Relativity and Gravitation group (Eleonora Di Valentino)",
-  "fields": [
-   "astro",
-   "grav"
-  ],
-  "id": "sheffield-h0ttest-theoretical-cosmology-research-associate",
-  "n": "University of Sheffield: Research Associate in Theoretical Cosmology (H0TTEST)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:sheffield-3362",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://university-of-sheffield.contactrh.com/jobs/11046/44549997",
-  "unv": "UK visa sponsorship and start date are not stated in the ad.",
   "us": false
  },
  {
@@ -12916,8 +12698,8 @@
   "added": "2026-10-01",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 (all materials, including letters), for 2027 start",
+  "d": null,
+  "dt": "Last deadline Dec 1, 2026 (for 2027 start); the next call is not posted yet",
   "e": "Open to all nationalities, with preference for applicants within 3 years of the PhD. Independent fellowship in McGill astrophysics, home of a major pulsar/FRB/CHIME radio group. Applicants are encouraged to also apply for a CITA National Fellowship held at McGill.",
   "f": "Trottier Space Institute, McGill University",
   "fields": [
@@ -12930,7 +12712,7 @@
   "nom": false,
   "pt": "prize",
   "region": "Canada",
-  "s": "open",
+  "s": "watch",
   "src": "other:tsi",
   "stages": [
    "pd"
@@ -13002,6 +12784,37 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32558",
   "unv": "Deadline confirmed on the INSPIRE listing and the joint European AJO application (job 32558), which lists the TU Wien Fundamental Interactions group.",
+  "us": false
+ },
+ {
+  "a": "TV-L E13; usually 2 years, may be extended subject to funding",
+  "added": "2026-12-02",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-02",
+  "d": "2027-01-07",
+  "dt": "Apply by Jan 7, 2027 (23:59)",
+  "e": "The TUM Theoretical High-Energy Particle Physics Group plans several postdoctoral appointments starting in fall 2027, in early-universe QFT, dark matter and neutrino phenomenology, and collider QCD/scattering amplitudes. The posting gives no citizenship limits.",
+  "f": "Technical University of Munich",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "tum-theoretical-particle-cosmology-postdocs-2027",
+  "n": "Technical University of Munich: Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33508",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33508",
+  "unv": "Exact number of positions not stated",
   "us": false
  },
  {
@@ -13199,8 +13012,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration",
+  "d": null,
+  "dt": "Last deadline Dec 1, 2026 (full consideration); the Interfolio page could not be read on Dec 2, 2026",
   "e": "Theoretical high-energy physics, astroparticle physics and cosmology. Requires a PhD in physics or a related field.",
   "f": "University of Washington, Seattle; PST&C group; contacts Isabel Garcia-Garcia, Marilena Loverde",
   "fields": [
@@ -13214,7 +13027,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "src": "inspire:3208407",
   "stages": [
    "pd"
@@ -13251,37 +13064,6 @@
   ],
   "u": "https://web.uri.edu/gravity/phd-openings/",
   "unv": "Stipend amount not stated; Feb 1, 2027 is a priority date for funding, not a stated final deadline.",
-  "us": false
- },
- {
-  "a": "2 years, extendable to 3 subject to funding; salary not stated",
-  "added": "2026-11-03",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration was by Nov 20, 2026; applications accepted until Dec 1, 2026; first-round offers in January",
-  "e": "McDonald Institute Theory Fellowship in theoretical astroparticle physics and dark matter phenomenology with Nassim Bozorgnia, starting fall 2027; top applicants go to the McDonald Institute theory evaluation committee. No citizenship limit is stated.",
-  "f": "University of Alberta, Department of Physics and Theoretical Physics Institute",
-  "fields": [
-   "astro",
-   "ppt"
-  ],
-  "id": "ualberta-mcdonald-theory-fellowship-dark-matter",
-  "n": "University of Alberta: McDonald Institute Theory Fellowship (astroparticle physics and dark matter)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "Canada",
-  "s": "open",
-  "src": "inspire:3220929",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4570",
-  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -13698,8 +13480,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration by 2026-12-01 11:59 pm ET",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; AJO still accepting applications (listed until Apr 21, 2027)",
   "e": "Two-year (renewable one year) postdoc in the Simons Dark Matter Dynamics group at UCR, with Yu, Sales and Kaplinghat (UCI), on simulations connecting self-interacting/new-force dark matter to galaxies and small-scale structure; start summer/fall 2027. Requires PhD in physics/astronomy and simulation experience.",
   "f": "UC Riverside, Department of Physics and Astronomy (Simons Foundation)",
   "fields": [
@@ -13712,7 +13494,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33190",
   "stages": [
    "pd"
@@ -13884,8 +13666,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Apply through the UIUC Physics job openings page by Dec 1, 2026; late applications may be considered",
+  "d": null,
+  "dt": "Deadline was Dec 1, 2026; late applications may be considered at the committee's discretion",
   "e": "Simons-funded fellowships in black holes, strong gravity and gravitational-wave modeling and data analysis, appointed through UIUC Physics but based at any of the 12 Co-PI institutions in the US, Canada and Europe. Open to PhDs in physics or mathematics earned within ten years of the start date; no citizenship limit stated.",
   "f": "University of Illinois Urbana-Champaign / Simons Foundation",
   "fields": [
@@ -13898,7 +13680,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32907",
   "stages": [
    "pd"
@@ -14604,8 +14386,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "AJO deadline 2026-12-01; review begins 2026-12-01; first-round offers in January; start September 2027",
+  "d": null,
+  "dt": "Review began Dec 1, 2026; AJO still accepting applications (listed until Feb 28, 2027); first-round offers in January",
   "e": "Postdoctoral McDonald Institute Theory Fellowships and McDonald Institute-CITA Theory Fellowships at UVic in theoretical astroparticle physics and cosmology, including astrophysical probes of dark matter and neutrino phenomenology, with freedom for independent research. Open to recent PhDs; no citizenship restriction stated.",
   "f": "University of Victoria, Dept. of Physics & Astronomy, Theoretical Physics Group (with UVic Particle Theory Group and Astronomy Research Centre); fellowships allocated by the McDonald Institute",
   "fields": [
@@ -14619,7 +14401,7 @@
   "nom": false,
   "pt": "prize",
   "region": "Canada",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33026",
   "stages": [
    "pd"
@@ -14683,37 +14465,6 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33396",
-  "us": false
- },
- {
-  "a": "$5,705–$6,000 per month base",
-  "added": "2026-11-01",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration by Dec 1, 2026",
-  "e": "One or more three-year postdoc positions starting September 2027 in theoretical high energy physics, including astroparticle physics, cosmology, particle phenomenology and quantum field theory, with links to the Dark Universe Science Center. Applicants need a PhD in physics or a related field by the appointment date.",
-  "f": "University of Washington, Department of Physics",
-  "fields": [
-   "ppt",
-   "astro"
-  ],
-  "id": "uw-postdoc-particle-string-cosmology",
-  "n": "University of Washington: Postdoctoral Scholar, Particle Physics, String Theory and Cosmology Group",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32895",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32895",
-  "unv": "Apply via Interfolio (https://apply.interfolio.com/194203).",
   "us": false
  },
  {

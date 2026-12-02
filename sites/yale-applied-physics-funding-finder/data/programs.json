@@ -1567,8 +1567,8 @@
   "added": "2026-11-11",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration; rolling after",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; applications considered as they arrive",
   "e": "Two-year fellowship (possible third year) on driven-dissipative systems, mixed-state phases and non-equilibrium topology, with no teaching duties. PhD in physics or a related field required; start by Sep 1, 2027.",
   "f": "Simons Targeted Research Group on the Non-Equilibrium Frontier / Bard College and NYU",
   "fields": [
@@ -1581,7 +1581,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "other:noneq-bard-nyu",
   "stages": [
    "pd"
@@ -2931,8 +2931,8 @@
   "added": "2026-09-28",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Due Dec 1, 2026, 4pm ET",
+  "d": null,
+  "dt": "Last deadline Dec 1, 2026, 4pm ET; the next deadline is not posted yet",
   "e": "For scientists trained in physics, math, CS or engineering who take quantitative approaches to cancer biology, with two mentors (quantitative and cancer biology). Degree within 5 years and at most 24 months in the mentors' labs; non-US citizens must work in the US.",
   "f": "Damon Runyon Cancer Research Foundation",
   "fields": [
@@ -2944,7 +2944,7 @@
   "n": "Damon Runyon Quantitative Biology Fellowship",
   "nom": false,
   "pt": "prize",
-  "s": "open",
+  "s": "watch",
   "stages": [
    "pd"
   ],
@@ -3591,8 +3591,8 @@
   "added": "2026-10-03",
   "c": "Federal grant",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "White papers/pre-applications encouraged by Nov 30, 2026. Applications by Feb 1, 2027 are considered for FY2027; Electron & Scanning Probe Microscopies applications by Dec 1, 2026.",
+  "d": "2027-02-01",
+  "dt": "Applications by Feb 1, 2027 are considered for FY2027 (the Dec 1, 2026 date for Electron & Scanning Probe Microscopies has passed)",
   "e": "Single-investigator and small-group grants in the BES materials core programs not covered by the condensed-matter panels. Examples are thin-film and crystal synthesis science, physical behavior of 2D materials and heterostructures, x-ray scattering and spectroscopy, and electron and scanning probe microscopy of quantum materials. U.S. universities may apply under DE-FOA-0003665.",
   "f": "DOE Office of Science (BES)",
   "fields": [
@@ -4299,6 +4299,33 @@
   "us": false
  },
  {
+  "a": "Not stated",
+  "added": "2026-12-02",
+  "c": "Group postdoc",
+  "checked": "2026-12-02",
+  "d": null,
+  "dt": "Review begins immediately and continues until filled (posted Dec 1, 2026); start Summer 2027",
+  "e": "Two-year renewable postdoc in theoretical quantum information and quantum many-body physics (topological phases, quantum error correction, fault-tolerant computing, quantum algorithms). Requires a PhD received within 5 years before the start date; no citizenship limit is stated.",
+  "f": "Florida State University",
+  "fields": [
+   "qp",
+   "cmt"
+  ],
+  "id": "fsu-quantum-information-science-postdoc",
+  "n": "Florida State University: Postdoctoral Position in Quantum Information Science (Chen & Huang groups)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "ajo:33572",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33572",
+  "us": false
+ },
+ {
   "a": "TV-L E13; appointments of 18 months to three years, extendable",
   "added": "2026-11-29",
   "c": "Group postdoc",
@@ -4524,38 +4551,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33029",
   "unv": "Salary not stated in the posting",
-  "us": false
- },
- {
-  "a": "Three years (2 + 1 contingent), start Fall 2027, with discretionary research fund; salary not stated",
-  "added": "2026-10-23",
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration by Dec 1, 2026",
-  "e": "Inaugural independent fellowship in any School of Physics research area (theory, experiment, observation, instrumentation); applicants propose their own program and name a faculty host. Requires a PhD by the start date; no citizenship restriction stated.",
-  "f": "Georgia Institute of Technology, School of Physics",
-  "fields": [
-   "astro",
-   "cmx",
-   "cmt",
-   "amo",
-   "bio",
-   "ppt"
-  ],
-  "id": "georgia-tech-physics-prize-postdoc-2027",
-  "n": "Georgia Tech School of Physics: Prize Postdoctoral Fellowship (inaugural)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "inspire:3217202",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3217202",
-  "unv": "Host ad on Georgia Tech careers portal not located; details from INSPIRE posting.",
   "us": false
  },
  {
@@ -7414,31 +7409,6 @@
   "us": false
  },
  {
-  "a": "PhD positions with start in 2027 (funding amount not stated)",
-  "added": "2026-11-23",
-  "c": "Graduate program",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Apply via the online portal by Dec 1, 2026 (referee invitations by Dec 1; referee responses due Dec 15)",
-  "e": "Germany-wide photonics graduate school linking university, Max Planck and Fraunhofer groups; projects include quantum communication, photonic quantum computing and quantum metrology. Requires an excellent master's degree in physics or related field (or near completion); no citizenship limit stated.",
-  "f": "Max Planck School of Photonics",
-  "fields": [
-   "phot",
-   "qp"
-  ],
-  "id": "max-planck-school-of-photonics-phd-2027",
-  "n": "Max Planck School of Photonics (Germany): PhD program, 2027 start",
-  "nom": false,
-  "s": "open",
-  "src": "other:mpsp-phd-2027",
-  "stages": [
-   "gr"
-  ],
-  "u": "https://photonics.maxplanckschools.org/application",
-  "unv": "The MPSP application page does not state the stipend or funding amount.",
-  "us": false
- },
- {
   "a": "2 years tuition/fees + $42,000/yr stipend + paid visit to Meta",
   "added": "2026-10-03",
   "c": "Industry",
@@ -7897,6 +7867,36 @@
   ],
   "u": "https://simpler.grants.gov/opportunity/09413154-0d72-4645-a9f8-ae4d8b10982b",
   "us": false
+ },
+ {
+  "a": "Stipend from $95,000 a year (higher with post-PhD experience), plus $5,000 a year for travel and professional development",
+  "added": "2026-12-02",
+  "c": "Fellowship",
+  "checked": "2026-12-02",
+  "d": "2027-02-01",
+  "dt": "Current cycle closes Feb 1, 2027, 5:00 pm ET; later cycles close May 1, Aug 1 and Nov 1",
+  "e": "Postdoctoral fellowships at Air Force Research Laboratory sites, including materials, photonics and optics, electronics and devices, and physics. Open only to US citizens; 12 months, renewable for a second year.",
+  "f": "National Academies of Sciences, Engineering, and Medicine / Air Force Research Laboratory",
+  "fields": [
+   "phot",
+   "mat",
+   "dev",
+   "cmx",
+   "energy"
+  ],
+  "id": "nasem-air-force-science-technology-fellowship",
+  "n": "National Academies: Air Force Science & Technology Fellowship Program (AF STFP)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "prize",
+  "region": "US",
+  "s": "open",
+  "src": "other:nasem-afstfp",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.nationalacademies.org/programs/PGA-FP-18-P-27/application-process",
+  "us": true
  },
  {
   "a": "2-year fixed-term position with possibility of extension; salary per Danish state academic agreement, supplement negotiable",
@@ -11118,8 +11118,8 @@
   "added": "2026-10-20",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Full consideration for applications by Dec 1, 2026; open until filled; start Sep 1, 2027",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; open until filled",
   "e": "Independent three-year fellowship in particle theory, condensed matter theory, quantum information or quantum gravity, including computational and machine-learning methods. PhD no more than five years before Sep 1, 2027; no citizenship restriction stated.",
   "f": "New York University, Carl Feinberg Institute for Theoretical Physics",
   "fields": [
@@ -11133,7 +11133,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3215723",
   "stages": [
    "pd"
@@ -11176,8 +11176,8 @@
   "added": "2026-11-18",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Review begins Dec 1, 2026 and continues until filled",
+  "d": null,
+  "dt": "Review began Dec 1, 2026; continues until filled",
   "e": "Postdoc on a quantum many-body theory project in Masaki Oshikawa's group (field theory, mathematical and numerical methods, quantum information and condensed matter). No citizenship limit stated.",
   "f": "Ohio State University, Department of Physics",
   "fields": [
@@ -11190,7 +11190,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33467",
   "stages": [
    "pd"
@@ -11263,8 +11263,8 @@
   "added": "2026-10-14",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026; closes once the position is filled",
+  "d": null,
+  "dt": "Listed deadline was Dec 1, 2026; closes once the position is filled",
   "e": "Experimental post on NV-center diamond and magnetically levitated hybrid spin-mechanical systems, aimed at macroscopic non-classical motional states and gravity/inertial sensing. Requires a PhD in physics or a related field and more than 5 years of post-PhD research experience; no citizenship restriction stated.",
   "f": "Okinawa Institute of Science and Technology, Quantum Machines Unit (Jason Twamley)",
   "fields": [
@@ -11277,7 +11277,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:quantiki-oist-qmu-diamond",
   "stages": [
    "pd"
@@ -13915,8 +13915,8 @@
   "added": "2026-10-07",
   "c": "Instrumentation",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Macromolecular crystallography proposals due Dec 1, 2026 (also Apr 1, Jul 1); X-ray/VUV proposals due May 1, Aug 1 and Oct 1 each year",
+  "d": "2027-04-01",
+  "dt": "Macromolecular crystallography proposals due Apr 1 and Jul 1, 2027; X-ray/VUV proposals due May 1, Aug 1 and Oct 1 each year",
   "e": "Standard general user proposals for x-ray/VUV beamlines (spectroscopy, scattering, imaging of materials) and macromolecular crystallography at SSRL, submitted through the user portal three times a year; proposals can request beamtime for up to two years.",
   "f": "SLAC National Accelerator Laboratory / Stanford Synchrotron Radiation Lightsource (DOE BES)",
   "fields": [
@@ -14346,8 +14346,8 @@
   "added": "2026-11-11",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration; rolling after",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; applications considered as they arrive",
   "e": "Two postdoctoral fellowships at TIFR in theoretical condensed matter and quantum information on quantum matter far from equilibrium. PhD in physics or a related field, completed or near completion.",
   "f": "Simons Targeted Research Group on the Non-Equilibrium Frontier / Tata Institute of Fundamental Research",
   "fields": [
@@ -14360,7 +14360,7 @@
   "nom": false,
   "pt": "prize",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:noneq-tifr",
   "stages": [
    "pd"
@@ -14482,6 +14482,33 @@
   ],
   "u": "https://inspirehep.net/jobs/3214918",
   "unv": "INSPIRE marked its listing closed at its Nov 10, 2026 deadline field without saying why; there is no separate host ad. The full ad text (rechecked Nov 30, 2026) says applications before Nov 3 got full consideration and the position remains open until filled.",
+  "us": false
+ },
+ {
+  "a": "TV-L E13 (100%), 2 years, extendable by 2 years",
+  "added": "2026-12-02",
+  "c": "Group postdoc",
+  "checked": "2026-12-02",
+  "d": "2026-12-21",
+  "dt": "Apply by Dec 21, 2026; later applications may be considered until filled",
+  "e": "Up to four theory postdocs on quantum key distribution security proofs and satellite QKD modelling in the QUBE consortium, hosted by Anna Pappa's group (TU Berlin) and Dagmar Bruß's group (HHU Düsseldorf). Open to PhDs (or near completion) in physics, computer science, mathematics or related fields; citizens of countries listed under Section 13(1) No. 17 of the German Security Clearance Act cannot be considered.",
+  "f": "TU Berlin and Heinrich Heine University Düsseldorf",
+  "fields": [
+   "qp"
+  ],
+  "id": "tu-berlin-hhu-qube-satellite-qkd-theory-postdocs",
+  "n": "TU Berlin / HHU Düsseldorf: Postdoctoral Researchers (up to 4) in the Theory of Satellite-Based Quantum Communication (QUBE)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-tub-hhu-qube-qkd-postdocs",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://quantiki.org/position/postdoctoral-researchers-4-positions-theory-satellite-based-quantum-communication",
+  "unv": "No separate host ad found; applications go by email (Quantiki posting dated Dec 1, 2026).",
   "us": false
  },
  {
@@ -14643,8 +14670,8 @@
   "added": "2026-10-16",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration; review continues until filled",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; review continues until all fellowships are filled",
   "e": "Two-year (renewable to three) fellowship combining AI/ML with chemistry, physics, biology or materials science for climate-related problems, starting spring/summer 2027. Open to PhDs awarded between January 2025 and August 2027 in AI/ML/data science or a physical/biological science.",
   "f": "UC Berkeley, Bakar Institute of Digital Materials for the Planet",
   "fields": [
@@ -14657,7 +14684,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33100",
   "stages": [
    "pd"
@@ -14698,8 +14725,8 @@
   "added": "2026-11-11",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration; rolling after",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; applications considered as they arrive",
   "e": "Two-year fellowship (possible third year) in quantum error correction, mixed-state phases and many-body entanglement; fellows may pursue their own directions. PhD in physics, CS, math or a related field, completed or near completion; start by Sep 1, 2027.",
   "f": "Simons Targeted Research Group on the Non-Equilibrium Frontier / UC Davis",
   "fields": [
@@ -14712,7 +14739,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "other:noneq-davis-kim",
   "stages": [
    "pd"
@@ -15078,8 +15105,8 @@
   "added": "2026-10-24",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Review begins Dec 1, 2026; continues until filled",
+  "d": null,
+  "dt": "Review began Dec 1, 2026; continues until filled",
   "e": "Postdoc with Yannick Meurice's group, funded through the HEP-QIS Quantum Outposts, on quantum computation/simulation of lattice gauge theories. Requires a PhD in theoretical/computational physics or related field by appointment.",
   "f": "University of Iowa",
   "fields": [
@@ -15092,7 +15119,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3217910",
   "stages": [
    "pd"
@@ -15191,8 +15218,8 @@
   "added": "2026-10-03",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 for full consideration; apply through the UMD Workday posting (AJO does not take applications); applications may be considered until the positions are filled",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; may be considered until positions are filled (apply via UMD Workday)",
   "e": "Postdoctoral fellowship at QuICS (UMD–NIST) in any area of quantum information processing, theory or experiment, working with one or more QuICS Fellows. No citizenship restriction stated.",
   "f": "University of Maryland / NIST Joint Center for Quantum Information and Computer Science (QuICS)",
   "fields": [
@@ -15203,7 +15230,7 @@
   "n": "QuICS Hartree Postdoctoral Fellowship",
   "nom": false,
   "pt": "prize",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32926",
   "stages": [
    "pd"
@@ -15435,8 +15462,8 @@
   "added": "2026-10-07",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Dec 1, 2026 (AJO); applications considered until positions filled",
+  "d": null,
+  "dt": "AJO date was Dec 1, 2026; applications considered until positions are filled",
   "e": "Postdoctoral positions in the Klinovaja/Loss group covering quantum condensed matter theory, topological matter, spin qubits, spintronics and quantum information. PhD required or expected within a year; CV, research statement, publication list and 2 letters.",
   "f": "University of Basel, Condensed Matter Theory and Quantum Computing group",
   "fields": [
@@ -15448,7 +15475,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:21540",
   "stages": [
    "pd"
@@ -15462,8 +15489,8 @@
   "added": "2026-09-30",
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "2026/12/01 23:59:59 (time zone not stated on page) for full consideration; may be considered until filled",
+  "d": null,
+  "dt": "Full consideration was Dec 1, 2026; may be considered until filled",
   "e": "Theoretical AMO physics with quantum information, condensed matter and quantum thermodynamics. CV, 2-page statement, 3 letters.",
   "f": "University of Maryland, Joint Quantum Institute / QuICS",
   "fields": [
@@ -15475,7 +15502,7 @@
   "n": "University of Maryland: Theoretical Quantum Optics Fellowship",
   "nom": false,
   "pt": "prize",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32552",
   "stages": [
    "pd"
@@ -15697,8 +15724,8 @@
   "added": "2026-10-23",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Review begins after Dec 1, 2026; until filled",
+  "d": null,
+  "dt": "Review began after Dec 1, 2026; continues until filled",
   "e": "Postdoc in the USC theoretical physics group in high energy theory or condensed matter/quantum information theory (QFT, CFT, quantum matter, quantum information, string theory, quantum gravity). PhD required; no citizenship restriction stated.",
   "f": "University of Southern California, Department of Physics and Astronomy",
   "fields": [
@@ -15712,7 +15739,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33209",
   "stages": [
    "pd"
@@ -15994,63 +16021,6 @@
   "us": false
  },
  {
-  "a": "salary commensurate with experience; fixed-term trainee appointment",
-  "added": "2026-11-08",
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Application deadline Dec 1, 2026 (per Quantiki listing); UTRGV may stop accepting applications early",
-  "e": "Postdoc in the Department of Physics and Astronomy for theoretical research on quantum optics of correlated electronic systems, quantum materials and superconductivity, working with experimental groups. Requires a PhD in physics or a related field by the start date; in-person on campus.",
-  "f": "University of Texas Rio Grande Valley",
-  "fields": [
-   "amo",
-   "cmt"
-  ],
-  "id": "utrgv-postdoc-theoretical-amo-cmt",
-  "n": "University of Texas Rio Grande Valley: Postdoctoral Fellow, Theoretical AMO/Condensed Matter Physics",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:utrgv-52936",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://careers.utrgv.edu/postings/52936",
-  "unv": "Dec 1, 2026 deadline appears on the Quantiki ad (posted 2026-11-07) but not on the UTRGV posting, which lists no close date; posting available date 2026-10-26; duration not stated.",
-  "us": false
- },
- {
-  "a": "$400,000",
-  "added": "2026-09-30",
-  "c": "Foundation",
-  "checked": "2026-10-21",
-  "d": "2026-12-01",
-  "dt": "Institutional nomination due Dec 1, 2026; full application Feb 1, 2027.",
-  "e": "Junior faculty in basic biomedical sciences, nominated by their institution; relevant to biophysics.",
-  "f": "Vallee Foundation",
-  "fields": [
-   "bio"
-  ],
-  "id": "vallee-scholars-2027",
-  "n": "Vallee Scholars 2027",
-  "nom": true,
-  "s": "open",
-  "src": "other:vallee-2027",
-  "stages": [
-   "tt"
-  ],
-  "u": "https://yale.infoready4.com/",
-  "unv": "The Dec 1, 2026 nomination deadline and the $400,000 award are confirmed in the Vallee Foundation's 2027 call for nominations (copy posted by UW-Madison); the Feb 1, 2027 full-application date comes from Yale's Sep 30, 2026 newsletter. From Oct 21 to Nov 23, 2026 the Vallee Foundation site could not be reached (valleefoundation.org returned HTTP 503 or no connection on Nov 23 and no connection on Nov 30, 2026), and the InfoReady listing could not be read without a login.",
-  "us": false,
-  "yale": {
-   "d": "2026-10-05",
-   "t": "Yale limited submission: internal application due Oct 5, 2026 on InfoReady.",
-   "u": "https://yale.infoready4.com/"
-  }
- },
- {
   "a": "Not stated",
   "added": "2026-11-11",
   "c": "Group postdoc",
@@ -16083,8 +16053,8 @@
   "added": "2026-11-11",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Review date Dec 1, 2026; posted Nov 6, 2026",
+  "d": null,
+  "dt": "Review began Dec 1, 2026; the listing is still active",
   "e": "Postdoc in the Programmable Cloud Laboratory node working on AI-guided design-build-test workflows for dielectric meta-optics, with plasmonics and thin-film lithium niobate. Requires a PhD awarded no more than four years before the start date in EE, optics, materials science, physics or a related field.",
   "f": "Virginia Tech, Bradley Dept. of Electrical and Computer Engineering",
   "fields": [
@@ -16098,7 +16068,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "other:chronicle-38064113",
   "stages": [
    "pd"
@@ -16254,8 +16224,8 @@
   "added": "2026-11-06",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-01",
-  "dt": "Apply by Dec 1, 2026; applications considered until all positions are filled",
+  "d": null,
+  "dt": "Apply-by date was Dec 1, 2026; applications considered until all positions are filled",
   "e": "Experimental postdoc building superconducting-qubit quantum computers: novel qubits such as fluxonium, long-range couplers, error-correction codes, fabrication and readout. Open to applicants with a PhD in a related field; no citizenship limit stated.",
   "f": "Walther-Meißner-Institute, Bavarian Academy of Sciences and Humanities (Munich Quantum Valley)",
   "fields": [
@@ -16268,7 +16238,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3223566",
   "stages": [
    "pd"
