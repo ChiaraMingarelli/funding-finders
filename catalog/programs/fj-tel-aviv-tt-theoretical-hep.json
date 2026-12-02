@@ -6,8 +6,8 @@
  ],
  "c": "Faculty job",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "Full consideration by Dec 1, 2026; open until filled",
+ "d": null,
+ "dt": "Full consideration was Dec 1, 2026; open until filled",
  "e": "Tenure-track position in theoretical high-energy physics focused on quantum field theory and string theory. No citizenship limit stated.",
  "f": "Tel Aviv University",
  "fields": [
@@ -18,7 +18,7 @@
  "nfit": "Low",
  "nom": false,
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32629",
  "stages": [
   "fj"

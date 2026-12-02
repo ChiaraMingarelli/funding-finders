@@ -11,8 +11,8 @@
  ],
  "c": "Fellowship",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "AJO deadline 2026-12-01; review begins 2026-12-01; first-round offers in January; start September 2027",
+ "d": null,
+ "dt": "Review began Dec 1, 2026; AJO still accepting applications (listed until Feb 28, 2027); first-round offers in January",
  "e": "Postdoctoral McDonald Institute Theory Fellowships and McDonald Institute-CITA Theory Fellowships at UVic in theoretical astroparticle physics and cosmology, including astrophysical probes of dark matter and neutrino phenomenology, with freedom for independent research. Open to recent PhDs; no citizenship restriction stated.",
  "f": "University of Victoria, Dept. of Physics & Astronomy, Theoretical Physics Group (with UVic Particle Theory Group and Astronomy Research Centre); fellowships allocated by the McDonald Institute",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "prize",
  "region": "Canada",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33026",
  "stages": [
   "pd"

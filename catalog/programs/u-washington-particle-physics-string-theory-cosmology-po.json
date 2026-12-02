@@ -13,8 +13,8 @@
  ],
  "c": "Group postdoc",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "Dec 1, 2026 for full consideration",
+ "d": null,
+ "dt": "Last deadline Dec 1, 2026 (full consideration); the Interfolio page could not be read on Dec 2, 2026",
  "e": "Theoretical high-energy physics, astroparticle physics and cosmology. Requires a PhD in physics or a related field.",
  "f": "University of Washington, Seattle; PST&C group; contacts Isabel Garcia-Garcia, Marilena Loverde",
  "fields": [
@@ -28,7 +28,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "watch",
  "src": "inspire:3208407",
  "stages": [
   "pd"

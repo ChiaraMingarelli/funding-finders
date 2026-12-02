@@ -8,8 +8,8 @@
  ],
  "c": "Group postdoc",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "Review begins after Dec 1, 2026; until filled",
+ "d": null,
+ "dt": "Review began after Dec 1, 2026; continues until filled",
  "e": "Postdoc in the USC theoretical physics group in high energy theory or condensed matter/quantum information theory (QFT, CFT, quantum matter, quantum information, string theory, quantum gravity). PhD required; no citizenship restriction stated.",
  "f": "University of Southern California, Department of Physics and Astronomy",
  "fields": [
@@ -23,7 +23,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33209",
  "stages": [
   "pd"

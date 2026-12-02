@@ -7,8 +7,8 @@
  ],
  "c": "Fellowship",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "Dec 1, 2026; reviewed until filled",
+ "d": null,
+ "dt": "Dec 1, 2026 deadline; applications reviewed until filled",
  "e": "Senior postdoctoral fellowship in theoretical and experimental particle physics starting fall 2027, 2 years plus possible third; fellow also helps coordinate PITT PACC visitors, seminars and workshops. PhD required.",
  "f": "University of Pittsburgh, PITT PACC (Particle Physics, Astrophysics and Cosmology Center)",
  "fields": [
@@ -21,7 +21,7 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32976",
  "stages": [
   "pd"

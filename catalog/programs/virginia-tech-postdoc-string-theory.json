@@ -7,8 +7,8 @@
  ],
  "c": "Group postdoc",
  "checked": "2026-11-30",
- "d": "2026-12-01",
- "dt": "Apply by Dec 1, 2026",
+ "d": null,
+ "dt": "Review began Dec 1, 2026; the Virginia Tech posting is still open with no closing date",
  "e": "Postdoctoral associate or research associate (depending on experience) with the Virginia Tech string group, working on string compactifications, F-theory, sigma models, string geometry and phenomenology. Applicants need a doctorate by the start date; the research associate level requires prior postdoc experience.",
  "f": "Virginia Tech, Department of Physics",
  "fields": [
@@ -20,7 +20,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33292",
  "stages": [
   "pd"
