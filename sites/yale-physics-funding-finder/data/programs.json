@@ -2771,81 +2771,6 @@
   "us": false
  },
  {
-  "a": "$250,000 unrestricted to one laureate per category; $15,000 to each of 5 finalists",
-  "added": "2026-09-30",
-  "aud": [
-   "yale",
-   "radar",
-   "ap",
-   "ast"
-  ],
-  "c": "Prize",
-  "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Nominations Oct 7 to Dec 2, 2026 (11:59 pm PT); age-limit exception and past-finalist eligibility requests by Nov 11, 2026; letters of support due Dec 16, 2026 (11:59 pm PT).",
-  "e": "Tenured or tenure-track faculty (or equivalent) with a doctorate who are active PIs at a US institution. Age rule for 2027: born in or after 1985* (the cutoff moves one year each cycle; it was 1984 for 2026). *Age-limit exceptions are considered only in exceptional circumstances, on a detailed written request from Yale to the NY Academy of Sciences by Nov 11, 2026. Yale nominates one person per category (Life Sciences, Physical Sciences & Engineering, Chemical Sciences). No citizenship requirement stated; unsuccessful past nominees can be re-nominated.",
-  "f": "Blavatnik Family Foundation / NY Academy of Sciences",
-  "fields": [
-   "all"
-  ],
-  "id": "blavatnik-national-awards-for-young-scientists-2027",
-  "n": "Blavatnik National Awards for Young Scientists (2027)",
-  "nfit": "Low",
-  "nom": true,
-  "s": "open",
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "u": "https://blavatnikawards.org/awards/national-awards/nomination-guidelines/",
-  "us": false,
-  "yale": {
-   "d": "2026-10-28",
-   "t": "Yale limited submission: internal application due Oct 28, 2026 on InfoReady. Questions: internal.proposals@yale.edu.",
-   "u": "https://yale.infoready4.com/"
-  }
- },
- {
-  "a": "$30,000 unrestricted to each of 3 laureates; $10,000 to each of 6 finalists",
-  "added": "2026-09-30",
-  "aud": [
-   "yale",
-   "ng",
-   "ap",
-   "ast"
-  ],
-  "c": "Prize",
-  "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Nominations Oct 7 to Dec 2, 2026 (11:59 pm ET); age-limit exception requests by Nov 11, 2026; letters of support due Dec 16, 2026 (11:59 pm ET).",
-  "e": "Postdoctoral-rank scientists (doctorate, in a temporary mentored training position) at eligible institutions in New York, New Jersey or Connecticut; no citizenship or residency requirement. Age rule: born in or after 1985* for 2027 (it was 1984 for 2026). *Age-limit exceptions are considered only in exceptional circumstances, on a detailed written request from the nominating institution. Categories: Life Sciences, Physical Sciences & Engineering, Chemical Sciences. Yale may nominate up to 15 across the categories; self-nomination not allowed; past finalists can be re-nominated.",
-  "f": "Blavatnik Family Foundation / NY Academy of Sciences",
-  "fields": [
-   "all"
-  ],
-  "id": "blavatnik-regional-awards-for-young-scientists-2027",
-  "n": "Blavatnik Regional Awards for Young Scientists (2027)",
-  "nfit": "Low",
-  "ng": {
-   "e": "Postdoctoral-rank scientists (doctorate, in a temporary mentored training position) at eligible institutions in New York, New Jersey or Connecticut; no citizenship or residency requirement. Age rule: born in or after 1985* for 2027 (it was 1984 for 2026). *Age-limit exceptions are considered only in exceptional circumstances, on a detailed written request from the nominating institution. Categories: Life Sciences, Physical Sciences & Engineering, Chemical Sciences. Each institution may nominate up to 15; self-nomination not allowed; past finalists can be re-nominated."
-  },
-  "nom": true,
-  "pt": "other",
-  "region": "US",
-  "s": "open",
-  "src": "other:blavatnik-regional-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://blavatnikawards.org/awards/regional-awards/nomination-guidelines/",
-  "us": false,
-  "yale": {
-   "d": "2026-10-28",
-   "t": "Yale limited submission: internal application due Oct 28, 2026 on InfoReady. Questions: internal.proposals@yale.edu.",
-   "u": "https://yale.infoready4.com/"
-  }
- },
- {
   "a": "Can cover local expenses, transport and domestic/international airfare, depending on need and funds.",
   "added": "2026-09-28",
   "c": "Visiting program",
@@ -3234,41 +3159,6 @@
   "u": "https://www.stsci.edu/stsci-research/fellowships/brinson-prize-fellowship-program",
   "unv": "Next cycle not posted; the STScI page (read Nov 30, 2026) lists 14 host institutions.",
   "us": false
- },
- {
-  "a": "Up to $300,000 in total, including 15% overhead, for 2 to 4 years, shared by the US and Israeli partners",
-  "added": "2026-10-21",
-  "aud": [
-   "yale",
-   "ap",
-   "ast"
-  ],
-  "c": "Foundation",
-  "checked": "2026-10-21",
-  "d": "2026-12-02",
-  "dt": "Applications due Dec 2, 2026, 5 pm Israel time (10 am ET), submitted through the institution; the exact and physical sciences are open only in even years",
-  "e": "Joint grants for a US and an Israeli scientist who collaborate on basic research; the 2026 competition covers the exact and physical sciences, including physics (astronomy, astrophysics and cosmology among its areas). Both PIs must hold a PhD or equivalent and a faculty or equivalent post at a non-profit institution; graduate students and postdocs cannot apply.",
-  "f": "United States-Israel Binational Science Foundation (BSF)",
-  "fields": [
-   "all"
-  ],
-  "id": "bsf-research-grants-physical-sciences-2026",
-  "n": "US-Israel BSF Research Grants: Exact and Physical Sciences (2026 competition)",
-  "nom": false,
-  "s": "open",
-  "src": "other:bsf-research-grants-2026",
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "u": "https://www.bsf.org.il/funding-opportunities/bsf-research-grants/area-of-research/",
-  "unv": "bsf.org.il blocked automated access (HTTP 403 / \"Just a moment\" check) on Oct 21, Oct 26, Nov 2 and Nov 9, 2026. The Dec 2, 2026 deadline, the $300,000 cap and the even-year rule come from search results of BSF pages and match Yale's InfoReady listing; BSF's calendar and Bar-Ilan University's research authority list Nov 18, 2026 for the BSF regular research program, so confirm the date with BSF. HTTP 403 again on Nov 16, 2026. HTTP 403 again on Nov 23, 2026. HTTP 403 again on Nov 30, 2026.",
-  "us": false,
-  "yale": {
-   "d": null,
-   "t": "Not a limited submission. Yale applicants should contact Zandra Ruiz (zandra.ruiz@yale.edu), Corporate and Foundation Relations, before applying.",
-   "u": "https://yale.infoready4.com/#competitionDetail/2039561"
-  }
  },
  {
   "a": "Salary per UB/Research Foundation policy (not listed); 1 year, renewable for a second",
@@ -4527,41 +4417,6 @@
    "gr"
   ],
   "u": "https://chateaubriand-fellowship.org/stem-application/",
-  "us": false
- },
- {
-  "a": "Synchrotron beamtime (peer-reviewed)",
-  "added": "2026-10-07",
-  "aud": [
-   "yale",
-   "ap"
-  ],
-  "c": "Instrumentation",
-  "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Proposals were due Nov 18, 2026; beam time requests for active proposals due Dec 2, 2026; run Jan 27 – Mar 30, 2027",
-  "e": "Peer-reviewed x-ray beamtime at the Cornell synchrotron for materials, structural biology and other research, submitted through BeamPASS; a proposal stays active for two years. Open to outside research groups, with in-person, remote or mail-in access.",
-  "f": "Cornell High Energy Synchrotron Source (NSF, AFRL and NIH partner program)",
-  "fields": [
-   "cmx",
-   "mat",
-   "bio",
-   "inst"
-  ],
-  "id": "chess-general-user-2027-1",
-  "n": "CHESS General User Proposals – Winter 2027 run (2027_1)",
-  "nom": false,
-  "pt": "other",
-  "s": "open",
-  "src": "other:chess-gup",
-  "stages": [
-   "tt",
-   "ten",
-   "pd",
-   "gr"
-  ],
-  "u": "https://www.chess.cornell.edu/users/chess-deadlines",
-  "unv": "User fees and eligibility details for non-US institutions were not confirmed on the pages read",
   "us": false
  },
  {
@@ -6397,38 +6252,6 @@
    "pd"
   ],
   "u": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8618",
-  "us": false
- },
- {
-  "a": "10 months from Mar 1, 2027; salary under the Danish academic agreement",
-  "added": "2026-11-25",
-  "aud": [
-   "yale",
-   "ng",
-   "ap"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Deadline Dec 2, 2026",
-  "e": "Postdoc on NEMS tuning of thin-film lithium niobate photonic-crystal cavities for programmable photonic circuits. DTU may run open-source background checks for export-controlled technology.",
-  "f": "Technical University of Denmark, DTU Electro (Mikkel Heuck, REPEAT project)",
-  "fields": [
-   "phot",
-   "dev"
-  ],
-  "id": "dtu-8628-nems-tfln-programmable-photonics",
-  "n": "DTU Electro: Postdoc in nanoelectromechanical control of cavity-based programmable photonics",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:dtu-8628-nems-tfln-programmable-photonics",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8628",
   "us": false
  },
  {
@@ -12308,6 +12131,39 @@
   "us": false
  },
  {
+  "a": "From JPY 400,000/month; renewable until Mar 31, 2029 at the latest",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2027-01-15",
+  "dt": "Deadline Jan 15, 2027 (via AJO)",
+  "e": "Postdoc in Mihoko Nojiri's group on the JST ARiSE project \"AI for Mathematics and Physics\", developing AI-based scientific inference for particle physics and astrophysics. Background in particle physics and astrophysics required; no citizenship limit stated.",
+  "f": "KEK, Theory Center, Institute of Particle and Nuclear Studies",
+  "fields": [
+   "ppt",
+   "astro",
+   "ds"
+  ],
+  "id": "kek-nojiri-ai-particle-astro-postdoc",
+  "n": "KEK Theory Center: Postdoc in AI for particle physics and astrophysics (Nojiri group, JST ARiSE)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33553",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33553",
+  "us": false
+ },
+ {
   "a": "Salary 'comparable to other prestigious institutions' (not stated); annual contract, up to 3 years",
   "added": "2026-11-11",
   "aud": [
@@ -12376,6 +12232,38 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33352",
   "unv": "Salary not stated (\"comparable to other prestigious institutions\")."
+ },
+ {
+  "a": "Postdoctoral researcher; time at Fermilab possible",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2026-12-15",
+  "dt": "Review begins Dec 15, 2026; open until filled",
+  "e": "Postdoc with Richard Hill on neutrino interactions, precision tests and new-physics searches, using effective field theory and quantum computation. Recent PhDs in particle phenomenology or quantum computing applied to fundamental physics may apply; no citizenship limit stated.",
+  "f": "University of Kentucky, Particle and Nuclear Physics groups",
+  "fields": [
+   "ppt",
+   "nut"
+  ],
+  "id": "kentucky-hill-particle-theory-quantum-computing-postdoc",
+  "n": "University of Kentucky: Postdoc in Theoretical Particle Physics (Hill group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33585",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33585",
+  "unv": "Salary not stated.",
+  "us": false
  },
  {
   "a": "Salary not stated (competitive salary and housing allowance); 24 months",
@@ -14136,6 +14024,41 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32720",
   "unv": "Research areas beyond 'fundamental theoretical physics' not listed; AJO listing showed Oct 15 deadline but posting gives Dec 15, 2026"
+ },
+ {
+  "a": "200,000–250,000 roubles/month after tax plus 250,000–350,000 roubles/year for research; 2 years (+1)",
+  "added": "2026-12-03",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2027-02-01",
+  "dt": "Deadline Feb 1, 2027 (via AJO); start autumn 2027",
+  "e": "Institute postdocs in quantum field theory, mathematical physics, particle theory, CFT and holography, string theory, gravity and cosmology. PhD in physics before the start; no citizenship limit stated.",
+  "f": "M.V. Lomonosov Moscow State University, Institute for Theoretical and Mathematical Physics",
+  "fields": [
+   "ppt",
+   "grav"
+  ],
+  "id": "lomonosov-msu-itmp-theoretical-physics-postdoc",
+  "n": "Lomonosov Moscow State University ITMP: Postdocs in theoretical and mathematical physics",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33542",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33542",
+  "us": false
  },
  {
   "a": "min $97,000; 2 years + 3rd",
@@ -20120,6 +20043,38 @@
   "us": false
  },
  {
+  "a": "About NT$80,000/month plus NT$200,000/year research allowance; 2 years, extendable to 3",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng",
+   "ap",
+   "ast"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-03",
+  "d": "2027-02-15",
+  "dt": "Deadline Feb 15, 2027 (AJO lists Feb 14); application form, proposal and a letter of consent from an NTHU faculty collaborator",
+  "e": "Independent postdoctoral fellowship (up to one in physics and one in astronomy each year) for researchers within five years of the PhD, with an NTHU faculty member as collaborator. No citizenship limit stated.",
+  "f": "National Tsing Hua University, Department of Physics and Institute of Astronomy",
+  "fields": [
+   "all"
+  ],
+  "id": "nthu-zaiwu-postdoctoral-fellowship",
+  "n": "National Tsing Hua University: Zaiwu Postdoctoral Fellowship in Physics and Astronomy",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33587",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33587",
+  "us": false
+ },
+ {
   "a": "Salary not listed",
   "added": "2026-10-07",
   "aud": [
@@ -21943,6 +21898,81 @@
   }
  },
  {
+  "a": "Postdoc starting by Nov 1, 2027 (as early as Mar 2027); salary described as internationally competitive",
+  "added": "2026-12-03",
+  "asub": [
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2026-12-21",
+  "dt": "Expressions of interest due Dec 21, 2026; formal selection follows university rules",
+  "e": "Postdoc in Leonardo Gualtieri's group on the PRIN project ET-STAR (Einstein Telescope): strong-field tests of gravity with GW signals from binary black holes, fundamental physics and astrophysics. Send CV, research statement and referees through the online form; no citizenship limit stated.",
+  "f": "University of Pisa, Department of Physics",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "pisa-gualtieri-et-star-gw-theory-postdoc",
+  "n": "University of Pisa: Postdoc in gravitational-wave theory and phenomenology (ET-STAR, Gualtieri group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-pisa-gualtieri-et-star",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/01/expression-of-interest-postdoctoral-position-in-gravitational-wave-theory-and-phenomenology-at-the-university-of-pisa/",
+  "unv": "Expression-of-interest call; duration and salary not stated in the post.",
+  "us": false
+ },
+ {
+  "a": "Two-year postdoc starting by Nov 1, 2027 (as early as Mar 2027); salary described as internationally competitive",
+  "added": "2026-12-03",
+  "asub": [
+   "he",
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2026-12-21",
+  "dt": "Expressions of interest due Dec 21, 2026; formal selection follows university rules",
+  "e": "Postdoc in Angelo Ricciardone's group on the PRIN project ET-STAR (Einstein Telescope): early-universe cosmology, stochastic GW backgrounds, GW data analysis and GW-LSS cross-correlation. Send CV, research statement and two referees through the online form; no citizenship limit stated.",
+  "f": "University of Pisa, Department of Physics",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "pisa-ricciardone-et-star-gw-cosmology-postdoc",
+  "n": "University of Pisa: Postdoc in cosmology, gravitational waves and data analysis (ET-STAR, Ricciardone group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3235815",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://forms.gle/NujhZnitKw7GTp98A",
+  "unv": "Expression-of-interest call; exact salary not stated.",
+  "us": false
+ },
+ {
   "a": "not listed (salary and research funds provided)",
   "added": "2026-10-13",
   "asub": [
@@ -22308,6 +22338,42 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33179",
   "unv": "Apply via AJO; start Summer to Fall 2027.",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral Scholar starting fall 2027",
+  "added": "2026-12-03",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2027-01-01",
+  "dt": "Full consideration by Jan 1, 2027; apply on both Workday and AJO",
+  "e": "Postdoc in Carlos Blanco's group on direct probes of physics beyond the Standard Model, including new dark-matter detection methods, sub-GeV dark matter and astrophysical searches. PhD in physics, astronomy or a related field required; no citizenship limit stated.",
+  "f": "Pennsylvania State University, Department of Physics",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "psu-blanco-particle-astroparticle-theory-postdoc",
+  "n": "Penn State: Postdoc in Theoretical Particle and Astroparticle Physics (Blanco group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33582",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33582",
+  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -22729,35 +22795,6 @@
   "us": false
  },
  {
-  "a": "$5,000 cash prize plus membership in the Cottrell Scholar community (eligible for Cottrell STAR, IMPACT and SEED awards)",
-  "added": "2026-10-21",
-  "aud": [
-   "yale",
-   "ap",
-   "ast"
-  ],
-  "c": "Prize",
-  "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Nomination package due Dec 2, 2026 (submitted by the nominating Cottrell Scholar or Holland awardee via the RCSA PRISM portal)",
-  "e": "Recognizes tenured faculty in chemistry, physics or astronomy (or closely related physical sciences) at a US or Canadian research university or primarily undergraduate institution with strong records in research, teaching, mentoring and leadership. Nomination by a Cottrell Scholar or Holland awardee only (no self-nominations); past Cottrell Scholars are not eligible.",
-  "f": "Research Corporation for Science Advancement (RCSA)",
-  "fields": [
-   "all"
-  ],
-  "id": "rcsa-robert-holland-jr-award-2027",
-  "n": "RCSA Robert Holland Jr. Award for Research and Leadership Excellence",
-  "nom": true,
-  "s": "open",
-  "src": "other:rcsa-holland-award",
-  "stages": [
-   "ten"
-  ],
-  "u": "https://rescorp.org/cottrell-scholars/robert-holland-jr-award/",
-  "unv": "The RCSA Awards Calendar listed Nov 4, 2026; the Holland Award page (checked Nov 5, 2026) says 2027 applications are due Dec 2, 2026, so the row uses Dec 2.",
-  "us": false
- },
- {
   "a": "Up to $1M total over 2 years per team; 3–4 teams in the pilot year",
   "added": "2026-09-30",
   "aud": [
@@ -22789,6 +22826,37 @@
    "d": null,
    "t": "Yale applicants should contact Yale Corporate and Foundation Relations before applying (Yale funding newsletter, Oct 7, 2026)."
   }
+ },
+ {
+  "a": "Two-year postdoc starting fall 2027",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2027-01-10",
+  "dt": "Deadline Jan 10, 2027; review begins Jan 11 and continues until filled",
+  "e": "Postdoc in precision perturbative QFT calculations (scattering amplitudes, phase-space integrals) in Andreas von Manteuffel's group. Apply through AJO with CV, publication list, research statement and three letters; no citizenship limit stated.",
+  "f": "University of Regensburg, High Energy Physics Unit",
+  "fields": [
+   "ppt"
+  ],
+  "id": "regensburg-von-manteuffel-hep-theory-postdoc",
+  "n": "University of Regensburg: Postdoc in High Energy Theory (von Manteuffel group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3236542",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/edelivery/6121",
+  "unv": "Salary not stated.",
+  "us": false
  },
  {
   "a": "Monthly salary plus discretionary work allowance of at least JPY 1,000,000 at hire; contract runs to the end of the 3rd fiscal year, renewable up to 4 years in total",
@@ -23290,8 +23358,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-11-30",
-  "d": "2026-12-02",
-  "dt": "Apply by Dec 2, 2026 for full consideration (Job ID 699003)",
+  "d": null,
+  "dt": "Full consideration was Dec 2, 2026 (Job ID 699003); selections anticipated by early spring",
   "e": "Two-year independent postdoctoral fellowship in radiation effects, electrical and electromagnetic sciences, high energy density science and pulsed power; PhD within the past three years or expected by the start date, with a 5-page research proposal. The fellow must be able to obtain a DOE Q clearance, which requires US citizenship, and must work onsite.",
   "f": "Sandia National Laboratories",
   "fields": [
@@ -23305,7 +23373,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "other:sandia-maxwell-2027",
   "stages": [
    "pd"
@@ -23544,6 +23612,38 @@
   ],
   "u": "https://rescorp.org/scialog/terrestrial-and-extraterrestrial-atmospheres/",
   "unv": "Co-sponsors, seed award amounts and any country limit are not stated on the initiative page (RCSA generally funds US and Canadian institutions).",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral positions",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": null,
+  "dt": "Reviewed on a rolling basis until filled",
+  "e": "Postdocs in the group of Shuai Yang and Zaochen Ye working on CMS and STAR data: quark-gluon plasma, ultra-peripheral collisions and exotic hadrons. PhD in experimental high-energy nuclear or particle physics with collider-experiment experience; no citizenship limit stated.",
+  "f": "South China Normal University, Institute of Quantum Matter",
+  "fields": [
+   "nux",
+   "ppx"
+  ],
+  "id": "scnu-iqm-cms-star-heavy-ion-postdoc",
+  "n": "South China Normal University: Postdocs in experimental high-energy nuclear physics (CMS/STAR)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "inspire:3235818",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3235818",
+  "unv": "Salary not stated; INSPIRE lists a closing date of Dec 1, 2027.",
   "us": false
  },
  {
@@ -24927,6 +25027,38 @@
   "us": false
  },
  {
+  "a": "Postdoctoral researcher",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2026-12-20",
+  "dt": "Deadline Dec 20, 2026; start Jan–Feb 2027",
+  "e": "Instrumentation postdoc in the Nuclear Structure and Energy group: design of the DESIR decay station at GANIL and commissioning of the STARS total absorption spectrometer, with GEANT4 simulations. Requires a PhD in nuclear physics by the start date and experience in nuclear instrumentation; no citizenship limit stated.",
+  "f": "SUBATECH (IMT Atlantique, Nantes Université, CNRS/IN2P3)",
+  "fields": [
+   "nux",
+   "inst"
+  ],
+  "id": "subatech-nantes-desir-tags-instrumentation-postdoc",
+  "n": "SUBATECH Nantes: Postdoc for the DESIR decay station and TAGS experiments",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3236540",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://univ-nantes.nous-recrutons.fr/poste/j6wpbubd4v-postdoctoral-researcher-at-subatech-for-desir-multipurpose-decay-station-and-preparation-of-first-tags-experiments-at-desir/",
+  "unv": "Salary and duration not stated in the INSPIRE listing.",
+  "us": false
+ },
+ {
   "a": "not listed",
   "added": "2026-09-30",
   "aud": [
@@ -25163,6 +25295,40 @@
   ],
   "u": "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-80-d-3-agigo-swift-fermi-and-tess-observatories-second-opportunities-in-roses-25/",
   "unv": "No Phase-2 budget date is posted (only invited proposers submit one). The call does not say whether students or postdocs may be PI, so institutional rules apply.",
+  "us": false
+ },
+ {
+  "a": "One year, renewable; expected two to three years",
+  "added": "2026-12-03",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": null,
+  "dt": "No deadline stated; apply through the Syracuse portal (AJO listing runs to Aug 31, 2027)",
+  "e": "Experimental postdoc in Wonjae Lee's lab building quantum sensing and simulation platforms with color centers in 2D materials. PhD in physics, engineering or a related field within the past five years; no citizenship limit stated.",
+  "f": "Syracuse University, Department of Physics",
+  "fields": [
+   "qp",
+   "cmx",
+   "amo"
+  ],
+  "id": "syracuse-lee-spin-defect-quantum-sensing-postdoc",
+  "n": "Syracuse University: Postdoc in quantum sensing and simulation with solid-state spin defects (Lee Lab)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "ajo:33580",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.sujobopps.com/postings/115247",
+  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -28105,6 +28271,41 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32849",
+  "us": false
+ },
+ {
+  "a": "Two years; €2,500–3,500/month before tax plus travel and research allowance",
+  "added": "2026-12-03",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-03",
+  "d": "2026-12-15",
+  "dt": "Deadline Dec 15, 2026 (application and two letters by email); start early fall 2027",
+  "e": "Postdoc with Daniele Oriti on the Templeton-funded project \"Open Quantum Systems and the Causal Structure of Reality\": quantum gravity and cosmology, quantum reference frames and spacetime emergence. PhD in physics or mathematics required; no citizenship limit stated.",
+  "f": "Universidad Complutense de Madrid, Department of Theoretical Physics",
+  "fields": [
+   "grav",
+   "ppt"
+  ],
+  "id": "ucm-madrid-oriti-quantum-gravity-postdoc",
+  "n": "Universidad Complutense de Madrid: Postdoc in gravitational physics, quantum gravity and foundations",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3236157",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3236157",
   "us": false
  },
  {
