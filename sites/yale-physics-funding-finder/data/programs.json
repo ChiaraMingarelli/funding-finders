@@ -2831,6 +2831,38 @@
   "us": false
  },
  {
+  "a": "2 years, third year possible; salary not stated",
+  "added": "2026-12-04",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-04",
+  "d": "2027-01-15",
+  "dt": "Review began Dec 1, 2026 and continues until filled; INSPIRE lists Jan 15, 2027",
+  "e": "Theory postdoc on quantum information signatures at colliders (entanglement, decoherence, EFT methods for LHC and future colliders), part of a DOE Quantum Outposts project. PhD in high-energy or nuclear theory within the last five years; no citizenship limit stated.",
+  "f": "Brookhaven National Laboratory, Physics Department, High Energy Theory Group (Robert Szafron, Sally Dawson)",
+  "fields": [
+   "ppt",
+   "qp"
+  ],
+  "id": "bnl-het-qis-colliders-postdoc",
+  "n": "Brookhaven National Laboratory: Postdoctoral Research Associate (High Energy Theory / QIS at colliders)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "inspire:3237207",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33592",
+  "unv": "AJO lists no deadline; the Jan 15, 2027 date appears only on INSPIRE. Applications go through BNL Careers (Workday, JR102834), which was not opened.",
+  "us": false
+ },
+ {
   "a": "$74,050-$90,216/yr",
   "added": "2026-11-13",
   "aud": [
@@ -15587,6 +15619,37 @@
   "us": false
  },
  {
+  "a": "274,000 RMB/yr; 2 years, possible third year; subsidized housing",
+  "added": "2026-12-04",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-04",
+  "d": "2027-01-24",
+  "dt": "Deadline Jan 24, 2027 (INSPIRE); apply by email",
+  "e": "One postdoc in collider physics and dark matter phenomenology in Nanjing, China. Send CV, publication list, research plan and two letters by email; no citizenship limit stated.",
+  "f": "Nanjing Normal University, Center for Particle Physics, Astrophysics and Cosmology",
+  "fields": [
+   "ppt"
+  ],
+  "id": "nanjing-normal-collider-dark-matter-postdoc",
+  "n": "Nanjing Normal University: Postdoc in collider physics and dark matter",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3237127",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3237127",
+  "unv": "Only the INSPIRE listing was found; no university ad.",
+  "us": false
+ },
+ {
   "a": "Per university postdoc regulations, plus bonus/housing support; amount not stated",
   "added": "2026-12-01",
   "aud": [
@@ -16128,8 +16191,8 @@
   ],
   "c": "Federal grant",
   "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "Proposals due Dec 3, 2026 (the mandatory notice of intent was due Oct 15)",
+  "d": null,
+  "dt": "Last deadline Dec 3, 2026; the next cycle is not posted yet",
   "e": "This round focuses on time-domain multi-messenger astrophysics. It must be a multi-institution network with one PI per proposal, and review is dual-anonymous.",
   "f": "NASA SMD Astrophysics",
   "fields": [
@@ -16147,7 +16210,7 @@
    }
   ],
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "stages": [
    "tt",
    "ten"
@@ -16538,7 +16601,7 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-03",
+  "d": null,
   "dt": "Full consideration by Dec 3, 2026; later applications considered until filled. Apply by email",
   "e": "Two-year postdoc on phenomenology and global extraction of generalised parton distributions (NCN SONATA-BIS project). Requires a PhD in theoretical high-energy or nuclear physics with QCD experience.",
   "f": "National Centre for Nuclear Research (NCBJ), Theoretical Physics Division (Pawel Sznajder)",
@@ -16552,7 +16615,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3230875",
   "stages": [
    "pd"
@@ -16621,39 +16684,6 @@
   ],
   "u": "https://inspirehep.net/jobs/3230926",
   "unv": "No host ad URL; deadline and details from INSPIRE only. Salary not stated.",
-  "us": false
- },
- {
-  "a": "2 years (Adiunkt position on an NCN OPUS grant); salary not stated",
-  "added": "2026-11-14",
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "Dec 3, 2026, 12:00 (by email to the PI); start by Jul 1, 2027",
-  "e": "Two-year post with Jerzy Kowalski-Glikman on corner charge algebras in quantum gravity and their representations. Requires a PhD with publications on boundary or edge charges.",
-  "f": "National Centre for Nuclear Research (NCBJ), Warsaw",
-  "fields": [
-   "grav",
-   "ppt"
-  ],
-  "id": "ncbj-warsaw-quantum-gravity-corner-postdoc",
-  "n": "NCBJ Warsaw: Postdoc in quantum gravity (Quantum Gravity in a Corner)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3227866",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.ncbj.gov.pl/en/node/2816",
-  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -22198,44 +22228,6 @@
   "us": false
  },
  {
-  "a": "$77,000/yr; 3-year appointment",
-  "added": "2026-10-08",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "All materials, including reference letters, by Dec 3, 2026 for full consideration; start Sep 1, 2027",
-  "e": "Honorific postdoctoral fellowship in high-energy theory, gravitational physics, gravitational astrophysics, cosmology and related mathematics, held in person at Princeton. PhD required before the start date; no citizenship limits stated.",
-  "f": "Princeton University, Leinweber Forum for Theoretical Physics (Physics, Astrophysical Sciences and Mathematics)",
-  "fields": [
-   "ppt",
-   "grav",
-   "astro"
-  ],
-  "id": "princeton-leinweber-forum-associate-research-scholar",
-  "n": "Princeton: Leinweber Forum for Theoretical Physics Associate Research Scholar",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "other:hyperspace-princeton-leinweber-forum",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://apply.interfolio.com/192724",
-  "unv": "Read on Nov 30, 2026 from the data the Interfolio page loads (its posting record).",
-  "us": false
- },
- {
   "a": "Not confirmed",
   "added": "2026-09-28",
   "aud": [
@@ -25874,6 +25866,38 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33183",
   "unv": "Salary not stated.",
+  "us": false
+ },
+ {
+  "a": "24-month fixed-term contract; salary not stated",
+  "added": "2026-12-04",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-04",
+  "d": "2027-01-31",
+  "dt": "Quantiki lists Jan 31, 2027; applications reviewed on a rolling basis until filled",
+  "e": "Theory postdoc on non-Gaussian bosonic systems, quantum channel capacities and entropy inequalities. PhD in mathematics, mathematical physics, theoretical physics, computer science or a related field; no citizenship limit stated.",
+  "f": "Télécom SudParis, Institut Polytechnique de Paris (Michael G. Jabbour)",
+  "fields": [
+   "qp"
+  ],
+  "id": "telecom-sudparis-bosonic-quantum-info-postdoc",
+  "n": "Télécom SudParis (IP Paris): Postdoc in mathematical aspects of bosonic quantum information",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:quantiki-telecom-sudparis-bosonic-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://institutminestelecom.recruitee.com/l/en/o/post-doctorante-en-theorie-de-linformation-quantique-des-systemes-bosoniques-cdd-24-mois",
+  "unv": "Details from the Quantiki posting; salary and start date not stated.",
   "us": false
  },
  {

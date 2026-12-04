@@ -14141,6 +14141,33 @@
   "us": false
  },
  {
+  "a": "24-month fixed-term contract; salary not stated",
+  "added": "2026-12-04",
+  "c": "Group postdoc",
+  "checked": "2026-12-04",
+  "d": "2027-01-31",
+  "dt": "Quantiki lists Jan 31, 2027; applications reviewed on a rolling basis until filled",
+  "e": "Theory postdoc on non-Gaussian bosonic systems, quantum channel capacities and entropy inequalities. PhD in mathematics, mathematical physics, theoretical physics, computer science or a related field; no citizenship limit stated.",
+  "f": "Télécom SudParis, Institut Polytechnique de Paris (Michael G. Jabbour)",
+  "fields": [
+   "qp"
+  ],
+  "id": "telecom-sudparis-bosonic-quantum-info-postdoc",
+  "n": "Télécom SudParis (IP Paris): Postdoc in mathematical aspects of bosonic quantum information",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:quantiki-telecom-sudparis-bosonic-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://institutminestelecom.recruitee.com/l/en/o/post-doctorante-en-theorie-de-linformation-quantique-des-systemes-bosoniques-cdd-24-mois",
+  "unv": "Details from the Quantiki posting; salary and start date not stated.",
+  "us": false
+ },
+ {
   "a": "Up to $2.5M per project in Mathematical & Physical Sciences",
   "added": "2026-09-28",
   "c": "Foundation",

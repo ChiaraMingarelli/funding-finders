@@ -8443,8 +8443,8 @@
   ],
   "c": "Federal grant",
   "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "Proposals due Dec 3, 2026 (the mandatory notice of intent was due Oct 15)",
+  "d": null,
+  "dt": "Last deadline Dec 3, 2026; the next cycle is not posted yet",
   "e": "This round focuses on time-domain multi-messenger astrophysics. It must be a multi-institution network with one PI per proposal, and review is dual-anonymous.",
   "f": "NASA SMD Astrophysics",
   "fields": [
@@ -8462,7 +8462,7 @@
    }
   ],
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "stages": [
    "tt",
    "ten"
@@ -8681,34 +8681,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33213",
   "unv": "Salary amount not stated in the posting.",
-  "us": false
- },
- {
-  "a": "2 years (Adiunkt position on an NCN OPUS grant); salary not stated",
-  "added": "2026-11-14",
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "Dec 3, 2026, 12:00 (by email to the PI); start by Jul 1, 2027",
-  "e": "Two-year post with Jerzy Kowalski-Glikman on corner charge algebras in quantum gravity and their representations. Requires a PhD with publications on boundary or edge charges.",
-  "f": "National Centre for Nuclear Research (NCBJ), Warsaw",
-  "fields": [
-   "grav",
-   "ppt"
-  ],
-  "id": "ncbj-warsaw-quantum-gravity-corner-postdoc",
-  "n": "NCBJ Warsaw: Postdoc in quantum gravity (Quantum Gravity in a Corner)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3227866",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.ncbj.gov.pl/en/node/2816",
-  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -10998,39 +10970,6 @@
   ],
   "u": "https://gravity.princeton.edu/job-opportunities",
   "unv": "2026 call not found; the program page returned HTTP 403 (automated-access check) on Oct 12, Oct 21, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23 and Nov 30, 2026; INSPIRE showed no 2026 Princeton gravity posting as of Nov 16, 2026, and a web search on Nov 30, 2026 found none",
-  "us": false
- },
- {
-  "a": "$77,000/yr; 3-year appointment",
-  "added": "2026-10-08",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "All materials, including reference letters, by Dec 3, 2026 for full consideration; start Sep 1, 2027",
-  "e": "Honorific postdoctoral fellowship in high-energy theory, gravitational physics, gravitational astrophysics, cosmology and related mathematics, held in person at Princeton. PhD required before the start date; no citizenship limits stated.",
-  "f": "Princeton University, Leinweber Forum for Theoretical Physics (Physics, Astrophysical Sciences and Mathematics)",
-  "fields": [
-   "ppt",
-   "grav",
-   "astro"
-  ],
-  "id": "princeton-leinweber-forum-associate-research-scholar",
-  "n": "Princeton: Leinweber Forum for Theoretical Physics Associate Research Scholar",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "other:hyperspace-princeton-leinweber-forum",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://apply.interfolio.com/192724",
-  "unv": "Read on Nov 30, 2026 from the data the Interfolio page loads (its posting record).",
   "us": false
  },
  {
@@ -14938,38 +14877,6 @@
   ],
   "u": "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/",
   "unv": "Cycle 4 dates not posted: on Nov 30, 2026 the HEASARC XRISM proposals page still listed Cycle 3 (closed Feb 27, 2026) and the Key Program call (due Dec 3, 2026).",
-  "us": false
- },
- {
-  "a": "Large, multi-year legacy observing programs. About 3 Ms is available in the first year starting June 1, 2027, and programs can run up to three years (June 2027 to May 2030). Data have no exclusive-use period. NASA plans to fund US-based investigators of successful proposals; details will be announced later.",
-  "added": "2026-10-03",
-  "asub": [
-   "he",
-   "xgal"
-  ],
-  "c": "Observing time",
-  "checked": "2026-11-30",
-  "d": "2026-12-03",
-  "dt": "Due Thursday, December 3, 2026, 23:59 UT (6:59 p.m. EST; 08:59 JST December 4). Submission is only through ARK/RPS at ISAS/JAXA (now open), which needs a separate JAXA account; NASA and ESA ARK/RPS will not take Key Program proposals.",
-  "e": "First call for XRISM Key Programs, large legacy X-ray spectroscopy programs reviewed by a single international TAC, open to scientists worldwide with no restriction on affiliation. TAC reviewers may not be PI or Co-I.",
-  "f": "JAXA / XRISM Project (NASA plans funding for US investigators)",
-  "fields": [
-   "astro"
-  ],
-  "id": "xrism-key-program-first-call",
-  "n": "XRISM Key Program, First Call for Proposals",
-  "nom": false,
-  "pt": "other",
-  "region": "International",
-  "s": "open",
-  "src": "other:xrism-kp-cfp",
-  "stages": [
-   "tt",
-   "ten",
-   "pd"
-  ],
-  "u": "https://xrism.isas.jaxa.jp/research/proposer/key_program/index.html",
-  "unv": "NASA funding amounts are not yet announced. The call does not state career-stage limits for PIs.",
   "us": false
  },
  {
