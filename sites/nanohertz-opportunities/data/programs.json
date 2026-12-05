@@ -1490,23 +1490,23 @@
   "n": "Caltech SRL: High-energy astrophysics postdoc (NuSTAR)",
   "f": "Caltech Space Radiation Laboratory, High Energy Astrophysics Group; contact Kendall Kleinberg",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Dec 4, 2026",
+  "s": "watch",
+  "dt": "Last deadline Dec 4, 2026; the posting could not be reread to see whether it is still open",
   "a": "$75,268–85,000; 2 years + 3rd",
   "e": "Compact objects, ULXs, AGN, clusters, GRBs and SNRs. X-ray data analysis required; NuSTAR experience preferred.",
   "u": "https://aas.org/jobregister/ad/ca443bb1",
-  "unv": "Salary and term not reconfirmed: the AAS ad blocks automated access (HTTP 403); the Caltech PMA positions page confirmed the Dec 4, 2026 deadline on Nov 30, 2026.",
+  "unv": "Salary and term not reconfirmed: the AAS ad blocks automated access (HTTP 403); the Caltech PMA positions page confirmed the Dec 4, 2026 deadline on Nov 30, 2026. AAS Job Register still blocked automated access on Dec 5, 2026, so whether the posting is still open after the Dec 4 deadline was not confirmed. The Caltech PMA positions page could not be reached (TLS error) on Dec 5, 2026.",
   "us": false,
   "nom": false,
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "caltech-wave-fellows-2027",
@@ -1962,9 +1962,8 @@
   "n": "CfA: Time-domain & GW astrophysics postdoc",
   "f": "Center for Astrophysics | Harvard & Smithsonian; PI Edo Berger",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Complete applications by Dec 4, 2026 for full consideration",
+  "s": "rolling",
+  "dt": "Full consideration for applications complete by Dec 4, 2026; the ad is still posted",
   "a": "$67,600–69,000/yr; 2 years + possible 3rd",
   "e": "EM counterparts, data analysis and ML classification of optical transients. Requires a PhD by appointment.",
   "u": "https://academicpositions.harvard.edu/postings/16785",
@@ -1973,11 +1972,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "cfm-nv-center-quantum-sensing-postdoc",
@@ -2604,28 +2604,6 @@
   "nfit": "Low",
   "checked": "2026-11-30",
   "added": "2026-10-31",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "cu-boulder-nist-quantum-nanophotonics-postdoc",
-  "n": "CU Boulder / NIST: Postdoctoral Associate, Quantum Nanophotonics Group",
-  "f": "University of Colorado Boulder (NIST PREP), at NIST Boulder",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Posting closes Dec 4, 2026",
-  "a": "$74,000–$108,000 per year (postdoc level); start Dec 21, 2026, ends Feb 29, 2028",
-  "e": "Experimental work on quantum dots coupled to acoustic and superconducting resonators for microwave-optical transduction and remote entanglement of superconducting qubits. Up to 4 years since PhD; requires a NIST NAIS agreement and federal security clearance.",
-  "u": "https://jobs.colorado.edu/jobs/JobDetail/Postdoctoral-Associate-or-Research-Associate/76240",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-11-30",
-  "added": "2026-11-27",
   "stages": [
    "pd"
   ]
@@ -3353,28 +3331,6 @@
   "d": null
  },
  {
-  "id": "fermilab-wilson-fellowship-2027",
-  "n": "Fermilab: 2027 Wilson Fellowship (Associate Scientist)",
-  "f": "Fermilab",
-  "c": "Fellowship",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Applications and letters complete by 11:59 PM ET, Dec 4, 2026",
-  "a": "Associate Scientist; salary not listed",
-  "e": "Competitive fellowship for assistant-professor-level experimental physicists with 2+ years past PhD to do self-directed research on a Fermilab experiment; 3-year term, renewable 2 years, with possible later appointment without term limit. This year emphasizes neutrino, muon and collider physics; no citizenship restriction stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33040",
-  "us": false,
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-11-30",
-  "added": "2026-10-13",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "firstprinciples-ai-native-physicist-fellowship",
   "n": "FirstPrinciples Foundation: AI-Native Physicist Fellowship",
   "f": "FirstPrinciples Foundation",
@@ -4045,28 +4001,6 @@
    "fj"
   ],
   "d": null
- },
- {
-  "id": "fj-harvard-smithsonian-cfa-permanent-track-research-astr",
-  "n": "Harvard-Smithsonian CfA: Permanent Track Research Astronomer",
-  "f": "Smithsonian Astrophysical Observatory, Center for Astrophysics | Harvard & Smithsonian",
-  "c": "Faculty job",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Deadline Dec 4, 2026",
-  "a": "Permanent-track (tenure-track analog): 4-yr initial term, then permanent Federal position",
-  "e": "All fields of astronomy and astrophysics. This is a research (not teaching) faculty-equivalent post.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32793",
-  "unv": "Posting says permanent Federal employment requires eligibility for permanent US employment; check the citizenship rules",
-  "us": true,
-  "nom": false,
-  "region": "US",
-  "nfit": "Medium",
-  "checked": "2026-11-30",
-  "added": "2026-10-01",
-  "stages": [
-   "fj"
-  ]
  },
  {
   "id": "fj-hillsdale-college-tt-asst-prof-of-physics",
@@ -5088,9 +5022,8 @@
   "n": "Purdue: Asst/Assoc Prof, Experimental Relativistic Heavy-Ion Physics",
   "f": "Dept. of Physics & Astronomy, Purdue University",
   "c": "Faculty job",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Full consideration for applications completed by Dec 4, 2026; search continues until filled",
+  "s": "rolling",
+  "dt": "Full consideration Dec 4, 2026; the search continues until the position is filled",
   "a": "Assistant or Associate Professor; start August 2027; salary not listed",
   "e": "Tenure-track faculty position in experimental relativistic heavy-ion physics (RHIC/STAR/sPHENIX, LHC/CMS, ePIC at the EIC). PhD in nuclear physics or a closely related field required; no citizenship limit stated.",
   "u": "https://careers.purdue.edu/job/AssistantAssociate-Professor-of-Experimental-Relativistic-Heavy-Ion-Physics/43899-en_US/",
@@ -5098,11 +5031,12 @@
   "nom": false,
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-10-07",
   "stages": [
    "fj"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "fj-rice-tt-ai-astronomy-astroparticle-cosmology",
@@ -8443,29 +8377,6 @@
   ]
  },
  {
-  "id": "iit-guwahati-isro-ml-dark-matter-gravity-ra",
-  "n": "IIT Guwahati: Research Associate, machine learning for dark matter and modified gravity (ISRO project)",
-  "f": "Indian Institute of Technology Guwahati, Department of Physics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Apply by Dec 4, 2026 (INSPIRE listing) via the IIT Guwahati R&D recruitment portal; online interviews Dec 7, 2026",
-  "a": "Research Associate-I: Rs 70,850 per month including HRA and medical; 11 months, in a 1+1-year ISRO-funded project",
-  "e": "Postdoc-level project position applying machine learning to dark matter and modified gravity using galactic dynamics. Requires a PhD (or submitted thesis) in gravity, astrophysics, astroparticle or high energy physics.",
-  "u": "https://www.iitg.ac.in/pdf/ab9a7f5f93178f207f093453d0857b97.pdf",
-  "unv": "The advertisement does not say whether non-Indian nationals may apply; the Dec 4 deadline is from INSPIRE, not the advertisement.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-11-30",
-  "added": "2026-11-06",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "imperial-abdus-salam-centre-theory-postdocs-2027",
   "n": "Imperial College London: Research Associate positions in Theoretical Physics (Abdus Salam Centre)",
   "f": "Imperial College London, Abdus Salam Centre for Theoretical Physics",
@@ -9347,29 +9258,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "kcl-stfc-theoretical-physics-research-associates",
-  "n": "King's College London: STFC Research Associates in Theoretical Physics (two posts)",
-  "f": "King's College London (STFC)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Deadline Dec 4, 2026 (per INSPIRE); apply via KCL portal, job ID 161485",
-  "a": "2 years, possible extension to 3 subject to funding",
-  "e": "Two STFC-funded research associate posts in the theoretical physics group of the Department of Mathematics; research may overlap any permanent member's area, including quantum field theory and gravity.",
-  "u": "https://inspirehep.net/jobs/3218306",
-  "unv": "KCL job 161485 not yet found on kcl.ac.uk/jobs, so deadline and salary are from INSPIRE only; salary not listed.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-11-30",
-  "added": "2026-10-24",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "kek-ipns-lattice-qcd-gpu-ai-postdoc",
@@ -11039,9 +10927,8 @@
   "n": "MIT Kavli: Postdoc in Computational Relativistic Astrophysics",
   "f": "MIT Kavli Institute for Astrophysics and Space Research (Ore Gottlieb)",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Full consideration by Dec 4, 2026; review continues until the position is filled",
+  "s": "rolling",
+  "dt": "Full consideration Dec 4, 2026; review continues until the position is filled",
   "a": "$73,308-$90,000; 2 years, extendable to 3",
   "e": "Collapsars, compact-object mergers, GRBs, nucleosynthesis and GWs via numerical relativistic astrophysics; GRMHD/transport background encouraged. Start summer/fall 2027.",
   "u": "https://academicjobsonline.org/ajo/jobs/32518",
@@ -11050,11 +10937,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "mitacs-accelerate",
@@ -12030,9 +11918,8 @@
   "n": "Northeastern University: Postdoctoral Researcher in Cosmology",
   "f": "Northeastern University, Department of Physics",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Full consideration for applications received by 4 Dec 2026",
+  "s": "rolling",
+  "dt": "Full consideration Dec 4, 2026; AJO still accepts applications (listed until Apr 20, 2027)",
   "e": "Three-year postdoc with Jonathan Blazek on weak lensing, galaxy clustering and combined-probe analyses (Rubin DESC, Roman, OpenUniverse), start Summer/Fall 2027. PhD in physics, astronomy or related field required by start.",
   "u": "https://academicjobsonline.org/ajo/jobs/33170",
   "us": false,
@@ -12040,11 +11927,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-10-21",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "northwestern-ciera-postdoc-associates-in-theoretical-ast",
@@ -12426,6 +12314,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "nrc-triumf-quantum-assisted-generative-ml-ra",
+  "n": "NRC Canada / TRIUMF: Research Associate, quantum-assisted generative machine learning",
+  "f": "National Research Council Canada, stationed at TRIUMF (with D-Wave and Perimeter Institute)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2026-12-16",
+  "dt": "Apply by Dec 16, 2026 (INSPIRE listing); upload CV, cover letter and 3 letters to the TRIUMF application folder",
+  "a": "NRC RO/RCO-2 scale, from CAD $83,985",
+  "e": "Research associate leading quantum-assisted generative machine learning (QVAE with quantum annealing, transformers, graph neural networks) as an alternative to Monte Carlo particle simulation, for calorimetry and proton radiotherapy. Requires a PhD in a quantitative field with a strong machine-learning record; preference is given to Canadian citizens and permanent residents.",
+  "u": "https://inspirehep.net/jobs/3236658",
+  "unv": "Term length not stated; read from the INSPIRE listing only (applications go to a SharePoint upload folder, no separate host ad found).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "nserc-canada-graduate-research-scholarship-doctoral-cgrs-d",
@@ -13070,6 +12981,29 @@
   "d": null
  },
  {
+  "id": "ornl-correlated-quantum-materials-postdoc-17526",
+  "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Correlated Quantum Materials",
+  "f": "ORNL, Materials Science and Technology Division, Correlated Electron Materials Group",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "No fixed deadline; the posting closes once a qualified candidate is identified (req 17526)",
+  "a": "Up to 24 months, possible extension; salary not stated",
+  "e": "Experimental postdoc on single-crystal growth and magnetic, structural and electronic measurements of quantum materials, for applicants within 5 years of the PhD. Not limited to US citizens; DOE site-access review applies to some foreign nationals.",
+  "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Correlated-Quantum-Materials-TN-37830/1454937100/",
+  "unv": "Posting date not clearly labelled (Dec 1, 2026 shown); salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "ornl-postdoc-pld-twisted-oxide-quantum-materials",
   "n": "Oak Ridge National Laboratory: Postdoc, PLD Synthesis of Thin-Film Heterostructures and Twisted Oxide Quantum Materials",
   "f": "Oak Ridge National Laboratory, Materials Science and Technology Division",
@@ -13367,9 +13301,8 @@
   "n": "Penn State: Postdoctoral Scholar in Particle Astrophysics (Wissel Lab, radio neutrino detection)",
   "f": "Pennsylvania State University, Particle Astrophysics group (Stephanie Wissel)",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Full consideration for applications by Dec 4, 2026; search continues until filled",
+  "s": "rolling",
+  "dt": "Full consideration Dec 4, 2026; the search continues until a suitable candidate is found",
   "a": "Term position; length set at interview; salary not stated",
   "e": "Postdoc on radio detection of ultra-high-energy tau neutrinos with HERON, leading the build of its phased-array system and contributing to analysis and simulations, with field work in Argentina. Requires a PhD in physics, astrophysics or a related field; no citizenship limits stated.",
   "u": "https://apptrkr.com/9914916",
@@ -13379,11 +13312,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-10-28",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "perimeter-institute-postdoctoral-fellowship",
@@ -14222,6 +14156,29 @@
   "d": null
  },
  {
+  "id": "sandia-integrated-photonics-postdoc-699767",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Integrated Photonics",
+  "f": "Sandia National Laboratories, Photonic and Phononic Microsystems Department (MESA)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "No deadline stated; open at least 3 days and may be extended (Job ID 699767)",
+  "a": "Salary not stated",
+  "e": "Postdoc on silicon and heterogeneously integrated photonics (nonlinear optics, device design and characterization) for quantum, RF and harsh-environment uses. Requires a PhD within 5 years and eligibility for a DOE Q clearance, which requires US citizenship.",
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-integrated-photonics-onsite/7616A8315F314EC7B6629231A3A1CB4C/job/",
+  "unv": "Read from the sandia.jobs feed (job page loads by JavaScript); no closing date or salary confirmed.",
+  "us": true,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "sandia-james-clerk-maxwell-fellowship-2027",
   "n": "Sandia National Laboratories: James Clerk Maxwell Fellowship (2027)",
   "f": "Sandia National Laboratories",
@@ -14239,6 +14196,29 @@
   "nfit": "Low",
   "checked": "2026-11-30",
   "added": "2026-10-10",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
+  "id": "sandia-quantum-sensing-nv-postdoc-699840",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Experimental Quantum Sensing (NV diamond)",
+  "f": "Sandia National Laboratories, Quantum Phenomena Department",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "No deadline stated; open at least 3 days and may be extended (Job ID 699840)",
+  "a": "Salary not stated",
+  "e": "Experimental postdoc building and using an NV-diamond quantum microscope for magnetic imaging, including failure analysis of computing hardware. Requires a PhD within 5 years (or in progress) and eligibility for a DOE Q clearance, which requires US citizenship.",
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-experimental-quantum-sensing-onsite/E34512093FD24F78B99997E31F2F748B/job/",
+  "unv": "Read from the sandia.jobs feed (job page loads by JavaScript); no closing date or salary confirmed.",
+  "us": true,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
   "stages": [
    "pd"
   ],
@@ -14678,8 +14658,8 @@
   "f": "University of Southampton, School of Mathematical Sciences (Riccardo Gonzo, Royal Society URF)",
   "c": "Graduate program",
   "s": "open",
-  "d": "2026-12-04",
-  "dt": "Post gives Dec 4, 2026 and Jan 4, 2027 (initial consideration); later applications considered until filled; start Sep 20, 2027",
+  "d": "2027-01-04",
+  "dt": "Deadline for initial consideration Jan 4, 2027; later applications considered until filled; start Sep 20, 2027",
   "a": "Four-year studentship covering UK tuition fees plus a tax-free stipend (amount not stated)",
   "e": "PhD on effective field theory and scattering-amplitude methods for extreme-mass-ratio inspirals and gravitational-wave modelling, with links to LISA and Einstein Telescope. Background in physics or mathematics required; the post does not say whether international tuition fees are covered.",
   "u": "https://www.lisamission.org/phd-position-in-particle-and-gravitational-physics-at-university-of-southampton/",
@@ -14688,7 +14668,7 @@
   "nom": false,
   "region": "International",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-11-23",
   "stages": [
    "gr"
@@ -16320,23 +16300,23 @@
   "n": "UC San Diego: Dark matter structure postdoc",
   "f": "UC San Diego, Astronomy & Astrophysics; PI Ethan Nadler",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Dec 4, 2026",
+  "s": "watch",
+  "dt": "Last deadline Dec 4, 2026; the posting could not be reread to see whether it is still open",
   "a": "$71,491–85,736; 2 years + 1",
   "e": "Simulations and models of dark matter structure for dwarfs, lensing and streams. Requires a PhD by the start.",
   "u": "https://aas.org/jobregister/ad/e18b0a66",
-  "unv": "The AAS Job Register blocked automated access (HTTP 403) on Oct 21, Oct 26 and Nov 2, 2026, and no UCSD-hosted ad was found (searched again Nov 9, 2026), so the deadline and details were not reconfirmed on the posting itself. AAS still blocked on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026.",
+  "unv": "The AAS Job Register blocked automated access (HTTP 403) on Oct 21, Oct 26 and Nov 2, 2026, and no UCSD-hosted ad was found (searched again Nov 9, 2026), so the deadline and details were not reconfirmed on the posting itself. AAS still blocked on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026. AAS Job Register still blocked automated access on Dec 5, 2026, so whether the posting is still open after the Dec 4 deadline was not confirmed.",
   "us": false,
   "nom": false,
   "pt": "group",
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-09-30",
+  "checked": "2026-12-05",
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "uc-santa-cruz-uco-adaptive-optics-coronagraphy-postdoc",
@@ -16456,8 +16436,8 @@
   "f": "UC Davis",
   "c": "Group postdoc",
   "s": "open",
-  "d": "2026-12-04",
-  "dt": "Review Dec 4, 2026; final date Dec 31, 2026 (JPF07948)",
+  "d": "2026-12-31",
+  "dt": "Review began Dec 4, 2026; final date Dec 31, 2026 (JPF07948)",
   "a": "$71,491-$74,140",
   "e": "DOE-funded two-year postdoc building a levitated-microdisk Fabry-Perot Michelson interferometer to search for high-frequency GWs from axion clouds around black holes, with Geraci group (Northwestern) and LIGO training. No citizenship limits stated.",
   "u": "https://recruit.ucdavis.edu/JPF07948",
@@ -16466,7 +16446,7 @@
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-10-17",
   "stages": [
    "pd"
@@ -16906,8 +16886,8 @@
   "f": "University of Florida, Department of Physics (Laura Blecha)",
   "c": "Group postdoc",
   "s": "open",
-  "d": "2026-12-04",
-  "dt": "Full consideration by Dec 4, 2026; posting closes Feb 28, 2027",
+  "d": "2027-02-28",
+  "dt": "Full consideration was Dec 4, 2026; posting closes Feb 28, 2027",
   "a": "$60,000 per year plus travel funding and benefits",
   "e": "Postdoc on supermassive black hole astrophysics with Prof. Laura Blecha, with preference for modeling GW or multi-messenger source populations and black hole-galaxy coevolution; start Aug 16, 2027, renewable for two years and possibly a third. Requires a PhD in astronomy, physics, or a related field by appointment; no citizenship restriction stated.",
   "u": "https://explore.jobs.ufl.edu/en-us/job/541476/postdoctoral-associate-astrophysics",
@@ -16916,7 +16896,7 @@
   "pt": "group",
   "region": "US",
   "nfit": "High",
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "added": "2026-10-13",
   "stages": [
    "pd"
@@ -17165,6 +17145,29 @@
   "nfit": "High",
   "checked": "2026-11-30",
   "added": "2026-10-31",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "umass-amherst-fundamental-interactions-theory-postdoc",
+  "n": "UMass Amherst: Postdoctoral Research Associate, Fundamental Interactions Theory",
+  "f": "University of Massachusetts Amherst, Department of Physics (Patrick Jefferson)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-03",
+  "dt": "Jan 3, 2027 (AJO deadline); apply through UMass careers",
+  "a": "1 year, renewable for a second; research and travel funds; salary not stated",
+  "e": "Postdoc in formal high-energy theory (holography, matrix models, black-hole statistical mechanics, emergent spacetime) plus independent research, starting Sep 1, 2027. No citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33605",
+  "unv": "The deadline on the UMass careers page was not checked; the date is AJO's deadline field. Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
   "stages": [
    "pd"
   ]
@@ -17738,23 +17741,23 @@
   "n": "UT Austin: Multiscale physics of clouds across planetary atmospheres",
   "f": "University of Texas at Austin, Astronomy (with partner institutions); contact Caroline Morley",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-04",
-  "dt": "Dec 4, 2026",
+  "s": "watch",
+  "dt": "Last deadline Dec 4, 2026; the posting could not be reread to see whether it is still open",
   "a": "from $71,490; 3 years",
   "e": "Clouds in Solar System, exoplanet and brown dwarf atmospheres via microphysics, dynamics and radiative transfer.",
   "u": "https://aas.org/jobregister/ad/bdbbb7e9",
-  "unv": "The AAS Job Register blocks automated access (HTTP 403), so the ad was not reread (also on Nov 9, 2026); a Nov 9 web search found no separate host or collaboration ad, so the Dec 4, 2026 deadline is kept from the earlier reading. AAS still blocked on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026. Search snippets of the AAS ad still show Dec 4, 2026.",
+  "unv": "The AAS Job Register blocks automated access (HTTP 403), so the ad was not reread (also on Nov 9, 2026); a Nov 9 web search found no separate host or collaboration ad, so the Dec 4, 2026 deadline is kept from the earlier reading. AAS still blocked on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026. Search snippets of the AAS ad still show Dec 4, 2026. AAS Job Register still blocked automated access on Dec 5, 2026, so whether the posting is still open after the Dec 4 deadline was not confirmed.",
   "us": false,
   "nom": false,
   "pt": "group",
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-09-30",
+  "checked": "2026-12-05",
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "ut-austin-postdoc-in-experimental-cosmology-cmb",
@@ -18537,6 +18540,29 @@
   "nfit": "Medium",
   "checked": "2026-11-30",
   "added": "2026-09-30",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "yonsei-string-theory-postdoc-lee",
+  "n": "Yonsei University: Postdoctoral Research Associate (String Theory Group)",
+  "f": "Yonsei University, Department of Physics, String Theory Group (Seung-Joo Lee)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-01",
+  "dt": "AJO deadline Jan 1, 2027; applications received by Dec 31, 2026 get priority",
+  "a": "2 years from Sep 1, 2027, possible 1-year extension; salary not stated",
+  "e": "One or more postdoctoral positions in string theory and quantum field theory in Seoul, with freedom to pursue independent projects. No citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33606",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-05",
+  "added": "2026-12-05",
   "stages": [
    "pd"
   ]

@@ -2724,33 +2724,6 @@
   "us": false
  },
  {
-  "a": "$74,000–$108,000 per year (postdoc level); start Dec 21, 2026, ends Feb 29, 2028",
-  "added": "2026-11-27",
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-04",
-  "dt": "Posting closes Dec 4, 2026",
-  "e": "Experimental work on quantum dots coupled to acoustic and superconducting resonators for microwave-optical transduction and remote entanglement of superconducting qubits. Up to 4 years since PhD; requires a NIST NAIS agreement and federal security clearance.",
-  "f": "University of Colorado Boulder (NIST PREP), at NIST Boulder",
-  "fields": [
-   "qp",
-   "phot"
-  ],
-  "id": "cu-boulder-nist-quantum-nanophotonics-postdoc",
-  "n": "CU Boulder / NIST: Postdoctoral Associate, Quantum Nanophotonics Group",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:cu-boulder-76240",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://jobs.colorado.edu/jobs/JobDetail/Postdoctoral-Associate-or-Research-Associate/76240",
-  "us": false
- },
- {
   "a": "Postdoctoral position; salary not stated",
   "added": "2026-10-21",
   "c": "Group postdoc",
@@ -2949,31 +2922,6 @@
   "u": "https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award",
   "unv": "Not confirmed whether a full proposal may be submitted without an executive summary submitted by Nov 5, 2026; check the research announcement.",
   "us": false
- },
- {
-  "a": "Full tuition, annual stipend of $30,000-$46,000 by degree level, health and book allowances, summer internships",
-  "added": "2026-10-03",
-  "c": "Scholarship",
-  "checked": "2026-10-12",
-  "d": "2026-12-04",
-  "dt": "Applications due 5 p.m. ET, Dec 4, 2026 (the first Friday in December); funding begins Aug 2027",
-  "e": "Scholarships for bachelor's, master's and PhD students in STEM fields including physics, with summer internships and one year of civilian work at a Department of War (DoD) facility for each year of funding. Open to citizens of the US, Australia, Canada, New Zealand or the UK.",
-  "f": "DoD SMART Scholarship Program",
-  "fields": [
-   "all"
-  ],
-  "id": "dod-smart-scholarship-2027",
-  "n": "DoD SMART Scholarship-for-Service (2027 cohort)",
-  "nom": false,
-  "s": "open",
-  "src": "other:smart-2027",
-  "stages": [
-   "gr",
-   "ug"
-  ],
-  "u": "https://www.smartscholarship.org/smart",
-  "unv": "On Oct 21, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23 and Nov 30, 2026 the official SMART site served only a script-driven portal page that automated fetches cannot read; the Dec 4, 2026 date was not re-verified there (third-party listings and university announcements give the same date).",
-  "us": true
  },
  {
   "a": "Up to $3M over 5 years",
@@ -4383,9 +4331,9 @@
   "a": "Two years, extension possible; SNSF-funded; start Fall 2027 (negotiable); salary not listed",
   "added": "2026-10-12",
   "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-04",
-  "dt": "Dec 4, 2026",
+  "checked": "2026-12-05",
+  "d": null,
+  "dt": "Deadline was Dec 4, 2026; AJO still accepts applications (listed until Apr 10, 2027)",
   "e": "Theory postdoc in nonequilibrium quantum many-body dynamics: measurement-induced phenomena, open systems, quantum information and complexity, tensor networks, decoding, entanglement dynamics, quantum chaos, hydrodynamics. No citizenship limit stated.",
   "f": "University of Geneva, Department of Theoretical Physics (Romain Vasseur)",
   "fields": [
@@ -4396,7 +4344,7 @@
   "n": "University of Geneva: Postdoc in Quantum Dynamics (Vasseur group)",
   "nom": false,
   "pt": "group",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33029",
   "stages": [
    "pd"
@@ -4860,6 +4808,33 @@
   ],
   "u": "https://academicpositions.harvard.edu/postings/16240",
   "unv": "Posting date and PI name not given in the ad.",
+  "us": false
+ },
+ {
+  "a": "$67,600–$91,826; term not stated",
+  "added": "2026-12-05",
+  "c": "Group postdoc",
+  "checked": "2026-12-05",
+  "d": null,
+  "dt": "No deadline stated; start as soon as possible",
+  "e": "Computational postdoc on machine-learned interatomic potentials and machine-learned exchange-correlation functionals for DFT. Requires a PhD in physics, chemistry, materials science or a related field; no citizenship limit stated.",
+  "f": "Harvard SEAS, Materials Intelligence Research group (Boris Kozinsky)",
+  "fields": [
+   "mat",
+   "cmt"
+  ],
+  "id": "harvard-seas-kozinsky-ml-materials-postdoc",
+  "n": "Harvard SEAS: Postdoctoral Fellow in Materials Science (Kozinsky group)",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:harvard-17180-kozinsky",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicpositions.harvard.edu/postings/17180",
+  "unv": "Posting date not shown; term not stated.",
   "us": false
  },
  {
@@ -7458,37 +7433,6 @@
   "us": false
  },
  {
-  "a": "$800,000–$900,000 over 6 years, unconstrained; up to 4 awards",
-  "added": "2026-11-05",
-  "c": "Foundation",
-  "checked": "2026-11-30",
-  "d": "2026-12-04",
-  "dt": "Pre-application due Dec 4, 2026, 11:59 pm Pacific (Dec 5, 2:59 am Eastern). Applicants submit it themselves through the EPiQS portal, with no institutional sign-off or budget at this stage; 30–40 applicants are invited to send full proposals in early February 2027.",
-  "e": "Single-investigator awards for theoretical and computational studies of quantum materials (correlated systems, unusual magnets, topological materials, 2D and layered systems, hybrid materials). The applicant must hold a primary tenured or tenure-track appointment at a US academic institution; adjunct, research and emeritus faculty are not eligible. Quantum simulators (cold atoms, superconducting circuits, photonic systems) are outside the scope. Only work published in 2019 or later counts toward the track record. The next EPiQS Investigator calls are planned for 2029 and 2032.",
-  "f": "Gordon and Betty Moore Foundation – Emergent Phenomena in Quantum Systems",
-  "fields": [
-   "cmt",
-   "mat"
-  ],
-  "id": "moore-epiqs-theory-investigators-2026",
-  "n": "Moore EPiQS Theory Investigators (2026)",
-  "nom": false,
-  "s": "open",
-  "src": "other:epiqs-theory-2026",
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "u": "https://epiqs.smapply.io/prog/2026_theory/",
-  "us": false,
-  "yale": {
-   "d": null,
-   "t": "The Yale research newsletter of Nov 4, 2026 lists this under Corporate & Foundation opportunities, with no internal limited-submission step. Contact zandra.ruiz@yale.edu (Corporate and Foundation Relations) before applying.",
-   "u": "https://yale.infoready4.com/",
-   "unv": "Source is the Nov 4, 2026 newsletter. The Moore Foundation asks applicants to check its indirect-cost policy with their institution before applying."
-  }
- },
- {
   "a": "not listed",
   "added": "2026-10-03",
   "c": "Prize",
@@ -9444,6 +9388,34 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33058",
   "unv": "Salary not stated; citizenship rules not stated. This is a different group from the existing row inspire:3205351 (Figueroa-Feliciano).",
+  "us": false
+ },
+ {
+  "a": "NRC RO/RCO-2 scale, from CAD $83,985",
+  "added": "2026-12-05",
+  "c": "Group postdoc",
+  "checked": "2026-12-05",
+  "d": "2026-12-16",
+  "dt": "Apply by Dec 16, 2026 (INSPIRE listing); upload CV, cover letter and 3 letters to the TRIUMF application folder",
+  "e": "Research associate leading quantum-assisted generative machine learning (QVAE with quantum annealing, transformers, graph neural networks) as an alternative to Monte Carlo particle simulation, for calorimetry and proton radiotherapy. Requires a PhD in a quantitative field with a strong machine-learning record; preference is given to Canadian citizens and permanent residents.",
+  "f": "National Research Council Canada, stationed at TRIUMF (with D-Wave and Perimeter Institute)",
+  "fields": [
+   "qp",
+   "ds"
+  ],
+  "id": "nrc-triumf-quantum-assisted-generative-ml-ra",
+  "n": "NRC Canada / TRIUMF: Research Associate, quantum-assisted generative machine learning",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "s": "open",
+  "src": "inspire:3236658",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3236658",
+  "unv": "Term length not stated; read from the INSPIRE listing only (applications go to a SharePoint upload folder, no separate host ad found).",
   "us": false
  },
  {
@@ -11512,6 +11484,34 @@
   "us": false
  },
  {
+  "a": "Up to 24 months, possible extension; salary not stated",
+  "added": "2026-12-05",
+  "c": "Group postdoc",
+  "checked": "2026-12-05",
+  "d": null,
+  "dt": "No fixed deadline; the posting closes once a qualified candidate is identified (req 17526)",
+  "e": "Experimental postdoc on single-crystal growth and magnetic, structural and electronic measurements of quantum materials, for applicants within 5 years of the PhD. Not limited to US citizens; DOE site-access review applies to some foreign nationals.",
+  "f": "ORNL, Materials Science and Technology Division, Correlated Electron Materials Group",
+  "fields": [
+   "cmx",
+   "mat"
+  ],
+  "id": "ornl-correlated-quantum-materials-postdoc-17526",
+  "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Correlated Quantum Materials",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:ornl-17526-correlated-quantum-materials",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Correlated-Quantum-Materials-TN-37830/1454937100/",
+  "unv": "Posting date not clearly labelled (Dec 1, 2026 shown); salary not stated.",
+  "us": false
+ },
+ {
   "a": "Fellowship funding covers the first 3 years of ORNL employment; salary not listed.",
   "added": "2026-09-28",
   "c": "Fellowship",
@@ -12064,31 +12064,6 @@
   ],
   "u": "https://quantiki.org/position/postdoctoral-research-fellow-experimental-quantum-nanomechanics-postech-south-korea",
   "us": false
- },
- {
-  "a": "$75,000 salary plus $3,500 per year for conference travel and career development; two years",
-  "added": "2026-11-02",
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-04",
-  "dt": "Dec 4, 2026, 11:59 p.m. ET for full consideration; start as early as June 2027",
-  "e": "Two-year independent postdoctoral fellowship for research on technological, economic or policy challenges in energy and the environment, mentored by two or more Princeton faculty or senior researchers. PhD no more than three years before the start date; candidates not already at Princeton are preferred.",
-  "f": "Andlinger Center for Energy and the Environment, Princeton University",
-  "fields": [
-   "energy",
-   "mat"
-  ],
-  "id": "princeton-andlinger-distinguished-postdoc-2027",
-  "n": "Princeton Andlinger Center: Distinguished Postdoctoral Fellows (2027)",
-  "nom": false,
-  "pt": "prize",
-  "s": "open",
-  "src": "other:princeton-acee-dpf",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://acee.princeton.edu/distinguished-postdoctoral-fellows-call-for-applications/",
-  "unv": "Citizenship requirements not stated"
  },
  {
   "a": "3 years, fully funded plus travel",
@@ -12807,6 +12782,34 @@
   "us": true
  },
  {
+  "a": "Salary not stated",
+  "added": "2026-12-05",
+  "c": "Group postdoc",
+  "checked": "2026-12-05",
+  "d": null,
+  "dt": "No deadline stated; open at least 3 days and may be extended (Job ID 699767)",
+  "e": "Postdoc on silicon and heterogeneously integrated photonics (nonlinear optics, device design and characterization) for quantum, RF and harsh-environment uses. Requires a PhD within 5 years and eligibility for a DOE Q clearance, which requires US citizenship.",
+  "f": "Sandia National Laboratories, Photonic and Phononic Microsystems Department (MESA)",
+  "fields": [
+   "phot",
+   "dev"
+  ],
+  "id": "sandia-integrated-photonics-postdoc-699767",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Integrated Photonics",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:sandia-699767-integrated-photonics",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-integrated-photonics-onsite/7616A8315F314EC7B6629231A3A1CB4C/job/",
+  "unv": "Read from the sandia.jobs feed (job page loads by JavaScript); no closing date or salary confirmed.",
+  "us": true
+ },
+ {
   "a": "Two-year fellowship; salary not stated",
   "added": "2026-10-10",
   "c": "Fellowship",
@@ -12859,6 +12862,35 @@
   ],
   "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-laser-and-radiation-effects-on-microelectronics-onsite/71E293A057D34A3C805EF3322ECED8EF/job/",
   "unv": "Salary and closing date not stated (req 699424). Sandia job pages are rendered by JavaScript; the posting was confirmed as listed via the sandia.jobs search API on Nov 2, 2026, but could not be read on Nov 9, 2026. On Nov 16, 2026 the page again showed no posting text (JavaScript site), so it was not rechecked. Same on Nov 23 and Nov 30, 2026.",
+  "us": true
+ },
+ {
+  "a": "Salary not stated",
+  "added": "2026-12-05",
+  "c": "Group postdoc",
+  "checked": "2026-12-05",
+  "d": null,
+  "dt": "No deadline stated; open at least 3 days and may be extended (Job ID 699840)",
+  "e": "Experimental postdoc building and using an NV-diamond quantum microscope for magnetic imaging, including failure analysis of computing hardware. Requires a PhD within 5 years (or in progress) and eligibility for a DOE Q clearance, which requires US citizenship.",
+  "f": "Sandia National Laboratories, Quantum Phenomena Department",
+  "fields": [
+   "amo",
+   "qp",
+   "dev"
+  ],
+  "id": "sandia-quantum-sensing-nv-postdoc-699840",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Experimental Quantum Sensing (NV diamond)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:sandia-699840-quantum-sensing",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-experimental-quantum-sensing-onsite/E34512093FD24F78B99997E31F2F748B/job/",
+  "unv": "Read from the sandia.jobs feed (job page loads by JavaScript); no closing date or salary confirmed.",
   "us": true
  },
  {
