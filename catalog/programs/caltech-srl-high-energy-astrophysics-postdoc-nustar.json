@@ -12,9 +12,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
- "d": "2026-12-04",
- "dt": "Dec 4, 2026",
+ "checked": "2026-12-05",
+ "d": null,
+ "dt": "Last deadline Dec 4, 2026; the posting could not be reread to see whether it is still open",
  "e": "Compact objects, ULXs, AGN, clusters, GRBs and SNRs. X-ray data analysis required; NuSTAR experience preferred.",
  "f": "Caltech Space Radiation Laboratory, High Energy Astrophysics Group; contact Kendall Kleinberg",
  "fields": [
@@ -26,12 +26,12 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "watch",
  "src": "aas:ca443bb1",
  "stages": [
   "pd"
  ],
  "u": "https://aas.org/jobregister/ad/ca443bb1",
- "unv": "Salary and term not reconfirmed: the AAS ad blocks automated access (HTTP 403); the Caltech PMA positions page confirmed the Dec 4, 2026 deadline on Nov 30, 2026.",
+ "unv": "Salary and term not reconfirmed: the AAS ad blocks automated access (HTTP 403); the Caltech PMA positions page confirmed the Dec 4, 2026 deadline on Nov 30, 2026. AAS Job Register still blocked automated access on Dec 5, 2026, so whether the posting is still open after the Dec 4 deadline was not confirmed. The Caltech PMA positions page could not be reached (TLS error) on Dec 5, 2026.",
  "us": false
 }

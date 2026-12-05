@@ -1,0 +1,33 @@
+{
+ "a": "Salary not stated",
+ "added": "2026-12-05",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-05",
+ "d": null,
+ "dt": "No deadline stated; open at least 3 days and may be extended (Job ID 699767)",
+ "e": "Postdoc on silicon and heterogeneously integrated photonics (nonlinear optics, device design and characterization) for quantum, RF and harsh-environment uses. Requires a PhD within 5 years and eligibility for a DOE Q clearance, which requires US citizenship.",
+ "f": "Sandia National Laboratories, Photonic and Phononic Microsystems Department (MESA)",
+ "fields": [
+  "phot",
+  "dev"
+ ],
+ "id": "sandia-integrated-photonics-postdoc-699767",
+ "n": "Sandia National Laboratories: Postdoctoral Appointee, Integrated Photonics",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "US",
+ "s": "rolling",
+ "src": "other:sandia-699767-integrated-photonics",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-integrated-photonics-onsite/7616A8315F314EC7B6629231A3A1CB4C/job/",
+ "unv": "Read from the sandia.jobs feed (job page loads by JavaScript); no closing date or salary confirmed.",
+ "us": true
+}

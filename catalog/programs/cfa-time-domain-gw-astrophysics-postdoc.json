@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
- "d": "2026-12-04",
- "dt": "Complete applications by Dec 4, 2026 for full consideration",
+ "checked": "2026-12-05",
+ "d": null,
+ "dt": "Full consideration for applications complete by Dec 4, 2026; the ad is still posted",
  "e": "EM counterparts, data analysis and ML classification of optical transients. Requires a PhD by appointment.",
  "f": "Center for Astrophysics | Harvard & Smithsonian; PI Edo Berger",
  "fields": [
@@ -27,7 +27,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "aas:005ad2b4",
  "stages": [
   "pd"

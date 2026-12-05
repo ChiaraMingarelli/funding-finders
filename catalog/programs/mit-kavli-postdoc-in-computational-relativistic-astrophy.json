@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
- "d": "2026-12-04",
- "dt": "Full consideration by Dec 4, 2026; review continues until the position is filled",
+ "checked": "2026-12-05",
+ "d": null,
+ "dt": "Full consideration Dec 4, 2026; review continues until the position is filled",
  "e": "Collapsars, compact-object mergers, GRBs, nucleosynthesis and GWs via numerical relativistic astrophysics; GRMHD/transport background encouraged. Start summer/fall 2027.",
  "f": "MIT Kavli Institute for Astrophysics and Space Research (Ore Gottlieb)",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32518",
  "stages": [
   "pd"
