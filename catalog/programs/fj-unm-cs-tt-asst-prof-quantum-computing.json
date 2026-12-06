@@ -6,8 +6,8 @@
  ],
  "c": "Faculty job",
  "checked": "2026-11-11",
- "d": "2026-12-05",
- "dt": "Best consideration Dec 5, 2026; open until filled (Req #38093)",
+ "d": null,
+ "dt": "Best consideration was Dec 5, 2026; open until filled (Req #38093)",
  "e": "Tenure-track assistant professor in computer science, with interest in quantum computing, theory and algorithms, or cybersecurity. Doctorate in CS or a closely related area needed by the start date; apply through UNMJobs, Req #38093.",
  "f": "University of New Mexico, Department of Computer Science",
  "fields": [
@@ -18,7 +18,7 @@
  "nfit": "Low",
  "nom": false,
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "other:unm-cs-38093",
  "stages": [
   "fj"
