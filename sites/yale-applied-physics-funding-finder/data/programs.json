@@ -14956,6 +14956,35 @@
   "us": false
  },
  {
+  "a": "Estimated $85-90K; 1-year initial appointment, possibly extended",
+  "added": "2026-12-06",
+  "c": "Group postdoc",
+  "checked": "2026-12-06",
+  "d": null,
+  "dt": "Review began immediately; open until filled; anticipated start around Dec 1, 2026 or Jan 1, 2027",
+  "e": "Two postdoc roles: wafer-scale III-V-on-SiN fabrication for scalable quantum photonics, and packaging of quantum photonic chips (low-loss chip-to-fiber coupling, photonic wire bonding). Requires a PhD in engineering, materials science, physics, optics/photonics or a related field by the start date; no citizenship limit stated.",
+  "f": "Quantum Photonics Lab, Department of Electrical and Computer Engineering, UC Santa Barbara",
+  "fields": [
+   "phot",
+   "qp",
+   "dev"
+  ],
+  "id": "ucsb-qpl-moody-photonics-fabrication-packaging-postdocs",
+  "n": "UC Santa Barbara Quantum Photonics Lab: Postdoctoral Scholars in Heterogeneous Photonic Device Fabrication and Packaging (Moody group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:ucsb-qpl-moody-photonics-pd",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://qpl.ece.ucsb.edu/JoinQPL",
+  "unv": "The lab page gives no posting date or closing date and does not mention citizenship or export-control requirements; found by web search, not on a job board.",
+  "us": false
+ },
+ {
   "a": "2 years, renewable for a third",
   "added": "2026-10-17",
   "c": "Group postdoc",
@@ -15992,8 +16021,8 @@
   "added": "2026-11-27",
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-05",
-  "dt": "Review date Dec 5, 2026",
+  "d": null,
+  "dt": "Review date was Dec 5, 2026; posting could not be reached on Dec 6, 2026 to confirm it is still open",
   "e": "Cluster hire across the Barnes, Cao, Dua and Economou groups on error correction, fault tolerance, quantum algorithms, quantum control and ML for quantum, tied to the NSF PRACTIQAL QLCI and C2QA. No citizenship limit stated.",
   "f": "Virginia Tech Center for Quantum Information Science and Engineering (VTQ)",
   "fields": [
@@ -16005,12 +16034,13 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "src": "other:vt-538566",
   "stages": [
    "pd"
   ],
   "u": "https://jobs.apply.vt.edu/jobs/postdoctoral-associate-blacksburg-virginia-united-states-bab61667-cea4-48a3-90fe-be964ebf600c",
+  "unv": "VT jobs page returned an empty response to automated requests on Dec 6, 2026, so whether the posting is still open was not confirmed.",
   "us": false
  },
  {

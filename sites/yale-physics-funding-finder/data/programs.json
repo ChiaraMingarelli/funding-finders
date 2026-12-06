@@ -5225,37 +5225,6 @@
   "us": false
  },
  {
-  "a": "76,000 CZK gross per month",
-  "added": "2026-10-31",
-  "aud": [
-   "yale",
-   "ng"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-05",
-  "dt": "Dec 5, 2026; start May 2027",
-  "e": "Two-year postdoc on three-body correlation functions for kaon-containing hadron systems. Applicants need a PhD in nuclear or particle physics and at least two peer-reviewed papers; no citizenship limit is stated.",
-  "f": "Czech Technical University in Prague",
-  "fields": [
-   "nut"
-  ],
-  "id": "ctu-prague-postdoc-theoretical-hadron-physics-femtoscopy",
-  "n": "Czech Technical University in Prague: Postdoc in theoretical hadron physics (femtoscopy)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3220339",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3220339",
-  "unv": "No host ad; deadline and salary from INSPIRE.",
-  "us": false
- },
- {
   "a": "Postdoctoral position; salary not stated",
   "added": "2026-10-21",
   "aud": [
@@ -22627,37 +22596,6 @@
   "us": false
  },
  {
-  "a": "About 1,700 EUR net per month (expected)",
-  "added": "2026-10-31",
-  "aud": [
-   "yale",
-   "ng"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-05",
-  "dt": "Expressions of interest by Dec 5, 2026; start April to October 2027",
-  "e": "Two-year postdoc on a Croatian Science Foundation project led by Alex Arvanitakis. Applicants need a PhD by the start date and fewer than 2 years of postdoc experience; no citizenship limit is stated.",
-  "f": "Rudjer Boskovic Institute, Zagreb",
-  "fields": [
-   "ppt"
-  ],
-  "id": "rbi-zagreb-postdoc-quantum-fields-symmetries-strings",
-  "n": "Rudjer Boskovic Institute: Postdoc in theoretical and mathematical physics (quantum fields, symmetries and strings)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3220800",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3220800",
-  "unv": "No host ad; deadline from INSPIRE. Apply by email to the PI with code [PdocASA26] in the subject.",
-  "us": false
- },
- {
   "a": "Up to $1M total over 2 years per team; 3–4 teams in the pilot year",
   "added": "2026-09-30",
   "aud": [
@@ -31386,8 +31324,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-11-30",
-  "d": "2026-12-05",
-  "dt": "Review date Dec 5, 2026",
+  "d": null,
+  "dt": "Review date was Dec 5, 2026; posting could not be reached on Dec 6, 2026 to confirm it is still open",
   "e": "Cluster hire across the Barnes, Cao, Dua and Economou groups on error correction, fault tolerance, quantum algorithms, quantum control and ML for quantum, tied to the NSF PRACTIQAL QLCI and C2QA. No citizenship limit stated.",
   "f": "Virginia Tech Center for Quantum Information Science and Engineering (VTQ)",
   "fields": [
@@ -31399,12 +31337,13 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "src": "other:vt-538566",
   "stages": [
    "pd"
   ],
   "u": "https://jobs.apply.vt.edu/jobs/postdoctoral-associate-blacksburg-virginia-united-states-bab61667-cea4-48a3-90fe-be964ebf600c",
+  "unv": "VT jobs page returned an empty response to automated requests on Dec 6, 2026, so whether the posting is still open was not confirmed.",
   "us": false
  },
  {
@@ -31540,39 +31479,6 @@
   ],
   "u": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Edwin-Thompson-Jaynes-Postdoctoral-Fellow-in-Physics_JR96997",
   "unv": "The Workday posting (checked Nov 23, 2026) still gives the Nov 15, 2026 deadline and no later date.",
-  "us": false
- },
- {
-  "added": "2026-10-17",
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-11-30",
-  "d": "2026-12-05",
-  "dt": "Applications and letters due Dec 5, 2026 via Interfolio",
-  "e": "Independent postdoctoral fellowship of the McDonnell Center for the Space Sciences, covering astrophysics, cosmochemistry, planetary science, particle/nuclear physics, cosmology and gravitation; starts July 2027 for one year, renewable for a second. Open to PhDs or May 2027 degree candidates; no citizenship restriction stated.",
-  "f": "Washington University in St. Louis",
-  "fields": [
-   "astro",
-   "grav",
-   "nux"
-  ],
-  "id": "washu-mcdonnell-space-sciences-postdoc-2027",
-  "n": "Washington University in St. Louis: McDonnell Center for the Space Sciences Postdoctoral Fellowship",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "inspire:3215694",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://apply.interfolio.com/195539",
-  "unv": "Read on Nov 30, 2026 from the data the Interfolio page loads (its posting record); it gives the Dec 5, 2026 deadline. Salary not stated.",
   "us": false
  },
  {
