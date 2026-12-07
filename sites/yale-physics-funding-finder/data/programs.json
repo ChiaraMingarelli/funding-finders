@@ -3205,6 +3205,37 @@
   "us": false
  },
  {
+  "a": "2 years, possible renewal for a third year; salary not stated",
+  "added": "2026-12-07",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-07",
+  "d": "2027-02-01",
+  "dt": "AJO deadline Feb 1, 2027; review began immediately and continues until the position is filled (applications received by Sept 1, 2026 had full consideration)",
+  "e": "Postdoc in experimental condensed matter physics focused on neutron scattering studies of out-of-equilibrium frustrated magnets, in collaboration with Oak Ridge National Laboratory groups. Applicants need a PhD in physics or a related area received between July 1, 2024 and July 1, 2027; apply through Interfolio.",
+  "f": "Brown University, Department of Physics (Kemp Plumb)",
+  "fields": [
+   "cmx"
+  ],
+  "id": "brown-plumb-frustrated-magnets-neutron-postdoc",
+  "n": "Brown University: Postdoc in Experimental Condensed Matter Physics (Plumb group, neutron scattering)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:32337",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/32337",
+  "us": false
+ },
+ {
   "a": "$60,000 (salary range on the UB posting, grade E.89); 1 year, renewable for a second",
   "added": "2026-10-02",
   "aud": [
@@ -6740,6 +6771,66 @@
   "us": false
  },
  {
+  "a": "$1,000 (master's year 1), $1,050 (master's year 2) or $1,100 (PhD) per 40-hour week; airfare, housing and transport paid if home is more than 50 miles from Fermilab",
+  "added": "2026-12-07",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-07",
+  "d": "2027-01-18",
+  "dt": "Applications open Nov 3, 2026 to Jan 18, 2027; program May 17 to Aug 6, 2027; offers Feb 18, 2027",
+  "e": "Summer internship for graduate students in computer science and related fields on Fermilab's computing for high energy physics: distributed and cloud computing, HPC, big data, machine learning, quantum computing and cybersecurity. Requires enrollment in a US graduate program, a GPA of 3.0 or above and eligibility to work in the US.",
+  "f": "Fermi National Accelerator Laboratory",
+  "fields": [
+   "ds"
+  ],
+  "id": "fermilab-fcsi-2027",
+  "n": "Fermilab Computational Science Internship (FCSI), Summer 2027",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:fermilab-fcsi-2027",
+  "stages": [
+   "gr"
+  ],
+  "u": "https://internships.fnal.gov/fermilab-computational-science-internship/",
+  "unv": "The page does not say whether physics graduate students count as a related field.",
+  "us": false
+ },
+ {
+  "a": "$20/hour for three weeks; airfare, housing and ground transport paid if home is more than 50 miles from Fermilab",
+  "added": "2026-12-07",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-07",
+  "d": "2027-01-16",
+  "dt": "Applications open Nov 3, 2026 to Jan 16, 2027; program June 7 to 25, 2027; offers Feb 18, 2027",
+  "e": "Three-week on-site program at Fermilab with daily lectures on quantum mechanics and quantum computing and hands-on Python/Qiskit work for simulating physics, ending with participants running their own code on an IBM quantum computer. Open to undergraduates at US colleges majoring in physics, math, computer science or engineering who have completed introductory physics; applicants must be eligible to work in the US.",
+  "f": "Fermi National Accelerator Laboratory",
+  "fields": [
+   "qp"
+  ],
+  "id": "fermilab-qcipu-2027",
+  "n": "Fermilab Quantum Computing Internship for Physics Undergraduates (QCIPU), Summer 2027",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:fermilab-qcipu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://internships.fnal.gov/quantum-computing-internship-for-physics-undergraduates-program/",
+  "us": false
+ },
+ {
   "a": "$69,800-$92,600 expected hiring range; 3-year fixed term",
   "added": "2026-10-23",
   "aud": [
@@ -7873,6 +7964,43 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32064",
+  "us": false
+ },
+ {
+  "a": "$75,000-$95,000/yr; one year, renewable up to three years subject to grant funding",
+  "added": "2026-12-07",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-07",
+  "d": null,
+  "dt": "Applications were requested by Oct 2, 2026; they are considered on an ongoing basis until the position is filled",
+  "e": "Instrumentation postdoc on the Black Hole Explorer (BHEX) space VLBI mission, developing and testing the BHEX receiver system (superconducting detectors, spaceborne receivers) mostly in the SAO Submillimeter Receiver Lab; start between Fall 2027 and Fall 2028. PhD required by the start date; no citizenship limit stated.",
+  "f": "Harvard University, Black Hole Initiative, with the Smithsonian Astrophysical Observatory (BHEX Receiver Team, Edward Tong)",
+  "fields": [
+   "astro",
+   "inst"
+  ],
+  "id": "harvard-bhi-sao-bhex-receiver-instrumentation-postdoc",
+  "n": "Harvard BHI / SAO: BHEX Postdoctoral Research Fellow in instrumentation (receiver team)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:harvard-bhex-16544",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicpositions.harvard.edu/postings/16544",
   "us": false
  },
  {
@@ -16889,6 +17017,41 @@
   "us": false
  },
  {
+  "a": "Up to $300K direct costs per year, up to 5 years; grants.gov lists 4 expected awards",
+  "added": "2026-12-07",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Federal grant",
+  "checked": "2026-12-07",
+  "d": "2027-01-25",
+  "dt": "Due dates Jan 25, May 25 and Sep 25 each year through Sep 25, 2029 (the notice expires Jan 26, 2030); earliest submission Dec 25, 2026",
+  "e": "DP2 award for creative, high-impact research within the missions of the participating institutes (vision, aging, infectious disease, minority health, global health). The single PI must be a postdoc or other non-independent researcher, or within the first year of a tenure-track post, and have NIH Early Stage Investigator status; US and non-US citizens may apply.",
+  "f": "National Institutes of Health (NEI, NIA, NIAID, NIMHD, Fogarty)",
+  "fields": [
+   "bio"
+  ],
+  "id": "nih-esi-visionary-award-dp2-par-28-066",
+  "n": "NIH Early-Stage Investigator Visionary Award (DP2) (PAR-28-066)",
+  "nofo": [
+   {
+    "opp": "PAR-28-066",
+    "u": "https://simpler.grants.gov/opportunity/6e628d8f-c560-4587-a47e-db62d12bf210"
+   }
+  ],
+  "nom": false,
+  "pt": "prize",
+  "s": "open",
+  "src": "grants:PAR-28-066",
+  "stages": [
+   "pd",
+   "tt"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/6e628d8f-c560-4587-a47e-db62d12bf210",
+  "us": false
+ },
+ {
   "a": "Budget not limited; must reflect the actual needs of the project",
   "added": "2026-09-28",
   "aud": [
@@ -18144,6 +18307,41 @@
   ],
   "u": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
   "unv": "The program page lists the direct-application deadline only as October 17 with no year; the Oct 19, 2026 date was not reconfirmed in this run.",
+  "us": false
+ },
+ {
+  "a": "Up to $6M per project for up to 7 years; 1 to 10 awards per year, about $50M in total",
+  "added": "2026-12-07",
+  "aud": [
+   "yale",
+   "ap",
+   "ast"
+  ],
+  "c": "Training",
+  "checked": "2026-12-07",
+  "d": "2027-03-03",
+  "dt": "Full proposals due Mar 3, 2027 and Sep 14, 2027, then the second Tuesday in September each year (5 p.m. local time); no letter of intent",
+  "e": "New pilot program that funds universities to run accelerated pathways in which students earn a STEM bachelor's and PhD in six years, paying trainee stipends, cost of education and professional development. The PI must hold a faculty appointment at an accredited US institution; no limit per institution, one proposal per PI or co-PI per deadline; funded trainees must be US citizens, nationals or permanent residents.",
+  "f": "National Science Foundation (STEM Education and TIP directorates)",
+  "fields": [
+   "all"
+  ],
+  "id": "nsf-accelphd-accelerated-bachelors-to-phd",
+  "n": "NSF Accelerated Bachelor's to PhD (AccelPhD) (NSF 27-503)",
+  "nofo": [
+   {
+    "opp": "27-503",
+    "u": "https://simpler.grants.gov/opportunity/3544f892-b559-455b-b36e-a937c2fb48e4"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:27-503",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation",
   "us": false
  },
  {

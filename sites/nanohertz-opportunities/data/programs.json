@@ -1426,6 +1426,28 @@
   "d": null
  },
  {
+  "id": "brown-plumb-frustrated-magnets-neutron-postdoc",
+  "n": "Brown University: Postdoc in Experimental Condensed Matter Physics (Plumb group, neutron scattering)",
+  "f": "Brown University, Department of Physics (Kemp Plumb)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "AJO deadline Feb 1, 2027; review began immediately and continues until the position is filled (applications received by Sept 1, 2026 had full consideration)",
+  "a": "2 years, possible renewal for a third year; salary not stated",
+  "e": "Postdoc in experimental condensed matter physics focused on neutron scattering studies of out-of-equilibrium frustrated magnets, in collaboration with Oak Ridge National Laboratory groups. Applicants need a PhD in physics or a related area received between July 1, 2024 and July 1, 2027; apply through Interfolio.",
+  "u": "https://academicjobsonline.org/ajo/jobs/32337",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "burke-leinweber-fellowships-in-theoretical-physics-astrophys",
   "n": "Burke-Leinweber Fellowships in Theoretical Physics & Astrophysics",
   "f": "Caltech",
@@ -3294,6 +3316,49 @@
   ]
  },
  {
+  "id": "fermilab-fcsi-2027",
+  "n": "Fermilab Computational Science Internship (FCSI), Summer 2027",
+  "f": "Fermi National Accelerator Laboratory",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-18",
+  "dt": "Applications open Nov 3, 2026 to Jan 18, 2027; program May 17 to Aug 6, 2027; offers Feb 18, 2027",
+  "a": "$1,000 (master's year 1), $1,050 (master's year 2) or $1,100 (PhD) per 40-hour week; airfare, housing and transport paid if home is more than 50 miles from Fermilab",
+  "e": "Summer internship for graduate students in computer science and related fields on Fermilab's computing for high energy physics: distributed and cloud computing, HPC, big data, machine learning, quantum computing and cybersecurity. Requires enrollment in a US graduate program, a GPA of 3.0 or above and eligibility to work in the US.",
+  "u": "https://internships.fnal.gov/fermilab-computational-science-internship/",
+  "unv": "The page does not say whether physics graduate students count as a related field.",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
+  "id": "fermilab-qcipu-2027",
+  "n": "Fermilab Quantum Computing Internship for Physics Undergraduates (QCIPU), Summer 2027",
+  "f": "Fermi National Accelerator Laboratory",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-16",
+  "dt": "Applications open Nov 3, 2026 to Jan 16, 2027; program June 7 to 25, 2027; offers Feb 18, 2027",
+  "a": "$20/hour for three weeks; airfare, housing and ground transport paid if home is more than 50 miles from Fermilab",
+  "e": "Three-week on-site program at Fermilab with daily lectures on quantum mechanics and quantum computing and hands-on Python/Qiskit work for simulating physics, ending with participants running their own code on an IBM quantum computer. Open to undergraduates at US colleges majoring in physics, math, computer science or engineering who have completed introductory physics; applicants must be eligible to work in the US.",
+  "u": "https://internships.fnal.gov/quantum-computing-internship-for-physics-undergraduates-program/",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "ug"
+  ]
+ },
+ {
   "id": "fermilab-sqms-3d-cavity-quantum-hardware-postdoc",
   "n": "Fermilab SQMS: Quantum Postdoctoral Researcher, 3D Cavity Quantum Hardware",
   "f": "Fermi National Accelerator Laboratory, Superconducting Quantum Materials and Systems Center (SQMS)",
@@ -4680,6 +4745,48 @@
   "nfit": "Low",
   "checked": "2026-12-07",
   "added": "2026-10-02",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
+  "id": "fj-mit-asst-prof-experimental-quantum-science",
+  "n": "MIT: Assistant Professor, Experimental Quantum Science",
+  "f": "Massachusetts Institute of Technology, Department of Physics",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "AJO deadline Dec 15, 2026; the ad text gives an application deadline of Dec 1, 2026; letters due by the deadline",
+  "a": "Tenure-track, preference for Assistant Professor level; 9-month salary $143,000-$154,000",
+  "e": "Tenure-track faculty position in experimental quantum science, including AMO and AMO-like systems, precision measurement and experimental quantum information science. A PhD in physics or a related field is required by the start date.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33086",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
+  "id": "fj-mit-asst-prof-theoretical-physics-2027",
+  "n": "MIT: Assistant Professor, Theoretical Physics (Center for Theoretical Physics)",
+  "f": "Massachusetts Institute of Technology, Department of Physics, Center for Theoretical Physics - a Leinweber Institute",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "AJO deadline Dec 15, 2026; the ad text gives an application deadline of Dec 1, 2026; letters due by the deadline",
+  "a": "Tenure-track, preference for Assistant Professor level; 9-month salary $143,000-$154,000",
+  "e": "Tenure-track faculty position in theoretical high-energy, nuclear, gravitational and/or quantum physics, including cosmology, dark matter, astroparticle physics, string theory, quantum gravity and theoretical quantum information science, starting July 1, 2027 or later. A PhD in physics or a related field is required by the start date.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33025",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Medium",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
   "stages": [
    "fj"
   ]
@@ -7195,6 +7302,28 @@
   "nfit": "Low",
   "checked": "2026-12-07",
   "added": "2026-10-07",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
+  "id": "harvard-bhi-sao-bhex-receiver-instrumentation-postdoc",
+  "n": "Harvard BHI / SAO: BHEX Postdoctoral Research Fellow in instrumentation (receiver team)",
+  "f": "Harvard University, Black Hole Initiative, with the Smithsonian Astrophysical Observatory (BHEX Receiver Team, Edward Tong)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Applications were requested by Oct 2, 2026; they are considered on an ongoing basis until the position is filled",
+  "a": "$75,000-$95,000/yr; one year, renewable up to three years subject to grant funding",
+  "e": "Instrumentation postdoc on the Black Hole Explorer (BHEX) space VLBI mission, developing and testing the BHEX receiver system (superconducting detectors, spaceborne receivers) mostly in the SAO Submillimeter Receiver Lab; start between Fall 2027 and Fall 2028. PhD required by the start date; no citizenship limit stated.",
+  "u": "https://academicpositions.harvard.edu/postings/16544",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
   "stages": [
    "pd"
   ],
@@ -13937,6 +14066,27 @@
   "d": null
  },
  {
+  "id": "seti-institute-reu-2027",
+  "n": "SETI Institute REU: Life in the Universe (Summer 2027)",
+  "f": "SETI Institute (NSF REU site), Mountain View, CA",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-28",
+  "dt": "Applications due Thu Jan 28, 2027; program June 6 to Aug 14, 2027",
+  "a": "$7,000 stipend ($700/week for 10 weeks), dorm housing at NASA Ames and travel to the Bay Area",
+  "e": "Ten-week summer research program in astronomy, SETI and radio astronomy, exoplanets, astrobiology and planetary science with SETI Institute and NASA Ames scientists, including a field week at the Allen Telescope Array (Hat Creek). Open to undergraduates who have finished their first year and will still be undergraduates in the fall; US citizens or permanent residents only.",
+  "u": "https://www.seti.org/reu",
+  "us": true,
+  "nom": false,
+  "region": "US",
+  "nfit": "Medium",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "ug"
+  ]
+ },
+ {
   "id": "shandong-theory-pheno-postdocs-2027",
   "n": "Shandong University: Postdocs in particle physics phenomenology",
   "f": "Shandong University, Theoretical Physics Group (Jinan)",
@@ -18034,6 +18184,27 @@
    "ug"
   ],
   "d": null
+ },
+ {
+  "id": "wyoming-astronomy-reu-2027",
+  "n": "University of Wyoming Astronomy REU (Summer 2027)",
+  "f": "University of Wyoming, Department of Physics and Astronomy (NSF REU site)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-02-15",
+  "dt": "Applications due Feb 15, 2027",
+  "a": "$700/week stipend, housing, meal allowance, and travel to Laramie and to the January 2028 AAS meeting",
+  "e": "Nine-week program (May 24 to July 25, 2027) in which students work as one team taking nightly spectra of supermassive black holes with the university's 2.3-m telescope and learn to analyze ground- and space-based data. US citizens or permanent residents only.",
+  "u": "https://www.uwyo.edu/physics/reu-info.html",
+  "us": true,
+  "nom": false,
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-12-07",
+  "added": "2026-12-07",
+  "stages": [
+   "ug"
+  ]
  },
  {
   "id": "wyoming-tian-2d-quantum-materials-postdoc",

@@ -1402,6 +1402,38 @@
   "us": false
  },
  {
+  "a": "Federal share up to $500,000 per award, 18-month projects; about $10M per fiscal year",
+  "added": "2026-12-07",
+  "c": "Federal grant",
+  "checked": "2026-12-07",
+  "d": "2027-02-02",
+  "dt": "Full applications due 9:30 a.m. ET, Feb 2, 2027 through DOE eXCHANGE; questions by Jan 21, 2027; optional pre-submission engagement",
+  "e": "Broad ARPA-E call for exploratory or proof-of-concept energy technology R&D outside its focused programs (examples: supply-chain security and critical minerals, advanced nuclear including fusion, geothermal, grid resilience, manufacturing). US universities, national labs, companies and individuals (US citizens or permanent residents) may apply; no cost share for university-only teams.",
+  "f": "Advanced Research Projects Agency-Energy (DOE)",
+  "fields": [
+   "energy",
+   "mat",
+   "dev"
+  ],
+  "id": "arpa-e-faster-energy-resilience",
+  "n": "ARPA-E Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER) (DE-FOA-0003642)",
+  "nofo": [
+   {
+    "opp": "DE-FOA-0003642",
+    "u": "https://simpler.grants.gov/opportunity/0146c6e1-bfed-4f59-aee1-20df5f6af8cc"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:DE-FOA-0003642",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/0146c6e1-bfed-4f59-aee1-20df5f6af8cc",
+  "us": false
+ },
+ {
   "a": "IGNIITE 2026: up to $500,000 per award, ~$10M total",
   "added": "2026-10-03",
   "c": "Federal grant",
@@ -2031,6 +2063,32 @@
   ],
   "u": "https://quantiki.org/position/postdoctoral-and-phd-opportunities-quantum-information-theory-university-brescia-italy",
   "unv": "No formal call yet; salary and duration not listed.",
+  "us": false
+ },
+ {
+  "a": "2 years, possible renewal for a third year; salary not stated",
+  "added": "2026-12-07",
+  "c": "Group postdoc",
+  "checked": "2026-12-07",
+  "d": "2027-02-01",
+  "dt": "AJO deadline Feb 1, 2027; review began immediately and continues until the position is filled (applications received by Sept 1, 2026 had full consideration)",
+  "e": "Postdoc in experimental condensed matter physics focused on neutron scattering studies of out-of-equilibrium frustrated magnets, in collaboration with Oak Ridge National Laboratory groups. Applicants need a PhD in physics or a related area received between July 1, 2024 and July 1, 2027; apply through Interfolio.",
+  "f": "Brown University, Department of Physics (Kemp Plumb)",
+  "fields": [
+   "cmx"
+  ],
+  "id": "brown-plumb-frustrated-magnets-neutron-postdoc",
+  "n": "Brown University: Postdoc in Experimental Condensed Matter Physics (Plumb group, neutron scattering)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:32337",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/32337",
   "us": false
  },
  {
@@ -3972,6 +4030,31 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32396",
+  "us": false
+ },
+ {
+  "a": "$20/hour for three weeks; airfare, housing and ground transport paid if home is more than 50 miles from Fermilab",
+  "added": "2026-12-07",
+  "c": "Summer program",
+  "checked": "2026-12-07",
+  "d": "2027-01-16",
+  "dt": "Applications open Nov 3, 2026 to Jan 16, 2027; program June 7 to 25, 2027; offers Feb 18, 2027",
+  "e": "Three-week on-site program at Fermilab with daily lectures on quantum mechanics and quantum computing and hands-on Python/Qiskit work for simulating physics, ending with participants running their own code on an IBM quantum computer. Open to undergraduates at US colleges majoring in physics, math, computer science or engineering who have completed introductory physics; applicants must be eligible to work in the US.",
+  "f": "Fermi National Accelerator Laboratory",
+  "fields": [
+   "qp"
+  ],
+  "id": "fermilab-qcipu-2027",
+  "n": "Fermilab Quantum Computing Internship for Physics Undergraduates (QCIPU), Summer 2027",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:fermilab-qcipu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://internships.fnal.gov/quantum-computing-internship-for-physics-undergraduates-program/",
   "us": false
  },
  {
@@ -8410,6 +8493,37 @@
   "us": false
  },
  {
+  "a": "Up to $300K direct costs per year, up to 5 years; grants.gov lists 4 expected awards",
+  "added": "2026-12-07",
+  "c": "Federal grant",
+  "checked": "2026-12-07",
+  "d": "2027-01-25",
+  "dt": "Due dates Jan 25, May 25 and Sep 25 each year through Sep 25, 2029 (the notice expires Jan 26, 2030); earliest submission Dec 25, 2026",
+  "e": "DP2 award for creative, high-impact research within the missions of the participating institutes (vision, aging, infectious disease, minority health, global health). The single PI must be a postdoc or other non-independent researcher, or within the first year of a tenure-track post, and have NIH Early Stage Investigator status; US and non-US citizens may apply.",
+  "f": "National Institutes of Health (NEI, NIA, NIAID, NIMHD, Fogarty)",
+  "fields": [
+   "bio"
+  ],
+  "id": "nih-esi-visionary-award-dp2-par-28-066",
+  "n": "NIH Early-Stage Investigator Visionary Award (DP2) (PAR-28-066)",
+  "nofo": [
+   {
+    "opp": "PAR-28-066",
+    "u": "https://simpler.grants.gov/opportunity/6e628d8f-c560-4587-a47e-db62d12bf210"
+   }
+  ],
+  "nom": false,
+  "pt": "prize",
+  "s": "open",
+  "src": "grants:PAR-28-066",
+  "stages": [
+   "pd",
+   "tt"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/6e628d8f-c560-4587-a47e-db62d12bf210",
+  "us": false
+ },
+ {
   "a": "Budget not limited; must reflect the actual needs of the project",
   "added": "2026-09-28",
   "c": "Federal grant",
@@ -9404,6 +9518,36 @@
   ],
   "u": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
   "unv": "The program page lists the direct-application deadline only as October 17 with no year; the Oct 19, 2026 date was not reconfirmed in this run.",
+  "us": false
+ },
+ {
+  "a": "Up to $6M per project for up to 7 years; 1 to 10 awards per year, about $50M in total",
+  "added": "2026-12-07",
+  "c": "Training",
+  "checked": "2026-12-07",
+  "d": "2027-03-03",
+  "dt": "Full proposals due Mar 3, 2027 and Sep 14, 2027, then the second Tuesday in September each year (5 p.m. local time); no letter of intent",
+  "e": "New pilot program that funds universities to run accelerated pathways in which students earn a STEM bachelor's and PhD in six years, paying trainee stipends, cost of education and professional development. The PI must hold a faculty appointment at an accredited US institution; no limit per institution, one proposal per PI or co-PI per deadline; funded trainees must be US citizens, nationals or permanent residents.",
+  "f": "National Science Foundation (STEM Education and TIP directorates)",
+  "fields": [
+   "all"
+  ],
+  "id": "nsf-accelphd-accelerated-bachelors-to-phd",
+  "n": "NSF Accelerated Bachelor's to PhD (AccelPhD) (NSF 27-503)",
+  "nofo": [
+   {
+    "opp": "27-503",
+    "u": "https://simpler.grants.gov/opportunity/3544f892-b559-455b-b36e-a937c2fb48e4"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:27-503",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation",
   "us": false
  },
  {
@@ -13747,6 +13891,30 @@
   ],
   "u": "https://quantiki.org/position/research-fellow-senior-research-fellow-qec-singapore",
   "unv": "No ad found on the host's own site; deadline and details from the Quantiki listing.",
+  "us": false
+ },
+ {
+  "a": "not listed",
+  "added": "2026-12-07",
+  "c": "Group postdoc",
+  "checked": "2026-12-07",
+  "d": null,
+  "dt": "No deadline stated; AJO listing runs until Jan 13, 2027; apply via the Syracuse University job site",
+  "e": "Postdoc on theoretical, experimental and computational projects in classical and quantum computer architectures, memory systems, non-Von Neumann computing, compilers or quantum computing. Applicants need a doctorate in computer science, computer engineering, physics or a related field.",
+  "f": "Syracuse University, Department of Electrical Engineering and Computer Science, Computer Architecture Laboratory (Alex Jones)",
+  "fields": [
+   "qp"
+  ],
+  "id": "syracuse-jones-quantum-computer-architecture-postdoc",
+  "n": "Syracuse University: Postdoc in Classical and/or Quantum Computer Architectures (Jones group)",
+  "nom": false,
+  "pt": "group",
+  "s": "rolling",
+  "src": "ajo:32514",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/32514",
   "us": false
  },
  {

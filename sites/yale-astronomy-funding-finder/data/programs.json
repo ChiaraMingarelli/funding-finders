@@ -4271,6 +4271,37 @@
   "us": false
  },
  {
+  "a": "$75,000-$95,000/yr; one year, renewable up to three years subject to grant funding",
+  "added": "2026-12-07",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-07",
+  "d": null,
+  "dt": "Applications were requested by Oct 2, 2026; they are considered on an ongoing basis until the position is filled",
+  "e": "Instrumentation postdoc on the Black Hole Explorer (BHEX) space VLBI mission, developing and testing the BHEX receiver system (superconducting detectors, spaceborne receivers) mostly in the SAO Submillimeter Receiver Lab; start between Fall 2027 and Fall 2028. PhD required by the start date; no citizenship limit stated.",
+  "f": "Harvard University, Black Hole Initiative, with the Smithsonian Astrophysical Observatory (BHEX Receiver Team, Edward Tong)",
+  "fields": [
+   "astro",
+   "inst"
+  ],
+  "id": "harvard-bhi-sao-bhex-receiver-instrumentation-postdoc",
+  "n": "Harvard BHI / SAO: BHEX Postdoctoral Research Fellow in instrumentation (receiver team)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:harvard-bhex-16544",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicpositions.harvard.edu/postings/16544",
+  "us": false
+ },
+ {
   "a": "Postdoctoral Fellow; 2 years plus a possible third",
   "added": "2026-11-18",
   "asub": [
@@ -9414,6 +9445,36 @@
   "us": false
  },
  {
+  "a": "Up to $6M per project for up to 7 years; 1 to 10 awards per year, about $50M in total",
+  "added": "2026-12-07",
+  "c": "Training",
+  "checked": "2026-12-07",
+  "d": "2027-03-03",
+  "dt": "Full proposals due Mar 3, 2027 and Sep 14, 2027, then the second Tuesday in September each year (5 p.m. local time); no letter of intent",
+  "e": "New pilot program that funds universities to run accelerated pathways in which students earn a STEM bachelor's and PhD in six years, paying trainee stipends, cost of education and professional development. The PI must hold a faculty appointment at an accredited US institution; no limit per institution, one proposal per PI or co-PI per deadline; funded trainees must be US citizens, nationals or permanent residents.",
+  "f": "National Science Foundation (STEM Education and TIP directorates)",
+  "fields": [
+   "all"
+  ],
+  "id": "nsf-accelphd-accelerated-bachelors-to-phd",
+  "n": "NSF Accelerated Bachelor's to PhD (AccelPhD) (NSF 27-503)",
+  "nofo": [
+   {
+    "opp": "27-503",
+    "u": "https://simpler.grants.gov/opportunity/3544f892-b559-455b-b36e-a937c2fb48e4"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:27-503",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation",
+  "us": false
+ },
+ {
   "a": "No cap stated; up to 5 yr encouraged; ~130 Core Research awards expected, $100M across the 26-522 programs",
   "added": "2026-09-28",
   "c": "Federal grant",
@@ -11411,6 +11472,34 @@
   "u": "https://rescorp.org/scialog/terrestrial-and-extraterrestrial-atmospheres/",
   "unv": "Co-sponsors, seed award amounts and any country limit are not stated on the initiative page (RCSA generally funds US and Canadian institutions).",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend ($700/week for 10 weeks), dorm housing at NASA Ames and travel to the Bay Area",
+  "added": "2026-12-07",
+  "asub": [
+   "exo"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-07",
+  "d": "2027-01-28",
+  "dt": "Applications due Thu Jan 28, 2027; program June 6 to Aug 14, 2027",
+  "e": "Ten-week summer research program in astronomy, SETI and radio astronomy, exoplanets, astrobiology and planetary science with SETI Institute and NASA Ames scientists, including a field week at the Allen Telescope Array (Hat Creek). Open to undergraduates who have finished their first year and will still be undergraduates in the fall; US citizens or permanent residents only.",
+  "f": "SETI Institute (NSF REU site), Mountain View, CA",
+  "fields": [
+   "astro"
+  ],
+  "id": "seti-institute-reu-2027",
+  "n": "SETI Institute REU: Life in the Universe (Summer 2027)",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:seti-institute-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.seti.org/reu",
+  "us": true
  },
  {
   "a": "Astronomy designated awards up to $5,000; members: grad $500–$5,000, undergrad $500–$2,000; non-members up to $1,000",
@@ -14729,6 +14818,35 @@
   ],
   "u": "https://gwac.wvu.edu/reu",
   "unv": "2027 deadline, exact dates and terms not posted: on Dec 7, 2026 the REU page still described the Summer 2026 program, and the new Summer 2027 projects page lists projects with dates shown as 'May xx-July xx, 2027'.",
+  "us": true
+ },
+ {
+  "a": "$700/week stipend, housing, meal allowance, and travel to Laramie and to the January 2028 AAS meeting",
+  "added": "2026-12-07",
+  "asub": [
+   "xgal",
+   "he"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-07",
+  "d": "2027-02-15",
+  "dt": "Applications due Feb 15, 2027",
+  "e": "Nine-week program (May 24 to July 25, 2027) in which students work as one team taking nightly spectra of supermassive black holes with the university's 2.3-m telescope and learn to analyze ground- and space-based data. US citizens or permanent residents only.",
+  "f": "University of Wyoming, Department of Physics and Astronomy (NSF REU site)",
+  "fields": [
+   "astro"
+  ],
+  "id": "wyoming-astronomy-reu-2027",
+  "n": "University of Wyoming Astronomy REU (Summer 2027)",
+  "nfit": "High",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:uwyo-astro-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.uwyo.edu/physics/reu-info.html",
   "us": true
  },
  {
