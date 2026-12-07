@@ -1,14 +1,18 @@
 {
  "a": "$81,000/yr, plus $5,000/yr research fund and $2,000 moving allowance",
  "added": "2026-10-15",
+ "asub": [
+  "cos"
+ ],
  "aud": [
   "yale",
-  "ng"
+  "ng",
+  "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "d": "2027-02-15",
- "dt": "Feb 15, 2027, 11:59pm ET",
+ "dt": "Feb 15, 2027, 11:59pm ET; review begins Dec 1, 2026",
  "e": "Three non-tenure-track Research Assistant Professor positions starting Sep 1, 2027 for early-career theorists working across quantum field theory, string theory, cosmology and geometry.",
  "f": "Simons Center for Geometry and Physics and C.N. Yang Institute for Theoretical Physics, Stony Brook University",
  "fields": [

@@ -7,7 +7,7 @@
   "ap"
  ],
  "c": "Compute",
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "d": null,
  "dt": "Apply form on page",
  "e": "Serverless GPU credits for academic research projects, useful for bursty ML training such as simulation-based inference.",
@@ -28,6 +28,6 @@
   "ten"
  ],
  "u": "https://modal.com/academics",
- "unv": "The page now shows a sign-up form ('Sign up to hear about our grant programs'); cadence and eligibility not stated",
+ "unv": "The page shows a sign-up form ('Sign up to hear about our grant programs') and mentions up to $10k of credits; cadence and eligibility not stated",
  "us": false
 }

@@ -5,9 +5,9 @@
   "ap"
  ],
  "c": "Scholarship",
- "checked": "2026-11-30",
- "d": "2026-12-06",
- "dt": "Application window Oct 30 to Dec 6, 2026",
+ "checked": "2026-12-07",
+ "d": null,
+ "dt": "Last deadline Dec 6, 2026 (window Oct 30 to Dec 6, 2026); the next cycle is not posted yet",
  "e": "Twenty women students in optics and photonics are chosen each year for a merit- and need-based grant. Open internationally to undergraduates (optics, physics, chemistry, math or engineering majors with an interest in optics) and master's students in optics or photonics who self-identify as women.",
  "f": "Optica Foundation",
  "fields": [
@@ -16,13 +16,13 @@
  "id": "optica-women-scholars",
  "n": "Optica Foundation: Optica Women Scholars",
  "nom": false,
- "s": "open",
+ "s": "watch",
  "src": "other:optica-foundation",
  "stages": [
   "gr",
   "ug"
  ],
  "u": "https://www.optica.org/foundation/opportunities/scholarships/optica_women_scholars/",
- "unv": "The time of day for the Dec 6, 2026 deadline is not stated; the page does not mention PhD students.",
+ "unv": "The 2027 application window is not posted yet; the page does not mention PhD students.",
  "us": false
 }

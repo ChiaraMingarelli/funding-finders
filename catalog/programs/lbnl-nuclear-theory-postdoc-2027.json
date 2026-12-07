@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
- "d": "2026-12-06",
- "dt": "Full consideration with letters by 2026-12-06",
+ "checked": "2026-12-07",
+ "d": null,
+ "dt": "Full consideration with letters by Dec 6, 2026; the AJO posting still accepts applications (listed until May 18, 2027)",
  "e": "Postdoc in theoretical nuclear or particle physics (hot and dense matter, QCD structure of nucleons and nuclei, hadron spectroscopy, many-body physics, fundamental symmetries; includes lattice QCD) starting fall 2027; two years, renewable up to one more. Applicants may have up to 3-4 years of paid postdoc experience; no citizenship limit stated.",
  "f": "Lawrence Berkeley National Laboratory, Nuclear Science Division, Nuclear Theory Group (André Walker-Loud contact)",
  "fields": [
@@ -21,11 +21,12 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33478",
  "stages": [
   "pd"
  ],
  "u": "https://academicjobsonline.org/ajo/jobs/33478",
+ "unv": "No closing date stated after the Dec 6, 2026 full-consideration date.",
  "us": false
 }

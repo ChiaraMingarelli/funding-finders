@@ -5,9 +5,9 @@
   "ap"
  ],
  "c": "Fellowship",
- "checked": "2026-11-30",
- "d": null,
- "dt": "Annual; 2026–27 cycle opened Feb 2026 and closed May 22, 2026",
+ "checked": "2026-12-07",
+ "d": "2027-04-30",
+ "dt": "2027–28 cycle: request for proposals opens Feb 2027; proposals due Apr 30, 2027",
  "e": "One-year research fellowship for ECS members under 45 at institutions in the US, Canada, Mexico or Europe, working on batteries, fuel cells and hydrogen, or related sustainable technologies.",
  "f": "The Electrochemical Society / Toyota Research Institute of North America",
  "fields": [
@@ -18,13 +18,13 @@
  "n": "ECS Toyota Young Investigator Fellowship",
  "nom": false,
  "pt": "prize",
- "s": "watch",
+ "s": "open",
  "src": "other:ecs",
  "stages": [
   "tt",
   "pd"
  ],
  "u": "https://www.electrochem.org/toyota-fellowship",
- "unv": "Dates for the 2027–28 cycle are not posted. Whether postdocs are eligible was not confirmed.",
+ "unv": "Whether postdocs are eligible was not confirmed (the page says applicants must be under 45 and working in Canada, Mexico, Europe or the US). Exact RFP opening date in Feb 2027 not posted.",
  "us": false
 }

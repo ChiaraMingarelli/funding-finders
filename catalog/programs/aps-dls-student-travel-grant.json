@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Travel",
- "checked": "2026-11-30",
- "d": "2026-12-06",
- "dt": "2027 Global Physics Summit: applications Nov 1-Dec 6, 2026; CLEO Feb 17-Mar 15; FiO/LS Jun 1-Aug 2",
+ "checked": "2026-12-07",
+ "d": null,
+ "dt": "Last deadline Dec 6, 2026 (2027 Global Physics Summit); the page also lists CLEO (Feb 17-Mar 15) and FiO/LS (Jun 1-Aug 2) windows, not yet confirmed for 2027",
  "e": "Travel grants for student DLS members who are presenting authors at the Global Physics Summit, CLEO or FiO/LS, with a DLS-member mentor. One grant per student.",
  "f": "APS Division of Laser Science",
  "fields": [
@@ -18,13 +18,13 @@
  "id": "aps-dls-student-travel-grant",
  "n": "APS DLS Student Travel Grants (Global Physics Summit, CLEO, FiO/LS)",
  "nom": false,
- "s": "open",
+ "s": "watch",
  "src": "other:aps-dls",
  "stages": [
   "gr",
   "ug"
  ],
  "u": "https://engage.aps.org/dls/honors/prizes-awards/travel-grant",
- "unv": "The page lists the 2026-2027 windows but still labels the CLEO and FiO/LS meetings 2026, so those two windows are not confirmed for 2027.",
+ "unv": "The page lists 2026-2027 windows but still labels the CLEO and FiO/LS meetings 2026, so the next (CLEO, Mar 15) deadline is not confirmed for 2027 (Dec 7, 2026).",
  "us": false
 }

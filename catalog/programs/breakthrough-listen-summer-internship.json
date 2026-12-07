@@ -1,5 +1,5 @@
 {
- "a": "US site 2026: $12,538 (travel reimbursed)",
+ "a": "US site 2027: $13,309 stipend plus travel; Ireland/Italy sites 700 EUR per week plus travel",
  "added": "2026-10-01",
  "asub": [
   "he"
@@ -9,9 +9,9 @@
   "ast"
  ],
  "c": "Summer program",
- "checked": "2026-11-30",
- "d": null,
- "dt": "Summer 2027 details to be posted in December 2026; 2026 deadline was Feb 1",
+ "checked": "2026-12-07",
+ "d": "2027-02-01",
+ "dt": "Summer 2027 applications and the one recommendation letter due Feb 1, 2027 (US and Ireland/Italy sites); program runs June 7 to August 13, 2027 at UC Berkeley",
  "e": "US site: sophomores to seniors who are US citizens/green-card holders or enrolled at US institutions (European/UK sites have separate rules). Radio data projects with GBT, MeerKAT and Parkes, including FRB searches.",
  "f": "Berkeley SETI Research Center",
  "fields": [
@@ -23,12 +23,12 @@
  "nfit": "Medium",
  "nom": false,
  "region": "US",
- "s": "watch",
+ "s": "open",
  "src": "other:berkeley-seti",
  "stages": [
   "ug"
  ],
  "u": "https://seti.berkeley.edu/Internship.html",
- "unv": "2027 details pending",
+ "unv": "The https address did not load in this run; the same page was read over http. Details for the Netherlands (ASTRON) and UK (Oxford) sites are not posted yet.",
  "us": false
 }

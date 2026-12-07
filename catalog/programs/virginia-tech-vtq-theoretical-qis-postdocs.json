@@ -7,9 +7,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "d": null,
- "dt": "Review date was Dec 5, 2026; posting could not be reached on Dec 6, 2026 to confirm it is still open",
+ "dt": "Review began Dec 5, 2026; the posting (538566) was still live on Dec 7, 2026",
  "e": "Cluster hire across the Barnes, Cao, Dua and Economou groups on error correction, fault tolerance, quantum algorithms, quantum control and ML for quantum, tied to the NSF PRACTIQAL QLCI and C2QA. No citizenship limit stated.",
  "f": "Virginia Tech Center for Quantum Information Science and Engineering (VTQ)",
  "fields": [
@@ -21,12 +21,12 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "watch",
+ "s": "rolling",
  "src": "other:vt-538566",
  "stages": [
   "pd"
  ],
  "u": "https://jobs.apply.vt.edu/jobs/postdoctoral-associate-blacksburg-virginia-united-states-bab61667-cea4-48a3-90fe-be964ebf600c",
- "unv": "VT jobs page returned an empty response to automated requests on Dec 6, 2026, so whether the posting is still open was not confirmed.",
+ "unv": "The ad gives only a review date, no closing date; kept as rolling because the posting is still live.",
  "us": false
 }
