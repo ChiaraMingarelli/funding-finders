@@ -1,0 +1,34 @@
+{
+ "a": "$700/week stipend, housing, meal allowance, and travel to Laramie and to the January 2028 AAS meeting",
+ "added": "2026-12-07",
+ "asub": [
+  "xgal",
+  "he"
+ ],
+ "aud": [
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-07",
+ "d": "2027-02-15",
+ "dt": "Applications due Feb 15, 2027",
+ "e": "Nine-week program (May 24 to July 25, 2027) in which students work as one team taking nightly spectra of supermassive black holes with the university's 2.3-m telescope and learn to analyze ground- and space-based data. US citizens or permanent residents only.",
+ "f": "University of Wyoming, Department of Physics and Astronomy (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "wyoming-astronomy-reu-2027",
+ "n": "University of Wyoming Astronomy REU (Summer 2027)",
+ "nfit": "High",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:uwyo-astro-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.uwyo.edu/physics/reu-info.html",
+ "us": true
+}

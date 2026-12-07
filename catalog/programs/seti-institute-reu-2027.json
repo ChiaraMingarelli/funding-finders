@@ -1,0 +1,32 @@
+{
+ "a": "$7,000 stipend ($700/week for 10 weeks), dorm housing at NASA Ames and travel to the Bay Area",
+ "added": "2026-12-07",
+ "asub": [
+  "exo"
+ ],
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-07",
+ "d": "2027-01-28",
+ "dt": "Applications due Thu Jan 28, 2027; program June 6 to Aug 14, 2027",
+ "e": "Ten-week summer research program in astronomy, SETI and radio astronomy, exoplanets, astrobiology and planetary science with SETI Institute and NASA Ames scientists, including a field week at the Allen Telescope Array (Hat Creek). Open to undergraduates who have finished their first year and will still be undergraduates in the fall; US citizens or permanent residents only.",
+ "f": "SETI Institute (NSF REU site), Mountain View, CA",
+ "fields": [
+  "astro"
+ ],
+ "id": "seti-institute-reu-2027",
+ "n": "SETI Institute REU: Life in the Universe (Summer 2027)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:seti-institute-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.seti.org/reu",
+ "us": true
+}

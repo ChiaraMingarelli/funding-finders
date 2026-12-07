@@ -1,0 +1,30 @@
+{
+ "a": "$1,000 (master's year 1), $1,050 (master's year 2) or $1,100 (PhD) per 40-hour week; airfare, housing and transport paid if home is more than 50 miles from Fermilab",
+ "added": "2026-12-07",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-07",
+ "d": "2027-01-18",
+ "dt": "Applications open Nov 3, 2026 to Jan 18, 2027; program May 17 to Aug 6, 2027; offers Feb 18, 2027",
+ "e": "Summer internship for graduate students in computer science and related fields on Fermilab's computing for high energy physics: distributed and cloud computing, HPC, big data, machine learning, quantum computing and cybersecurity. Requires enrollment in a US graduate program, a GPA of 3.0 or above and eligibility to work in the US.",
+ "f": "Fermi National Accelerator Laboratory",
+ "fields": [
+  "ds"
+ ],
+ "id": "fermilab-fcsi-2027",
+ "n": "Fermilab Computational Science Internship (FCSI), Summer 2027",
+ "nfit": "Low",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:fermilab-fcsi-2027",
+ "stages": [
+  "gr"
+ ],
+ "u": "https://internships.fnal.gov/fermilab-computational-science-internship/",
+ "unv": "The page does not say whether physics graduate students count as a related field.",
+ "us": false
+}
