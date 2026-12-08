@@ -3043,6 +3043,37 @@
   "us": false
  },
  {
+  "a": "Two years from Sep 2027, extendable; Grade 7, £39,560 to £46,970",
+  "added": "2026-12-08",
+  "asub": [
+   "galac",
+   "xgal",
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-01-08",
+  "dt": "Jan 8, 2027 (AJO deadline)",
+  "e": "UKRI-funded postdoc on galactic dynamics, simulations, galactic archaeology, dark matter and near-field cosmology at the ICC. No citizenship limit stated.",
+  "f": "Durham University, Institute for Computational Cosmology (Francesca Fragkoudi)",
+  "fields": [
+   "astro"
+  ],
+  "id": "durham-icc-galaxy-dynamics-pdra-2027",
+  "n": "Durham University: Postdoc in galaxy formation, evolution and dynamics (ICC, Fragkoudi group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33619",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33619",
+  "us": false
+ },
+ {
   "a": "Observing time on the 100-m Effelsberg radio telescope, judged by the Effelsberg Program Committee on scientific merit and feasibility, and submitted through NorthStar. MPIfR offers support with preparation, observing and data analysis.",
   "added": "2026-10-03",
   "asub": [],
@@ -4182,6 +4213,37 @@
    "gr"
   ],
   "u": "https://gsa.yale.edu/conference-travel-fellowship",
+  "us": false
+ },
+ {
+  "a": "Two years, extendable; salary not stated",
+  "added": "2026-12-08",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-01-15",
+  "dt": "Jan 15, 2027 (INSPIRE deadline)",
+  "e": "Two-year theory position on the collective flavor evolution of neutrinos in dense astrophysical environments such as core-collapse supernovae, funded by an ERC Starting Grant. No citizenship limit stated.",
+  "f": "Gran Sasso Science Institute (GSSI), L'Aquila (Damiano Fiorillo)",
+  "fields": [
+   "astro",
+   "nut"
+  ],
+  "id": "gssi-neptune-neutrino-astrophysics-fellow",
+  "n": "Gran Sasso Science Institute: Research Fellowship in Theoretical Neutrino Astrophysics (ERC NEPTUNE)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3237758",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3237758",
+  "unv": "Only the INSPIRE ad was found; the GSSI call page was not located.",
   "us": false
  },
  {
@@ -5524,6 +5586,38 @@
   "us": false
  },
  {
+  "a": "Paid through IIT Bombay's institute postdoctoral fellowships (Indian or international schemes); amount not stated",
+  "added": "2026-12-08",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-02-28",
+  "dt": "Feb 28, 2027 (INSPIRE deadline)",
+  "e": "Postdoc on semiclassical quantum gravity, the gravitational path integral and links to quantum information, in a new group. Indian and international applicants who meet the institute fellowship rules may apply.",
+  "f": "Indian Institute of Technology Bombay (Pratik Rath)",
+  "fields": [
+   "grav",
+   "ppt",
+   "qp"
+  ],
+  "id": "iit-bombay-rath-quantum-gravity-postdoc",
+  "n": "IIT Bombay: Postdoc in quantum gravity (Pratik Rath)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3237266",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.iitb.ac.in/career/apply/postdoc",
+  "unv": "Deadline from INSPIRE 3237266; the IIT Bombay fellowship schemes may have their own dates.",
+  "us": false
+ },
+ {
   "a": "Up to 24 months from Oct 1, 2027; salary not stated",
   "added": "2026-11-26",
   "asub": [
@@ -5553,6 +5647,38 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33535",
   "unv": "Salary not stated on AJO or INSPIRE (INSPIRE lists Jan 6, 2027; the AJO ad gives Jan 5, 2027).",
+  "us": false
+ },
+ {
+  "a": "Three years from autumn 2027; salary not stated in the ad",
+  "added": "2026-12-08",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-01-10",
+  "dt": "Closing date Jan 10, 2027",
+  "e": "Three-year postdoc on the STFC project Timing Meets Astrometry, building a joint analysis of pulsar timing array and astrometric data to characterise the nanohertz gravitational-wave background. Needs a PhD by the start date and experience in gravitational-wave (ideally PTA) or astrometric data analysis; no citizenship limit stated.",
+  "f": "Imperial College London, Theoretical Physics Group (Carlo Contaldi, Andrea Mitridate)",
+  "fields": [
+   "grav",
+   "astro",
+   "ds"
+  ],
+  "id": "imperial-pta-astrometry-gw-postdoc",
+  "n": "Imperial College London: Research Associate in gravitational-wave searches with pulsar timing and astrometry",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3238907",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33624",
+  "unv": "Details from INSPIRE 3238907 and AJO 33624; salary not checked on the Imperial jobs site.",
   "us": false
  },
  {
@@ -7869,9 +7995,9 @@
    "star"
   ],
   "c": "Fellowship",
-  "checked": "2026-12-07",
-  "d": "2026-12-07",
-  "dt": "Due 2026-12-07 23:59 (AJO #32732).",
+  "checked": "2026-12-08",
+  "d": null,
+  "dt": "Applications before Dec 7, 2026 had full consideration; the AJO listing (#32732) stays up until Jan 19, 2027.",
   "e": "Recent PhD (on or after August 2024) in theoretical physics or astrophysics, working on neutrinos, nuclear astrophysics or symmetries.",
   "f": "N3AS (UC Berkeley-led; NSF PFC)",
   "fields": [
@@ -7885,11 +8011,12 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "stages": [
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32732",
+  "unv": "The AJO ad asked for applications before Dec 7, 2026 for full consideration and does not say how long later applications are reviewed.",
   "us": false
  },
  {
@@ -14599,9 +14726,9 @@
   "a": "$1M to $1.3M over 3 yrs; supports high-risk work and custom instrumentation",
   "added": "2026-09-28",
   "c": "Foundation",
-  "checked": "2026-12-07",
-  "d": "2026-12-07",
-  "dt": "Application due Dec 7, 2026, 4:30 pm PT (June 2027 grant cycle); the next deadline is Jun 7, 2027, 4:30 pm PT (December 2027 cycle). Yale internal selection comes earlier.",
+  "checked": "2026-12-08",
+  "d": "2027-06-07",
+  "dt": "Next deadline Jun 7, 2027, 4:30 pm PT (December 2027 cycle); the Dec 7, 2026 round has closed. Yale internal selection comes earlier.",
   "e": "Limited to 3 applications per institution; goes through Yale's internal competition.",
   "f": "W.M. Keck Foundation",
   "fields": [

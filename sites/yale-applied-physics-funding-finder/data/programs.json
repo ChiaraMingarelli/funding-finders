@@ -4428,9 +4428,9 @@
   "a": "Two years, renewable; salary not stated",
   "added": "2026-10-07",
   "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-07",
-  "dt": "Priority to applications received by Dec 7, 2026; later ones considered until filled",
+  "checked": "2026-12-08",
+  "d": "2026-12-24",
+  "dt": "Priority to applications received by Dec 24, 2026; later ones considered until filled",
   "e": "Two-year theory postdoc on the holographic principle and its applications to quantum information, quantum chaos, tensor networks, AdS/CMT and AdS/QCD, starting 2027.",
   "f": "Gwangju Institute of Science and Technology, Theoretical Physics Group (Keun-Young Kim)",
   "fields": [
@@ -4449,7 +4449,7 @@
    "pd"
   ],
   "u": "https://phys.gist.ac.kr/gctp/index.do",
-  "unv": "Details from INSPIRE 3210874 (still open on Dec 7, 2026, deadline Dec 7); the GIST group page (reached Dec 7, 2026) shows no job ad.",
+  "unv": "Details from INSPIRE 3210874 (open on Dec 8, 2026, with the priority date moved to Dec 24, 2026); the GIST group page shows no job ad.",
   "us": false
  },
  {
@@ -11184,6 +11184,35 @@
   "us": false
  },
  {
+  "a": "Postdoc or staff scientist level; salary not stated",
+  "added": "2026-12-08",
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-01-30",
+  "dt": "Jan 30, 2027 (Quantiki listing)",
+  "e": "Experimental position combining laser-cooled Rydberg atoms with optical nanofibres to study atom-photon interfaces. Needs hands-on cold-atom experience; staff scientist level needs five years after the PhD; no citizenship limit stated.",
+  "f": "Okinawa Institute of Science and Technology, Light-Matter Interactions for Quantum Technologies Unit (Síle Nic Chormaic)",
+  "fields": [
+   "amo",
+   "phot",
+   "qp"
+  ],
+  "id": "oist-rydberg-nanofibre-postdoc",
+  "n": "OIST: Experimental Postdoc or Staff Scientist, Rydberg atoms and optical nanofibres",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-oist-rydberg-nanofibre",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.oist.jp/research/research-units/light",
+  "unv": "Found on Quantiki (posted Dec 8, 2026); apply by email to the unit head; the OIST unit page was not checked for the ad.",
+  "us": false
+ },
+ {
   "a": "$65,000/yr plus benefits and a $4,000/yr travel budget; 2 years, possible third",
   "added": "2026-10-14",
   "c": "Group postdoc",
@@ -14569,6 +14598,35 @@
   "us": false
  },
  {
+  "a": "30 months; salary not stated",
+  "added": "2026-12-08",
+  "c": "Group postdoc",
+  "checked": "2026-12-08",
+  "d": "2027-01-28",
+  "dt": "Jan 28, 2027 (INSPIRE deadline)",
+  "e": "30-month experimental postdoc building magnetically levitated superconducting sensors read out by SQUIDs at millikelvin temperatures to search for dark matter in the laboratory. No citizenship limit stated.",
+  "f": "University College Cork (Gerard Higgins group)",
+  "fields": [
+   "qp",
+   "amo",
+   "ppx"
+  ],
+  "id": "ucc-levitated-quantum-sensing-postdoc",
+  "n": "University College Cork: Postdoc in levitated quantum sensing (ERC MaglevHunt)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3238180",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.darkmatterlab.eu/",
+  "unv": "Deadline from INSPIRE 3238180; no separate UCC job page was found.",
+  "us": false
+ },
+ {
   "a": "Negotiable",
   "added": "2026-10-16",
   "c": "Group postdoc",
@@ -15902,9 +15960,9 @@
   "a": "$1M to $1.3M over 3 yrs; supports high-risk work and custom instrumentation",
   "added": "2026-09-28",
   "c": "Foundation",
-  "checked": "2026-12-07",
-  "d": "2026-12-07",
-  "dt": "Application due Dec 7, 2026, 4:30 pm PT (June 2027 grant cycle); the next deadline is Jun 7, 2027, 4:30 pm PT (December 2027 cycle). Yale internal selection comes earlier.",
+  "checked": "2026-12-08",
+  "d": "2027-06-07",
+  "dt": "Next deadline Jun 7, 2027, 4:30 pm PT (December 2027 cycle); the Dec 7, 2026 round has closed. Yale internal selection comes earlier.",
   "e": "Limited to 3 applications per institution; goes through Yale's internal competition.",
   "f": "W.M. Keck Foundation",
   "fields": [
