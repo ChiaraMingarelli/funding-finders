@@ -1,0 +1,33 @@
+{
+ "a": "Up to two fellowships, 2 years plus a possible 1-year extension; German public-sector scale E14",
+ "added": "2026-12-08",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Fellowship",
+ "checked": "2026-12-08",
+ "d": "2027-01-17",
+ "dt": "Jan 17, 2027 (INSPIRE deadline)",
+ "e": "Independent fellowships at the interface of particle physics, mathematics and computer science (algorithms, lattice field theory, event generators, quantum computing, machine learning), hosted at one of the cluster's partner institutions with two PI mentors. Needs a PhD in physics, computer science, mathematics or a related field; no citizenship limit stated.",
+ "f": "Cluster of Excellence Color meets Flavor (Bonn, TU Dortmund, Siegen, Forschungszentrum Jülich)",
+ "fields": [
+  "ppt",
+  "ppx",
+  "ds"
+ ],
+ "id": "cmf-innovative-algorithm-lab-fellows-2027",
+ "n": "Cluster of Excellence Color meets Flavor: Innovative Algorithm Lab Fellowships",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "prize",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3238720",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://color-meets-flavor.de/about/career/ial-research-fellowship",
+ "unv": "Deadline taken from INSPIRE 3238720; the cluster's own page was not opened.",
+ "us": false
+}

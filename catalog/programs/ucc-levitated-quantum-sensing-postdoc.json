@@ -1,0 +1,34 @@
+{
+ "a": "30 months; salary not stated",
+ "added": "2026-12-08",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-08",
+ "d": "2027-01-28",
+ "dt": "Jan 28, 2027 (INSPIRE deadline)",
+ "e": "30-month experimental postdoc building magnetically levitated superconducting sensors read out by SQUIDs at millikelvin temperatures to search for dark matter in the laboratory. No citizenship limit stated.",
+ "f": "University College Cork (Gerard Higgins group)",
+ "fields": [
+  "qp",
+  "amo",
+  "ppx"
+ ],
+ "id": "ucc-levitated-quantum-sensing-postdoc",
+ "n": "University College Cork: Postdoc in levitated quantum sensing (ERC MaglevHunt)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3238180",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.darkmatterlab.eu/",
+ "unv": "Deadline from INSPIRE 3238180; no separate UCC job page was found.",
+ "us": false
+}
