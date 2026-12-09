@@ -6,8 +6,8 @@
  ],
  "c": "Fellowship",
  "checked": "2026-12-07",
- "d": "2026-12-08",
- "dt": "Applications due Tue Dec 8, 2026; letters of recommendation due Dec 15, 2026",
+ "d": null,
+ "dt": "Last deadline Dec 8, 2026 (letters due Dec 15, 2026); the next cycle is not posted yet",
  "e": "Two-year fellowship for PhD students doing energy-related research, paid as academic-year and summer stipend. No citizenship limits.",
  "f": "Link Foundation",
  "fields": [
@@ -18,7 +18,7 @@
  "id": "link-energy-fellowship",
  "n": "Link Foundation Energy Fellowship",
  "nom": false,
- "s": "open",
+ "s": "watch",
  "src": "other:linkenergy",
  "stages": [
   "gr"
