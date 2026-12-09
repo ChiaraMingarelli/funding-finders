@@ -5799,6 +5799,37 @@
   "us": false
  },
  {
+  "a": "2 years; start between Apr and Nov 1, 2027",
+  "added": "2026-12-09",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2026-12-23",
+  "dt": "Expressions of interest due Dec 23, 2026 (Google form linked from the post)",
+  "e": "Two-year postdoc on gravitational-wave physics, fundamental physics and data analysis for the Einstein Telescope, with priority to waveform modelling, parameter estimation, tests of fundamental physics and machine learning. No citizenship limits stated.",
+  "f": "INFN Roma and Sapienza University of Rome (PRIN ET-STAR)",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "infn-roma-et-star-gw-postdoc-2027",
+  "n": "INFN Roma / Sapienza: Postdoc in Gravitational-Wave Physics (PRIN ET-STAR)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-infn-roma-pacilio-et-star",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/09/postdoctoral-position-in-gravitational-wave-physics-at-infn/",
+  "unv": "Only the Hyperspace post was found, no INFN ad; salary not stated; a formal INFN call may follow the expressions of interest.",
+  "us": false
+ },
+ {
   "a": "$87,000 to $91,000/yr (incl. health insurance)",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -7895,65 +7926,6 @@
   ],
   "u": "https://www.ictp-saifr.org/modests2027/",
   "unv": "The application form is not open yet; the page does not say how much travel support is available or who qualifies for it."
- },
- {
-  "a": "€67.5k–77.7k/yr; 4 years",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026",
-  "e": "Lattice simulations of cosmic inflation with gauge fields. Needs a PhD and a numerical/computational cosmology background. Also listed on AAS (aas:75310742).",
-  "f": "Max Planck Institute for Astrophysics, Garching; Physical Cosmology; PI Eiichiro Komatsu",
-  "fields": [
-   "astro",
-   "ppt"
-  ],
-  "id": "mpa-garching-lattice-simulations-of-inflation-with-gauge",
-  "n": "MPA Garching: Lattice simulations of inflation with gauge fields",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3208682",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3208682",
-  "us": false
- },
- {
-  "a": "German civil-service rates (as for MPA postdocs); 4 years, not extendable",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026",
-  "e": "FYST polarization analysis: TB/EB correlations, dust and polarization-angle signals. Background in CMB/submm polarization analysis wanted.",
-  "f": "Max Planck Institute for Astrophysics, Physical Cosmology; PI Eiichiro Komatsu",
-  "fields": [
-   "astro"
-  ],
-  "id": "mpa-garching-microwave-polarization-analysis-with-fyst-c",
-  "n": "MPA Garching: Microwave polarization analysis with FYST/CCAT",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "aas:7885b453",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.mpa-garching.mpg.de/1155408/fystpolarization2026",
-  "us": false
  },
  {
   "a": "Start fall 2027",
@@ -14626,6 +14598,70 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33396",
+  "us": false
+ },
+ {
+  "a": "UZH pay level 18/03; 2 years, possible extension",
+  "added": "2026-12-09",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-11",
+  "dt": "Full consideration by Jan 11, 2027",
+  "e": "Postdoc developing high-quantum-efficiency near-infrared photodiodes for squeezed-light use in LIGO and the Einstein Telescope. Needs a PhD in physics, astrophysics, solid-state physics or micro/nano engineering with device-fabrication experience; international hires need a Swiss work permit.",
+  "f": "University of Zurich, Department of Physics (Soares-Santos group)",
+  "fields": [
+   "grav",
+   "inst",
+   "dev",
+   "phot"
+  ],
+  "id": "uzh-gw-instrument-science-postdoc-2027",
+  "n": "University of Zurich: Postdoc in Instrument Science for Gravitational Waves",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33637",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33637",
+  "us": false
+ },
+ {
+  "a": "UZH pay level 18/03; 2 years, possible extension",
+  "added": "2026-12-09",
+  "asub": [
+   "cos",
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-11",
+  "dt": "Full consideration by Jan 11, 2027",
+  "e": "Postdoc on standard-siren cosmology with LIGO-Virgo-KAGRA, Rubin LSST and DESI data, and on methods for LISA and the Einstein Telescope. Needs a PhD in physics or astrophysics; international hires need a Swiss work permit.",
+  "f": "University of Zurich, Department of Physics (Soares-Santos group)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "uzh-multimessenger-cosmology-postdoc-2027",
+  "n": "University of Zurich: Postdoc in Multi-messenger Cosmology",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33638",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33638",
   "us": false
  },
  {

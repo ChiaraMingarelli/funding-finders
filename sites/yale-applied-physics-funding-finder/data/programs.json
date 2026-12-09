@@ -5152,6 +5152,34 @@
   "us": false
  },
  {
+  "a": "TV-L E13 (100%); 3 years, extendable to 6",
+  "added": "2026-12-09",
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-03-31",
+  "dt": "Mar 31, 2027 (AJO deadline)",
+  "e": "Experimental postdocs on ion trapping and laser spectroscopy of matter and antimatter molecular ions to test CPT invariance. Needs a doctorate; experience with traps, optics or quantum optics is desirable.",
+  "f": "Heinrich-Heine-Universität Düsseldorf and Leibniz Universität Hannover (ERC Synergy EHPAS)",
+  "fields": [
+   "amo",
+   "ppx"
+  ],
+  "id": "hhu-hannover-ehpas-antimatter-postdoc",
+  "n": "HHU Düsseldorf and Leibniz Univ. Hannover: Postdocs in Antimatter Physics (ERC Synergy EHPAS)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33627",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33627",
+  "unv": "The title also names junior group leader positions, which the text does not describe.",
+  "us": false
+ },
+ {
   "a": "2 years, possible 3rd; competitive salary",
   "added": "2026-09-30",
   "c": "Group postdoc",
@@ -6778,8 +6806,8 @@
   "added": "2026-10-03",
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Applications due Tue Dec 8, 2026; letters of recommendation due Dec 15, 2026",
+  "d": null,
+  "dt": "Last deadline Dec 8, 2026 (letters due Dec 15, 2026); the next cycle is not posted yet",
   "e": "Two-year fellowship for PhD students doing energy-related research, paid as academic-year and summer stipend. No citizenship limits.",
   "f": "Link Foundation",
   "fields": [
@@ -6790,7 +6818,7 @@
   "id": "link-energy-fellowship",
   "n": "Link Foundation Energy Fellowship",
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "src": "other:linkenergy",
   "stages": [
    "gr"
@@ -8064,33 +8092,6 @@
   "unv": "Eligibility of non-US users not checked."
  },
  {
-  "a": "1-year appointment, renewable up to 2 more years",
-  "added": "2026-10-08",
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Application deadline Dec 8, 2026; apply at jobs.fsu.edu (Job ID 63477)",
-  "e": "Experiments, modeling and simulation of magnetic separation of critical materials with a team of chemical engineers, physicists and chemists; PhD in engineering, physics or a related field. No citizenship restriction stated.",
-  "f": "National High Magnetic Field Laboratory and Florida State University (contact Hadi Mohammadigoushki)",
-  "fields": [
-   "mat",
-   "energy"
-  ],
-  "id": "nhmfl-magnetic-separations-critical-materials-postdoc",
-  "n": "National MagLab / FSU: Postdoctoral Scholar, Magnetic Separations of Critical Materials",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:nhmfl-63477-magsep",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://nationalmaglab.org/careers/job-opportunities/postdoctoral-scholar-experimental-modeling-and-simulations-of-magnetic-separations-of-critical-materials/",
-  "us": false
- },
- {
   "a": "Budget not capped; up to 5 years",
   "added": "2026-10-03",
   "c": "Federal grant",
@@ -8777,8 +8778,8 @@
   "added": "2026-09-28",
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Standard dates Dec 8, 2026; Apr 8, 2027; Aug 8, 2027 (5 pm local time)",
+  "d": "2027-04-08",
+  "dt": "Standard dates Apr 8, 2027; Aug 8, 2027 (5 pm local time)",
   "e": "US citizens, non-citizen nationals or permanent residents by the time of award. NIGMS participates.",
   "f": "NIH",
   "fields": [
@@ -8808,8 +8809,8 @@
   "added": "2026-09-28",
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026; Apr 8, 2027; Aug 8, 2027",
+  "d": "2027-04-08",
+  "dt": "Apr 8, 2027; Aug 8, 2027",
   "e": "PhD students who are US citizens, non-citizen nationals or permanent residents. NIGMS joined the parent F31 in March 2026 (NOT-GM-26-002); it previously supported F31s mainly through the diversity F31.",
   "f": "NIH",
   "fields": [

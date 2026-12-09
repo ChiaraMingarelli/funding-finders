@@ -4364,6 +4364,37 @@
   "us": false
  },
  {
+  "a": "2 years from Oct 1, 2027; salary not stated",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-15",
+  "dt": "Jan 15, 2027 for full consideration; apply by email with \"IPNP-BSM-PD-2027\" in the subject",
+  "e": "Two-year postdoc in beyond-Standard-Model phenomenology, with overlaps in cosmology and neutrino physics. Needs research experience in theoretical particle physics.",
+  "f": "Charles University, Institute of Particle and Nuclear Physics; BSM theory group",
+  "fields": [
+   "ppt"
+  ],
+  "id": "charles-u-prague-bsm-theory-postdoc-2027",
+  "n": "Charles University, Prague: Postdoc in Theoretical Particle Physics (BSM)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3239357",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3239357",
+  "unv": "Salary not stated; no host web page found, only the INSPIRE listing.",
+  "us": false
+ },
+ {
   "a": "Not stated; up to three years",
   "added": "2026-11-21",
   "asub": [
@@ -8781,6 +8812,39 @@
   "us": false
  },
  {
+  "a": "TV-L E13 (100%); 3 years, extendable to 6",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-03-31",
+  "dt": "Mar 31, 2027 (AJO deadline)",
+  "e": "Experimental postdocs on ion trapping and laser spectroscopy of matter and antimatter molecular ions to test CPT invariance. Needs a doctorate; experience with traps, optics or quantum optics is desirable.",
+  "f": "Heinrich-Heine-Universität Düsseldorf and Leibniz Universität Hannover (ERC Synergy EHPAS)",
+  "fields": [
+   "amo",
+   "ppx"
+  ],
+  "id": "hhu-hannover-ehpas-antimatter-postdoc",
+  "n": "HHU Düsseldorf and Leibniz Univ. Hannover: Postdocs in Antimatter Physics (ERC Synergy EHPAS)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33627",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33627",
+  "unv": "The title also names junior group leader positions, which the text does not describe.",
+  "us": false
+ },
+ {
   "a": "2 years",
   "added": "2026-10-20",
   "aud": [
@@ -9589,6 +9653,37 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33545",
+  "us": false
+ },
+ {
+  "a": "About CNY 320,000/yr; 2 years, possible third",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-02-01",
+  "dt": "Feb 1, 2027",
+  "e": "Joint postdoc with Teng Ma (ICTP-AP) and Csaba Csáki (Cornell), based in Beijing with about three months a year at Cornell. Interests in axions, strong dynamics, BSM physics or effective field theory are welcome.",
+  "f": "International Centre for Theoretical Physics Asia-Pacific (UCAS), with Cornell University Department of Physics",
+  "fields": [
+   "ppt"
+  ],
+  "id": "ictp-ap-cornell-joint-theory-postdoc-2027",
+  "n": "ICTP-AP Beijing and Cornell: Joint Postdoc in Theoretical Particle Physics",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3238949",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3238949",
+  "unv": "Deadline from INSPIRE; no host posting was found.",
   "us": false
  },
  {
@@ -10789,6 +10884,43 @@
   "us": false
  },
  {
+  "a": "2 years; start between Apr and Nov 1, 2027",
+  "added": "2026-12-09",
+  "asub": [
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2026-12-23",
+  "dt": "Expressions of interest due Dec 23, 2026 (Google form linked from the post)",
+  "e": "Two-year postdoc on gravitational-wave physics, fundamental physics and data analysis for the Einstein Telescope, with priority to waveform modelling, parameter estimation, tests of fundamental physics and machine learning. No citizenship limits stated.",
+  "f": "INFN Roma and Sapienza University of Rome (PRIN ET-STAR)",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "infn-roma-et-star-gw-postdoc-2027",
+  "n": "INFN Roma / Sapienza: Postdoc in Gravitational-Wave Physics (PRIN ET-STAR)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-infn-roma-pacilio-et-star",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/09/postdoctoral-position-in-gravitational-wave-physics-at-infn/",
+  "unv": "Only the Hyperspace post was found, no INFN ad; salary not stated; a formal INFN call may follow the expressions of interest.",
+  "us": false
+ },
+ {
   "a": "€2,832.10 gross per month, paid 14 times a year (FWF scale)",
   "added": "2026-11-23",
   "aud": [
@@ -11208,6 +11340,37 @@
   ],
   "u": "https://exoplanetes.umontreal.ca/en/job/2027-data-instrumentation-and-astrophysical-research-postdoctoral-fellowship/",
   "unv": "Found via CASCA; host page not opened, and CASCA gives two different application form links. The host page returned HTTP 503 on Nov 2, Nov 9 and Nov 16, 2026 (also a connection failure on Nov 16), again 503 / connection failure on Nov 23, 2026, and 503 / connection failure again on Nov 30, 2026, and a connection failure again on Dec 7, 2026 (casca.ca returned 403).",
+  "us": false
+ },
+ {
+  "a": "2 years from about Oct 2027; salary not stated",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-03",
+  "dt": "Jan 3, 2027",
+  "e": "Two-year postdoc on generalised parton distributions and transverse-momentum distributions, funded by the ANR CompToN and ERC HADaSTRaLS projects. Needs a PhD in theoretical or phenomenological hadron physics.",
+  "f": "CEA/Irfu, Université Paris-Saclay; Department of Nuclear Physics theory and phenomenology group",
+  "fields": [
+   "nut"
+  ],
+  "id": "irfu-saclay-gpd-tmd-theory-postdoc-2027",
+  "n": "CEA/Irfu Saclay: Postdoc in Hadron Physics Theory (GPDs and TMDs)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3239311",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3239311",
+  "unv": "Deadline from INSPIRE; no host posting was found.",
   "us": false
  },
  {
@@ -15086,75 +15249,6 @@
   "us": false
  },
  {
-  "a": "€67.5k–77.7k/yr; 4 years",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026",
-  "e": "Lattice simulations of cosmic inflation with gauge fields. Needs a PhD and a numerical/computational cosmology background. Also listed on AAS (aas:75310742).",
-  "f": "Max Planck Institute for Astrophysics, Garching; Physical Cosmology; PI Eiichiro Komatsu",
-  "fields": [
-   "astro",
-   "ppt"
-  ],
-  "id": "mpa-garching-lattice-simulations-of-inflation-with-gauge",
-  "n": "MPA Garching: Lattice simulations of inflation with gauge fields",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3208682",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3208682",
-  "us": false
- },
- {
-  "a": "German civil-service rates (as for MPA postdocs); 4 years, not extendable",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026",
-  "e": "FYST polarization analysis: TB/EB correlations, dust and polarization-angle signals. Background in CMB/submm polarization analysis wanted.",
-  "f": "Max Planck Institute for Astrophysics, Physical Cosmology; PI Eiichiro Komatsu",
-  "fields": [
-   "astro"
-  ],
-  "id": "mpa-garching-microwave-polarization-analysis-with-fyst-c",
-  "n": "MPA Garching: Microwave polarization analysis with FYST/CCAT",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "aas:7885b453",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.mpa-garching.mpg.de/1155408/fystpolarization2026",
-  "us": false
- },
- {
   "a": "Start fall 2027",
   "added": "2026-11-12",
   "asub": [
@@ -17352,8 +17446,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Standard dates Dec 8, 2026; Apr 8, 2027; Aug 8, 2027 (5 pm local time)",
+  "d": "2027-04-08",
+  "dt": "Standard dates Apr 8, 2027; Aug 8, 2027 (5 pm local time)",
   "e": "US citizens, non-citizen nationals or permanent residents by the time of award. NIGMS participates.",
   "f": "NIH",
   "fields": [
@@ -17387,8 +17481,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-08",
-  "dt": "Dec 8, 2026; Apr 8, 2027; Aug 8, 2027",
+  "d": "2027-04-08",
+  "dt": "Apr 8, 2027; Aug 8, 2027",
   "e": "PhD students who are US citizens, non-citizen nationals or permanent residents. NIGMS joined the parent F31 in March 2026 (NOT-GM-26-002); it previously supported F31s mainly through the diversity F31.",
   "f": "NIH",
   "fields": [
@@ -25460,6 +25554,37 @@
   "us": false
  },
  {
+  "a": "Competitive salary; 2-year initial term from fall 2027; strong candidates may be considered for a TDLI Postdoctoral Fellowship with CNY 100,000 start-up funds",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-03-25",
+  "dt": "Full consideration for applications received by Mar 25, 2027",
+  "e": "Several postdocs in lattice QCD studies of hadron structure (PDFs, GPDs, TMDs, large-momentum effective theory, proton spin). Needs a PhD in physics with a lattice QCD, QFT or numerical background; open to all nationalities.",
+  "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University; lattice QCD group",
+  "fields": [
+   "nut",
+   "ppt"
+  ],
+  "id": "tdli-sjtu-lattice-qcd-hadron-structure-postdoc",
+  "n": "TDLI (SJTU): Postdocs in Lattice QCD and Hadron Structure",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33615",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33615",
+  "us": false
+ },
+ {
   "a": "competitive (US-comparable); 2+1 years, further 3 possible",
   "added": "2026-09-30",
   "aud": [
@@ -25950,6 +26075,36 @@
   "us": false
  },
  {
+  "a": "CAD 67,000–78,000/yr",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2026-12-11",
+  "dt": "Full consideration by Dec 11, 2026; start Sep 2027",
+  "e": "Postdoc in theoretical nuclear physics at TRIUMF, funded as a McDonald Institute Theory Fellowship, working mainly with Jason Holt on ab initio nuclear many-body theory and related topics. Needs a PhD in theoretical physics within the past five years or by the start date.",
+  "f": "TRIUMF Theory Department (with Jason Holt)",
+  "fields": [
+   "nut"
+  ],
+  "id": "triumf-mcdonald-theory-fellow-nuclear-2027",
+  "n": "TRIUMF: McDonald Institute Theory Fellowship in Nuclear Theory",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "s": "open",
+  "src": "ajo:33616",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33616",
+  "us": false
+ },
+ {
   "a": "From CAD 83,985 (RO/RCO-2)",
   "added": "2026-10-15",
   "aud": [
@@ -26148,6 +26303,37 @@
   ],
   "u": "https://e5.physik.tu-dortmund.de/",
   "unv": "No host job ad found on the group page (Dec 7, 2026). INSPIRE closed its listing automatically at the Dec 1, 2026 deadline field, but the ad text says full consideration by Dec 1, 2026 and that the position remains open until filled (apply by email to johannes.albrecht@tu-dortmund.de).",
+  "us": false
+ },
+ {
+  "a": "3 years; TV-L E13",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2026-12-20",
+  "dt": "Dec 20, 2026",
+  "e": "Three-year postdoc developing Monte Carlo event generators and precision predictions for the LHC (higher-order calculations, resummation). Needs a PhD in theoretical particle physics by the start in fall 2027.",
+  "f": "TU Dortmund University, Department of Physics, High-Energy Theory Group (Marius Wiesemann)",
+  "fields": [
+   "ppt"
+  ],
+  "id": "tu-dortmund-upgreat-lhc-theory-postdoc",
+  "n": "TU Dortmund: Postdoc in Theoretical Particle Physics (ERC UPGREAT-LHC)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3239310",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3239310",
+  "unv": "Deadline from INSPIRE; no host posting was found.",
   "us": false
  },
  {
@@ -27996,6 +28182,37 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33259",
   "unv": "Also listed on INSPIRE (3219812).",
+  "us": false
+ },
+ {
+  "a": "$69,073–$82,836/yr",
+  "added": "2026-12-09",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2026-12-30",
+  "dt": "Apply by Dec 30, 2026 for full consideration; final date Feb 28, 2027",
+  "e": "Postdoc on the ATLAS experiment at the LHC, working on physics analyses and the HL-LHC Level-1 muon trigger upgrade. Needs a PhD in particle physics and at least two years on a major particle physics experiment.",
+  "f": "University of California, Irvine; Experimental Particle Physics group (Prof. Anyes Taffard)",
+  "fields": [
+   "ppx"
+  ],
+  "id": "uci-atlas-postdoc-taffard-2027",
+  "n": "UC Irvine: Postdoctoral Scholar in Experimental High Energy Physics (ATLAS)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "inspire:3239391",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://recruit.ap.uci.edu/JPF10525",
+  "unv": "Citizenship requirements not stated.",
   "us": false
  },
  {
@@ -31020,6 +31237,82 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33396",
+  "us": false
+ },
+ {
+  "a": "UZH pay level 18/03; 2 years, possible extension",
+  "added": "2026-12-09",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-11",
+  "dt": "Full consideration by Jan 11, 2027",
+  "e": "Postdoc developing high-quantum-efficiency near-infrared photodiodes for squeezed-light use in LIGO and the Einstein Telescope. Needs a PhD in physics, astrophysics, solid-state physics or micro/nano engineering with device-fabrication experience; international hires need a Swiss work permit.",
+  "f": "University of Zurich, Department of Physics (Soares-Santos group)",
+  "fields": [
+   "grav",
+   "inst",
+   "dev",
+   "phot"
+  ],
+  "id": "uzh-gw-instrument-science-postdoc-2027",
+  "n": "University of Zurich: Postdoc in Instrument Science for Gravitational Waves",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33637",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33637",
+  "us": false
+ },
+ {
+  "a": "UZH pay level 18/03; 2 years, possible extension",
+  "added": "2026-12-09",
+  "asub": [
+   "cos",
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-09",
+  "d": "2027-01-11",
+  "dt": "Full consideration by Jan 11, 2027",
+  "e": "Postdoc on standard-siren cosmology with LIGO-Virgo-KAGRA, Rubin LSST and DESI data, and on methods for LISA and the Einstein Telescope. Needs a PhD in physics or astrophysics; international hires need a Swiss work permit.",
+  "f": "University of Zurich, Department of Physics (Soares-Santos group)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "uzh-multimessenger-cosmology-postdoc-2027",
+  "n": "University of Zurich: Postdoc in Multi-messenger Cosmology",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33638",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33638",
   "us": false
  },
  {
