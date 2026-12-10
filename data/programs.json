@@ -9610,6 +9610,65 @@
   "us": false
  },
  {
+  "a": "Tenure-track Lecturer (€50,164–81,628) or Assistant Professor (€65,998–89,007)",
+  "added": "2026-12-10",
+  "aud": [
+   "ng"
+  ],
+  "c": "Faculty job",
+  "checked": "2026-12-10",
+  "d": "2027-02-12",
+  "dt": "Applications due Feb 12, 2027 via applications.ucy.ac.cy/recruitment",
+  "e": "One tenure-track position in experimental ultrafast physics of light-matter interactions in the Department of Physics in Nicosia. Requires a PhD; three referees are contacted automatically after submission.",
+  "f": "University of Cyprus, Department of Physics",
+  "fields": [
+   "amo",
+   "phot"
+  ],
+  "id": "fj-cyprus-lecturer-ap-experimental-ultrafast-physics",
+  "n": "University of Cyprus: Lecturer or Assistant Professor, Experimental Ultrafast Physics",
+  "nfit": "Low",
+  "nom": false,
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3240064",
+  "stages": [
+   "fj"
+  ],
+  "u": "https://www.ucy.ac.cy/hr/wp-content/uploads/sites/253/2026/11/FYS_-L-or-AP_ENG-experimental-ultrafast-physics-03112026.pdf",
+  "unv": "Teaching language and start date not confirmed from the full announcement.",
+  "us": false
+ },
+ {
+  "a": "Tenure-track Lecturer (€50,164–81,628) or Assistant Professor (€65,998–89,007)",
+  "added": "2026-12-10",
+  "aud": [
+   "ng"
+  ],
+  "c": "Faculty job",
+  "checked": "2026-12-10",
+  "d": "2027-02-12",
+  "dt": "Applications due Feb 12, 2027 via applications.ucy.ac.cy/recruitment",
+  "e": "One tenure-track position in observational astrophysics/astronomy in the Department of Physics in Nicosia. Requires a PhD; three referees are contacted automatically after submission.",
+  "f": "University of Cyprus, Department of Physics",
+  "fields": [
+   "astro"
+  ],
+  "id": "fj-cyprus-lecturer-ap-observational-astrophysics",
+  "n": "University of Cyprus: Lecturer or Assistant Professor, Observational Astrophysics/Astronomy",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3240063",
+  "stages": [
+   "fj"
+  ],
+  "u": "https://www.ucy.ac.cy/hr/wp-content/uploads/sites/253/2026/11/FYS_-L-or-AP_ENG-observational-astrophysics-03112026.pdf",
+  "unv": "Teaching language and start date not confirmed from the full announcement.",
+  "us": false
+ },
+ {
   "a": "Assistant/Associate Professor, tenure-track",
   "added": "2026-10-01",
   "aud": [
@@ -12826,6 +12885,35 @@
   ],
   "u": "https://ap.washington.edu/ahr/position-details/?job_id=189352",
   "unv": "The subfield is open (experimental/applied physics), so the field codes are approximate. The UW ad and its Interfolio posting (191207) were read on Dec 7, 2026: still open, priority to applications by Nov 1, 2026, open until filled.",
+  "us": false
+ },
+ {
+  "a": "Tenure-track Assistant Professor, start August 2027",
+  "added": "2026-12-10",
+  "aud": [
+   "ng"
+  ],
+  "c": "Faculty job",
+  "checked": "2026-12-10",
+  "d": "2027-01-08",
+  "dt": "AJO deadline Jan 8, 2027; review begins Jan 11, 2027 and the search stays open until a suitable candidate is found; apply via employment.unl.edu, requisition F_260168",
+  "e": "Tenure-track faculty post in experimental collider physics with the Nebraska CMS group at the LHC. Requires a PhD in physics and at least two years of postdoctoral work in experimental high-energy collider physics.",
+  "f": "University of Nebraska-Lincoln, Department of Physics and Astronomy",
+  "fields": [
+   "ppx"
+  ],
+  "id": "fj-unl-asst-prof-experimental-hep",
+  "n": "University of Nebraska-Lincoln: Assistant Professor, Experimental High Energy Physics",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33644",
+  "stages": [
+   "fj"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33644",
+  "unv": "Salary not stated; also listed on INSPIRE (3239403).",
   "us": false
  },
  {
@@ -16516,44 +16604,6 @@
   "us": false
  },
  {
-  "a": "not listed",
-  "added": "2026-11-01",
-  "asub": [
-   "he",
-   "cos"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "radar",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Dec 9, 2026, 18:00 KST per the IBS notice (AJO lists 04:00); referees must send letters directly by then",
-  "e": "Postdoc-level 'Senior Researcher' post (the ad says it is effectively a postdoc, open to fresh PhDs) on the Young Scientist Fellow project 'Testing General Relativity using black hole observations' led by Che-Yu Chen in Daejeon, Korea; fixed term to Dec 15, 2029, possibly extendable to 2031. Applicants in gravity, black hole physics, cosmology, astrophysics or particle physics may apply; PhD needed by Dec 16, 2027.",
-  "f": "Institute for Basic Science (IBS), Center for Theoretical Physics of the Universe",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "ibs-ctpu-cga-postdoc-testing-gr-black-holes",
-  "n": "IBS CTPU-CGA: Postdoc in testing general relativity with black hole observations (Chen YSF project)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33244",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33244",
-  "unv": "Salary not stated in the ad; no nationality limit stated (general IBS/State Public Officials Act eligibility rules apply).",
-  "us": false
- },
- {
   "a": "Up to 4 openings; 'Senior Researcher' title (effectively postdoc); term extendable once, total contract not over 5 years; salary per IBS rules (not listed)",
   "added": "2026-11-17",
   "asub": [
@@ -17631,6 +17681,37 @@
   ],
   "u": "https://inspirehep.net/jobs/3219285",
   "unv": "Reposted on INSPIRE as 3219285 after listing 3206963 was closed early. Salary not stated in the posting. No separate host ad was found (applications go by email to the contact); the Feb 28, 2027 date is the INSPIRE listing deadline.",
+  "us": false
+ },
+ {
+  "a": "CNY 250,000–320,000 per year (about USD 36,000–46,000); 1+1 years; start fall 2027",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-10",
+  "d": "2027-03-31",
+  "dt": "Priority to applications received by Mar 31, 2027; later applications considered until filled; three letters via AJO",
+  "e": "Postdoc in perturbative QCD, effective field theories and scattering amplitudes in Ze Long Liu's group at IHEP. Open to recent PhDs in theoretical particle physics.",
+  "f": "Institute of High Energy Physics, Chinese Academy of Sciences",
+  "fields": [
+   "ppt"
+  ],
+  "id": "ihep-beijing-liu-qcd-eft-amplitudes-postdoc",
+  "n": "IHEP Beijing: Postdoc in Theoretical Particle Physics (Ze Long Liu group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3239996",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33640",
+  "unv": "Nationality limits not stated.",
   "us": false
  },
  {
@@ -19225,6 +19306,39 @@
   ],
   "u": "https://inspirehep.net/jobs/3223141",
   "unv": "No institutional web page for the ad; details from INSPIRE.",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral fellowship (stipend not confirmed)",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-10",
+  "d": "2027-01-14",
+  "dt": "Last date to apply Jan 14, 2027",
+  "e": "IUCAA postdoctoral positions in astronomy and astrophysics, including extra positions in selected research areas listed on the IUCAA website each year. IUCAA takes part in AstroSat, SALT, LIGO-India and TMT.",
+  "f": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "iucaa-pune-postdoctoral-fellowships-2027",
+  "n": "IUCAA Pune: Postdoctoral Fellowships",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:iucaa-pune-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.lisamission.org/post-doctoral-positions-at-iucaa-in-pune/",
+  "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed.",
   "us": false
  },
  {
@@ -23710,8 +23824,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "First consideration Dec 9, 2026; open until filled",
+  "d": null,
+  "dt": "First consideration was Dec 9, 2026; open until filled",
   "e": "Several theory postdocs on graph states, absolutely maximally entangled states and multipartite entanglement, with applications to quantum communication, error correction and cryptography; funded by the German research ministry (BMFTR). Applicants outline their own first-year research question; no citizenship limit stated.",
   "f": "University of Münster, Department for Quantum Technology, Theoretical Quantum Communication Group (Zahra Raissi)",
   "fields": [
@@ -23723,7 +23837,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:muenster-raissi-qscalar-postdocs",
   "stages": [
    "pd"
@@ -24211,8 +24325,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "NSTGRO27 (Fall 2027) via NSPIRES: mandatory preliminary proposals due Dec 9, 2026, 6 pm Eastern; invited full proposals due Mar 18, 2027, 6 pm Eastern",
+  "d": null,
+  "dt": "Last deadline Dec 9, 2026 (NSTGRO27 preliminary proposals); invited full proposals are due Mar 18, 2027; the next cycle is not posted yet",
   "e": "Graduate fellowships for space-technology research such as sensors, optics and materials. Each fellow gets a NASA collaborator and a visiting-technologist stay at a NASA center. U.S. citizens, nationals and permanent residents only; applicants must be undergraduates or first-year graduate students at the time of applying.",
   "f": "NASA Space Technology Mission Directorate",
   "fields": [
@@ -24231,7 +24345,7 @@
    }
   ],
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "src": "other:nasa-nstgro",
   "stages": [
    "gr"
@@ -40349,8 +40463,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Full consideration for applications received by Dec 9, 2026",
+  "d": "2026-12-16",
+  "dt": "Full consideration for applications received by Dec 9, 2026; AJO accepts applications until Dec 16, 2026",
   "e": "Independent prize postdoc at JSI, whose interests include strong gravity, gravitational waves, compact objects, high-energy, time-domain and multi-messenger astronomy and cosmology. Requires a PhD in physics, astronomy or a related field by the start date; no citizenship limits stated.",
   "f": "Joint Space-Science Institute (UMD Astronomy, UMD Physics and NASA Goddard)",
   "fields": [

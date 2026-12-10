@@ -9366,44 +9366,6 @@
   "us": false
  },
  {
-  "a": "not listed",
-  "added": "2026-11-01",
-  "asub": [
-   "he",
-   "cos"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "radar",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Dec 9, 2026, 18:00 KST per the IBS notice (AJO lists 04:00); referees must send letters directly by then",
-  "e": "Postdoc-level 'Senior Researcher' post (the ad says it is effectively a postdoc, open to fresh PhDs) on the Young Scientist Fellow project 'Testing General Relativity using black hole observations' led by Che-Yu Chen in Daejeon, Korea; fixed term to Dec 15, 2029, possibly extendable to 2031. Applicants in gravity, black hole physics, cosmology, astrophysics or particle physics may apply; PhD needed by Dec 16, 2027.",
-  "f": "Institute for Basic Science (IBS), Center for Theoretical Physics of the Universe",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "ibs-ctpu-cga-postdoc-testing-gr-black-holes",
-  "n": "IBS CTPU-CGA: Postdoc in testing general relativity with black hole observations (Chen YSF project)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33244",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33244",
-  "unv": "Salary not stated in the ad; no nationality limit stated (general IBS/State Public Officials Act eligibility rules apply).",
-  "us": false
- },
- {
   "a": "Up to 4 openings; 'Senior Researcher' title (effectively postdoc); term extendable once, total contract not over 5 years; salary per IBS rules (not listed)",
   "added": "2026-11-17",
   "asub": [
@@ -10247,6 +10209,37 @@
   ],
   "u": "https://inspirehep.net/jobs/3219285",
   "unv": "Reposted on INSPIRE as 3219285 after listing 3206963 was closed early. Salary not stated in the posting. No separate host ad was found (applications go by email to the contact); the Feb 28, 2027 date is the INSPIRE listing deadline.",
+  "us": false
+ },
+ {
+  "a": "CNY 250,000–320,000 per year (about USD 36,000–46,000); 1+1 years; start fall 2027",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-10",
+  "d": "2027-03-31",
+  "dt": "Priority to applications received by Mar 31, 2027; later applications considered until filled; three letters via AJO",
+  "e": "Postdoc in perturbative QCD, effective field theories and scattering amplitudes in Ze Long Liu's group at IHEP. Open to recent PhDs in theoretical particle physics.",
+  "f": "Institute of High Energy Physics, Chinese Academy of Sciences",
+  "fields": [
+   "ppt"
+  ],
+  "id": "ihep-beijing-liu-qcd-eft-amplitudes-postdoc",
+  "n": "IHEP Beijing: Postdoc in Theoretical Particle Physics (Ze Long Liu group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3239996",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33640",
+  "unv": "Nationality limits not stated.",
   "us": false
  },
  {
@@ -11616,6 +11609,39 @@
   ],
   "u": "https://inspirehep.net/jobs/3223141",
   "unv": "No institutional web page for the ad; details from INSPIRE.",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral fellowship (stipend not confirmed)",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-10",
+  "d": "2027-01-14",
+  "dt": "Last date to apply Jan 14, 2027",
+  "e": "IUCAA postdoctoral positions in astronomy and astrophysics, including extra positions in selected research areas listed on the IUCAA website each year. IUCAA takes part in AstroSat, SALT, LIGO-India and TMT.",
+  "f": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "iucaa-pune-postdoctoral-fellowships-2027",
+  "n": "IUCAA Pune: Postdoctoral Fellowships",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:iucaa-pune-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.lisamission.org/post-doctoral-positions-at-iucaa-in-pune/",
+  "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed.",
   "us": false
  },
  {
@@ -15389,8 +15415,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "First consideration Dec 9, 2026; open until filled",
+  "d": null,
+  "dt": "First consideration was Dec 9, 2026; open until filled",
   "e": "Several theory postdocs on graph states, absolutely maximally entangled states and multipartite entanglement, with applications to quantum communication, error correction and cryptography; funded by the German research ministry (BMFTR). Applicants outline their own first-year research question; no citizenship limit stated.",
   "f": "University of Münster, Department for Quantum Technology, Theoretical Quantum Communication Group (Zahra Raissi)",
   "fields": [
@@ -15402,7 +15428,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:muenster-raissi-qscalar-postdocs",
   "stages": [
    "pd"
@@ -29202,8 +29228,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Full consideration for applications received by Dec 9, 2026",
+  "d": "2026-12-16",
+  "dt": "Full consideration for applications received by Dec 9, 2026; AJO accepts applications until Dec 16, 2026",
   "e": "Independent prize postdoc at JSI, whose interests include strong gravity, gravitational waves, compact objects, high-energy, time-domain and multi-messenger astronomy and cosmology. Requires a PhD in physics, astronomy or a related field by the start date; no citizenship limits stated.",
   "f": "Joint Space-Science Institute (UMD Astronomy, UMD Physics and NASA Goddard)",
   "fields": [

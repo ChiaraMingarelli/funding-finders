@@ -4934,38 +4934,6 @@
   "unv": "Time of day for the extended Jan 15, 2027 deadline not stated"
  },
  {
-  "a": "not listed",
-  "added": "2026-11-01",
-  "asub": [
-   "he",
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Dec 9, 2026, 18:00 KST per the IBS notice (AJO lists 04:00); referees must send letters directly by then",
-  "e": "Postdoc-level 'Senior Researcher' post (the ad says it is effectively a postdoc, open to fresh PhDs) on the Young Scientist Fellow project 'Testing General Relativity using black hole observations' led by Che-Yu Chen in Daejeon, Korea; fixed term to Dec 15, 2029, possibly extendable to 2031. Applicants in gravity, black hole physics, cosmology, astrophysics or particle physics may apply; PhD needed by Dec 16, 2027.",
-  "f": "Institute for Basic Science (IBS), Center for Theoretical Physics of the Universe",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "ibs-ctpu-cga-postdoc-testing-gr-black-holes",
-  "n": "IBS CTPU-CGA: Postdoc in testing general relativity with black hole observations (Chen YSF project)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33244",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33244",
-  "unv": "Salary not stated in the ad; no nationality limit stated (general IBS/State Public Officials Act eligibility rules apply).",
-  "us": false
- },
- {
   "a": "Up to 4 openings; 'Senior Researcher' title (effectively postdoc); term extendable once, total contract not over 5 years; salary per IBS rules (not listed)",
   "added": "2026-11-17",
   "asub": [
@@ -6227,6 +6195,34 @@
   ],
   "u": "https://inspirehep.net/jobs/3223141",
   "unv": "No institutional web page for the ad; details from INSPIRE.",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral fellowship (stipend not confirmed)",
+  "added": "2026-12-10",
+  "c": "Fellowship",
+  "checked": "2026-12-10",
+  "d": "2027-01-14",
+  "dt": "Last date to apply Jan 14, 2027",
+  "e": "IUCAA postdoctoral positions in astronomy and astrophysics, including extra positions in selected research areas listed on the IUCAA website each year. IUCAA takes part in AstroSat, SALT, LIGO-India and TMT.",
+  "f": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "iucaa-pune-postdoctoral-fellowships-2027",
+  "n": "IUCAA Pune: Postdoctoral Fellowships",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:iucaa-pune-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.lisamission.org/post-doctoral-positions-at-iucaa-in-pune/",
+  "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed.",
   "us": false
  },
  {
@@ -13894,8 +13890,8 @@
   ],
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "Full consideration for applications received by Dec 9, 2026",
+  "d": "2026-12-16",
+  "dt": "Full consideration for applications received by Dec 9, 2026; AJO accepts applications until Dec 16, 2026",
   "e": "Independent prize postdoc at JSI, whose interests include strong gravity, gravitational waves, compact objects, high-energy, time-domain and multi-messenger astronomy and cosmology. Requires a PhD in physics, astronomy or a related field by the start date; no citizenship limits stated.",
   "f": "Joint Space-Science Institute (UMD Astronomy, UMD Physics and NASA Goddard)",
   "fields": [

@@ -7503,8 +7503,8 @@
   "added": "2026-11-25",
   "c": "Group postdoc",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "First consideration Dec 9, 2026; open until filled",
+  "d": null,
+  "dt": "First consideration was Dec 9, 2026; open until filled",
   "e": "Several theory postdocs on graph states, absolutely maximally entangled states and multipartite entanglement, with applications to quantum communication, error correction and cryptography; funded by the German research ministry (BMFTR). Applicants outline their own first-year research question; no citizenship limit stated.",
   "f": "University of Münster, Department for Quantum Technology, Theoretical Quantum Communication Group (Zahra Raissi)",
   "fields": [
@@ -7516,7 +7516,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:muenster-raissi-qscalar-postdocs",
   "stages": [
    "pd"
@@ -7588,8 +7588,8 @@
   "added": "2026-10-03",
   "c": "Fellowship",
   "checked": "2026-12-07",
-  "d": "2026-12-09",
-  "dt": "NSTGRO27 (Fall 2027) via NSPIRES: mandatory preliminary proposals due Dec 9, 2026, 6 pm Eastern; invited full proposals due Mar 18, 2027, 6 pm Eastern",
+  "d": null,
+  "dt": "Last deadline Dec 9, 2026 (NSTGRO27 preliminary proposals); invited full proposals are due Mar 18, 2027; the next cycle is not posted yet",
   "e": "Graduate fellowships for space-technology research such as sensors, optics and materials. Each fellow gets a NASA collaborator and a visiting-technologist stay at a NASA center. U.S. citizens, nationals and permanent residents only; applicants must be undergraduates or first-year graduate students at the time of applying.",
   "f": "NASA Space Technology Mission Directorate",
   "fields": [
@@ -7608,7 +7608,7 @@
    }
   ],
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "src": "other:nasa-nstgro",
   "stages": [
    "gr"
