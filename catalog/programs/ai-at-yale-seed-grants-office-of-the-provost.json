@@ -1,5 +1,5 @@
 {
- "a": "Up to $100,000 per research project; up to $20,000 per workshop",
+ "a": "Up to $100,000 per research project; up to $20,000 per workshop; up to two $10,000 Yale and the World supplements",
  "added": "2026-09-28",
  "aud": [
   "yale",
@@ -7,10 +7,10 @@
   "ast"
  ],
  "c": "Yale internal",
- "checked": "2026-12-07",
- "d": null,
- "dt": "The 2026 round closed Feb 6, 2026 (projects start Jul 1, 2026). The next round is not announced.",
- "e": "Interdisciplinary teams of at least two faculty from different fields, led by a Yale PI-eligible faculty or staff member. One proposal per PI.",
+ "checked": "2026-12-10",
+ "d": "2027-01-27",
+ "dt": "2027 round: proposals due Jan 27, 2027, 11:59 pm on InfoReady. Zoom info sessions Dec 16, 2026 and Jan 12, 2027, 3 pm. Projects start Jul 1, 2027 and run 12 or 18 months.",
+ "e": "Interdisciplinary teams with at least two faculty from different Yale departments, led by a full-time Yale faculty or staff member eligible to be a PI; one proposal per PI. Projects mainly about AI for planetary solutions should apply to Yale Planetary Solutions instead.",
  "f": "Yale Office of the Provost (AI at Yale)",
  "fields": [
   "all",
@@ -19,11 +19,11 @@
  "id": "ai-at-yale-seed-grants-office-of-the-provost",
  "n": "AI at Yale Seed Grants (Office of the Provost)",
  "nom": false,
- "s": "watch",
+ "s": "open",
  "stages": [
   "tt",
   "ten"
  ],
- "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2026",
+ "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2027",
  "us": false
 }

@@ -1,0 +1,35 @@
+{
+ "a": "$40M program over 3 years, in three phases",
+ "added": "2026-12-10",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Foundation",
+ "checked": "2026-12-10",
+ "d": "2027-01-14",
+ "dt": "Abstracts (7 pages) due Jan 14, 2027, 11:59 pm ET; the portal opens Jan 8. Invited full proposals due Mar 1, 2027.",
+ "e": "Funds work that combines quantum and classical computing to predict how the body metabolizes drugs accurately enough to guide drug design, and that measures what quantum computation adds over the best classical methods. Any legal entity in any country may apply (universities, companies, non-profits); individuals and small teams are welcome.",
+ "f": "Wellcome Leap",
+ "fields": [
+  "qp",
+  "bio"
+ ],
+ "id": "wellcome-leap-q4bio-2",
+ "n": "Wellcome Leap Quantum for Bio 2.0 (Q4Bio 2.0)",
+ "nom": false,
+ "s": "open",
+ "src": "other:wellcome-leap-q4bio-2",
+ "stages": [
+  "tt",
+  "ten"
+ ],
+ "u": "https://www.wellcomeleap.org/programs/q4bio-2",
+ "us": false,
+ "yale": {
+  "d": null,
+  "t": "Not a limited submission. Yale applicants should contact Zandra Ruiz (zandra.ruiz@yale.edu), Corporate and Foundation Relations, before applying.",
+  "u": "https://research.yale.edu/funding-opportunities-newsletter-archive",
+  "unv": "From the Yale Funding Opportunities newsletter of Dec 9, 2026, which lists Q4Bio 2.0 under corporate and foundation opportunities, not limited submissions."
+ }
+}

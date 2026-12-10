@@ -25,7 +25,7 @@
    "u": "https://simpler.grants.gov/opportunity/92fdd99b-a1ee-47de-8252-6cf2c0c8f5db"
   }
  ],
- "nom": false,
+ "nom": true,
  "s": "open",
  "src": "other:nsf-dmref",
  "stages": [
@@ -33,5 +33,11 @@
   "ten"
  ],
  "u": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future",
- "us": false
+ "us": false,
+ "yale": {
+  "d": "2027-01-03",
+  "t": "Yale limited submission (each organization may lead five proposals): internal application due Jan 3, 2027 on InfoReady (Organizer filter: Limited Submissions).",
+  "u": "https://yale.infoready4.com/",
+  "unv": "Source is the Yale Funding Opportunities newsletter of Dec 9, 2026. The InfoReady site builds its listings with JavaScript, so the competition could not be checked there with an automated fetch."
+ }
 }
