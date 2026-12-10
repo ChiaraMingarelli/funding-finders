@@ -13864,6 +13864,29 @@
   ]
  },
  {
+  "id": "research-software-catalyst-fund-exploratory",
+  "n": "Research Software Catalyst Fund: Exploratory grants for trustworthy AI-assisted research software",
+  "f": "Catalyst Fund (supported by Schmidt Sciences)",
+  "c": "Foundation",
+  "s": "open",
+  "d": "2026-12-31",
+  "dt": "Proposals (5 pages max) due Dec 31, 2026; decisions by mid-March 2027; projects run Apr to Sep 2027. A larger Impact Fund track (up to $200k for 9 to 12 months) is planned to open in 2027.",
+  "a": "Up to $50,000 for 3 to 6 months; indirect costs up to 10% of the budget",
+  "e": "Funds short projects that make AI-assisted research software trustworthy, such as verification tools, maintenance agents, case-study collections, frameworks and training, each leaving an openly licensed output others can reuse. Individuals, informal teams, institutions and non-profits anywhere may apply (not companies), and no institutional affiliation is needed.",
+  "u": "https://researchsoftwarecatalyst.fund/apply/",
+  "us": false,
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-10",
+  "added": "2026-12-10",
+  "stages": [
+   "pd",
+   "gr"
+  ]
+ },
+ {
   "id": "riken-fqsp-distinguished-fellowships-2027",
   "n": "RIKEN Fundamental Quantum Science Program: FQSP Distinguished Fellowships (Research Scientist)",
   "f": "RIKEN (TRIP Headquarters, Fundamental Quantum Science Program)",

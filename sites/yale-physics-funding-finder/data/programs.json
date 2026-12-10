@@ -410,7 +410,7 @@
   "us": true
  },
  {
-  "a": "Up to $100,000 per research project; up to $20,000 per workshop",
+  "a": "Up to $100,000 per research project; up to $20,000 per workshop; up to two $10,000 Yale and the World supplements",
   "added": "2026-09-28",
   "aud": [
    "yale",
@@ -418,10 +418,10 @@
    "ast"
   ],
   "c": "Yale internal",
-  "checked": "2026-12-07",
-  "d": null,
-  "dt": "The 2026 round closed Feb 6, 2026 (projects start Jul 1, 2026). The next round is not announced.",
-  "e": "Interdisciplinary teams of at least two faculty from different fields, led by a Yale PI-eligible faculty or staff member. One proposal per PI.",
+  "checked": "2026-12-10",
+  "d": "2027-01-27",
+  "dt": "2027 round: proposals due Jan 27, 2027, 11:59 pm on InfoReady. Zoom info sessions Dec 16, 2026 and Jan 12, 2027, 3 pm. Projects start Jul 1, 2027 and run 12 or 18 months.",
+  "e": "Interdisciplinary teams with at least two faculty from different Yale departments, led by a full-time Yale faculty or staff member eligible to be a PI; one proposal per PI. Projects mainly about AI for planetary solutions should apply to Yale Planetary Solutions instead.",
   "f": "Yale Office of the Provost (AI at Yale)",
   "fields": [
    "all",
@@ -430,12 +430,12 @@
   "id": "ai-at-yale-seed-grants-office-of-the-provost",
   "n": "AI at Yale Seed Grants (Office of the Provost)",
   "nom": false,
-  "s": "watch",
+  "s": "open",
   "stages": [
    "tt",
    "ten"
   ],
-  "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2026",
+  "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2027",
   "us": false
  },
  {
@@ -5643,6 +5643,37 @@
   ],
   "u": "https://www.krellinst.org/csgf/how-apply",
   "us": true
+ },
+ {
+  "a": "No funding: responses inform DOE's planning and possible future funding opportunities",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Request for information",
+  "checked": "2026-12-10",
+  "d": "2026-12-17",
+  "dt": "Responses due Dec 17, 2026, 5 pm ET; at most 10 pages",
+  "e": "DOE asks potential users and suppliers (universities, national laboratories and companies) for input on two proposed testbeds: a cryogenic testbed for quantum computing, quantum sensing and cryogenic classical electronics, and a testbed that integrates quantum computers with high-performance computing, including work toward fault-tolerant quantum computing. Responding is voluntary and does not commit DOE to funding.",
+  "f": "U.S. Department of Energy",
+  "fields": [
+   "qp",
+   "dev",
+   "inst"
+  ],
+  "id": "doe-cryogenic-quantum-hpc-testbed-rfi",
+  "n": "DOE Request for Information: Partnerships for Cryogenic and Quantum/Classical High-Performance Computing Testbed Capabilities",
+  "nom": false,
+  "s": "open",
+  "src": "other:doe-cryo-quantum-hpc-testbed-rfi",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://sam.gov/opp/5d74304ff75846808d167850608650dc/view",
+  "unv": "The SAM.gov notice did not load for automated checking. The deadline is from the Yale Funding Opportunities newsletter (early Dec 2026); scope, time and page limit are from news reports (Nextgov, Nov 16, 2026; The Quantum Insider, Nov 17, 2026), and The Quantum Insider names DOE's Advanced Scientific Computing Research program as the issuer.",
+  "us": false
  },
  {
   "a": "$12M to $25M per award over 5 years; about 4 to 8 awards ($100M total, about $20M per year)",
@@ -18995,7 +19026,7 @@
     "u": "https://simpler.grants.gov/opportunity/92fdd99b-a1ee-47de-8252-6cf2c0c8f5db"
    }
   ],
-  "nom": false,
+  "nom": true,
   "s": "open",
   "src": "other:nsf-dmref",
   "stages": [
@@ -19003,7 +19034,13 @@
    "ten"
   ],
   "u": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future",
-  "us": false
+  "us": false,
+  "yale": {
+   "d": "2027-01-03",
+   "t": "Yale limited submission (each organization may lead five proposals): internal application due Jan 3, 2027 on InfoReady (Organizer filter: Limited Submissions).",
+   "u": "https://yale.infoready4.com/",
+   "unv": "Source is the Yale Funding Opportunities newsletter of Dec 9, 2026. The InfoReady site builds its listings with JavaScript, so the competition could not be checked there with an automated fetch."
+  }
  },
  {
   "a": "Track 1 (EAGER): $100,000-$400,000 for up to 2 years; Track 2: up to $2,000,000 over 4 years; $15M per fiscal year, up to 15 awards per year",
@@ -22802,6 +22839,43 @@
   ],
   "u": "https://academicjobsonline.org/ajo/edelivery/6121",
   "unv": "Salary not stated. The AJO eDelivery page shows no ad text; details confirmed from INSPIRE job 3236542.",
+  "us": false
+ },
+ {
+  "a": "Up to $50,000 for 3 to 6 months; indirect costs up to 10% of the budget",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ap",
+   "ast"
+  ],
+  "c": "Foundation",
+  "checked": "2026-12-10",
+  "d": "2026-12-31",
+  "dt": "Proposals (5 pages max) due Dec 31, 2026; decisions by mid-March 2027; projects run Apr to Sep 2027. A larger Impact Fund track (up to $200k for 9 to 12 months) is planned to open in 2027.",
+  "e": "Funds short projects that make AI-assisted research software trustworthy, such as verification tools, maintenance agents, case-study collections, frameworks and training, each leaving an openly licensed output others can reuse. Individuals, informal teams, institutions and non-profits anywhere may apply (not companies), and no institutional affiliation is needed.",
+  "f": "Catalyst Fund (supported by Schmidt Sciences)",
+  "fields": [
+   "all",
+   "ds"
+  ],
+  "id": "research-software-catalyst-fund-exploratory",
+  "n": "Research Software Catalyst Fund: Exploratory grants for trustworthy AI-assisted research software",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "s": "open",
+  "src": "other:research-software-catalyst-fund",
+  "stages": [
+   "tt",
+   "ten",
+   "pd",
+   "gr"
+  ],
+  "u": "https://researchsoftwarecatalyst.fund/apply/",
   "us": false
  },
  {
@@ -31944,6 +32018,41 @@
   ],
   "u": "https://inspirehep.net/jobs/3132348",
   "us": false
+ },
+ {
+  "a": "$40M program over 3 years, in three phases",
+  "added": "2026-12-10",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Foundation",
+  "checked": "2026-12-10",
+  "d": "2027-01-14",
+  "dt": "Abstracts (7 pages) due Jan 14, 2027, 11:59 pm ET; the portal opens Jan 8. Invited full proposals due Mar 1, 2027.",
+  "e": "Funds work that combines quantum and classical computing to predict how the body metabolizes drugs accurately enough to guide drug design, and that measures what quantum computation adds over the best classical methods. Any legal entity in any country may apply (universities, companies, non-profits); individuals and small teams are welcome.",
+  "f": "Wellcome Leap",
+  "fields": [
+   "qp",
+   "bio"
+  ],
+  "id": "wellcome-leap-q4bio-2",
+  "n": "Wellcome Leap Quantum for Bio 2.0 (Q4Bio 2.0)",
+  "nom": false,
+  "s": "open",
+  "src": "other:wellcome-leap-q4bio-2",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://www.wellcomeleap.org/programs/q4bio-2",
+  "us": false,
+  "yale": {
+   "d": null,
+   "t": "Not a limited submission. Yale applicants should contact Zandra Ruiz (zandra.ruiz@yale.edu), Corporate and Foundation Relations, before applying.",
+   "u": "https://research.yale.edu/funding-opportunities-newsletter-archive",
+   "unv": "From the Yale Funding Opportunities newsletter of Dec 9, 2026, which lists Q4Bio 2.0 under corporate and foundation opportunities, not limited submissions."
+  }
  },
  {
   "a": "Two years; salary negotiable",
