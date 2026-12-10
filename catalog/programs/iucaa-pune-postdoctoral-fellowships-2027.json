@@ -1,0 +1,33 @@
+{
+ "a": "Postdoctoral fellowship (stipend not confirmed)",
+ "added": "2026-12-10",
+ "aud": [
+  "yale",
+  "ng",
+  "ast"
+ ],
+ "c": "Fellowship",
+ "checked": "2026-12-10",
+ "d": "2027-01-14",
+ "dt": "Last date to apply Jan 14, 2027",
+ "e": "IUCAA postdoctoral positions in astronomy and astrophysics, including extra positions in selected research areas listed on the IUCAA website each year. IUCAA takes part in AstroSat, SALT, LIGO-India and TMT.",
+ "f": "Inter-University Centre for Astronomy and Astrophysics (IUCAA)",
+ "fields": [
+  "astro",
+  "grav"
+ ],
+ "id": "iucaa-pune-postdoctoral-fellowships-2027",
+ "n": "IUCAA Pune: Postdoctoral Fellowships",
+ "nfit": "Medium",
+ "nom": false,
+ "pt": "prize",
+ "region": "International",
+ "s": "open",
+ "src": "other:iucaa-pune-postdocs-2027",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.lisamission.org/post-doctoral-positions-at-iucaa-in-pune/",
+ "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed.",
+ "us": false
+}
