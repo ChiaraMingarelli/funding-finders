@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Fellowship",
- "checked": "2026-12-07",
- "d": "2026-12-10",
- "dt": "Best consideration Dec 10, 2026; applications may be considered until filled",
+ "checked": "2026-12-11",
+ "d": null,
+ "dt": "Best consideration Dec 10, 2026; the ad says applications may be considered until the positions are filled",
  "e": "Postdoctoral fellowship in experimental or theoretical quantum simulation, working with one or more senior investigators across the RQS member universities. No citizenship limit stated.",
  "f": "NSF Quantum Leap Challenge Institute for Robust Quantum Simulation (RQS), led by the University of Maryland",
  "fields": [
@@ -23,7 +23,7 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33408",
  "stages": [
   "pd"

@@ -5,9 +5,9 @@
   "ng"
  ],
  "c": "Faculty job",
- "checked": "2026-12-07",
- "d": "2026-12-10",
- "dt": "Review began Nov 16, 2026, rolling until filled; the Interfolio posting closes Dec 10, 2026",
+ "checked": "2026-12-11",
+ "d": null,
+ "dt": "Review began Nov 16, 2026 and continues until filled; the Interfolio posting listed Dec 10, 2026",
  "e": "Astronomical instrumentation, preferably using McDonald Observatory/GMT. Start as early as Aug 2027.",
  "f": "Dept. of Astronomy, University of Texas at Austin",
  "fields": [
@@ -18,7 +18,7 @@
  "nfit": "Medium",
  "nom": false,
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "aas:2d1b76f2",
  "stages": [
   "fj"

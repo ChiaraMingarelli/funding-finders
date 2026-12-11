@@ -1,0 +1,37 @@
+{
+ "a": "Successive appointments at MPP and NTU (e.g. 2 years + 1 year); salary not stated",
+ "added": "2026-12-11",
+ "asub": [
+  "cos"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-11",
+ "d": "2027-01-07",
+ "dt": "Review begins Jan 7, 2027 and continues until filled (INSPIRE lists Feb 28, 2027)",
+ "e": "At least one postdoc working with Johannes Henn, Daniel Baumann and Yu-tin Huang on QFT, scattering amplitudes, particle theory and theoretical cosmology (including cosmological correlators and gravitational-wave physics). Needs a PhD in theoretical physics, mathematics or a related field.",
+ "f": "Max Planck Institute for Physics (Garching) and LeCosPA, National Taiwan University",
+ "fields": [
+  "ppt",
+  "astro",
+  "grav"
+ ],
+ "id": "mpp-ntu-center-particle-cosmology-postdoc-2027",
+ "n": "Max Planck-IAS-NTU Center: Postdoc in Particle Physics, Cosmology and Geometry",
+ "nfit": "Medium",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3240400",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://apply.mpp.mpg.de/MPC-Postdoc/",
+ "unv": "Salary not stated; deadline field from INSPIRE.",
+ "us": false
+}

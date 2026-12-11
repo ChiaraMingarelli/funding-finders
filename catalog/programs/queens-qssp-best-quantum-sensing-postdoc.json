@@ -1,0 +1,34 @@
+{
+ "a": "CAD $75,000 per year; 2 years, possible third",
+ "added": "2026-12-11",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-11",
+ "d": "2027-01-15",
+ "dt": "INSPIRE lists Jan 15, 2027; the ad says applications are considered until the position is filled (apply by email)",
+ "e": "Experimental postdoc on the BeEST program: dilution refrigerator operation, superconducting tunnel junction detector arrays and rare-isotope implantation campaigns. Needs a PhD in experimental physics, applied physics or quantum science with low-temperature and cryogenic quantum-device experience.",
+ "f": "Queen's University and the McDonald Institute (Kingston, Canada); Prof. Kyle Leach",
+ "fields": [
+  "nux",
+  "qp",
+  "inst"
+ ],
+ "id": "queens-qssp-best-quantum-sensing-postdoc",
+ "n": "Queen's University: Postdoctoral Fellow, Quantum Sensing for Nuclear and Neutrino Physics (BeEST)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "Canada",
+ "s": "open",
+ "src": "inspire:3240535",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://mcdonaldinstitute.ca/jobs-and-opportunities/quantum-sensing-for-experimental-nuclear-and-neutrino-physics/",
+ "unv": "Host page not opened directly; details from the INSPIRE listing.",
+ "us": false
+}
