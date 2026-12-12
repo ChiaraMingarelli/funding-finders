@@ -1,0 +1,37 @@
+{
+ "a": "$84,500 per year, three years (third year contingent on progress)",
+ "added": "2026-12-12",
+ "asub": [
+  "exo",
+  "inst"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-12",
+ "d": "2027-02-01",
+ "dt": "Apply via AJO by Feb 1, 2027; nominal start Sep 1, 2027",
+ "e": "Postdoc with Juliana García-Mejía and Andrew Szentgyorgyi on high-dispersion coronagraphy with G-CLEF and MagAO-X at Magellan (modeling, data pipeline or instrument work) toward reflected-light spectra of exoplanets. Requires a PhD in astronomy, physics, optics, engineering or a related field.",
+ "f": "Smithsonian Astrophysical Observatory, Center for Astrophysics | Harvard & Smithsonian",
+ "fields": [
+  "astro",
+  "inst"
+ ],
+ "id": "cfa-high-dispersion-coronagraphy-magellan-postdoc",
+ "n": "Center for Astrophysics | Harvard & Smithsonian: Postdoctoral appointment in high-dispersion coronagraphy at Magellan",
+ "nfit": "Medium",
+ "nom": false,
+ "pt": "group",
+ "region": "US",
+ "s": "open",
+ "src": "ajo:33661",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://academicjobsonline.org/ajo/jobs/33661",
+ "unv": "Citizenship requirements not stated.",
+ "us": false
+}

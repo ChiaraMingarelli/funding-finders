@@ -1,0 +1,38 @@
+{
+ "a": "1-2 positions, two years plus a possible third, CSIC salary scale (Doctor FC4 or FC3)",
+ "added": "2026-12-12",
+ "asub": [
+  "he",
+  "cos"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-12",
+ "d": "2027-01-15",
+ "dt": "Apply through the IFT portal by Jan 15, 2027 (INSPIRE listing deadline), choosing \"cosmology\" as the field",
+ "e": "Postdocs in Miguel Zumalacárregui's ERC GLOW project on gravitational-wave data analysis and wave-optics lensing of gravitational waves and fast radio bursts. Open to PhD holders of any nationality; start by fall 2027.",
+ "f": "Instituto de Física Teórica (IFT UAM-CSIC), Madrid",
+ "fields": [
+  "grav",
+  "astro"
+ ],
+ "id": "ift-madrid-glow-gw-wave-optics-lensing-postdoc",
+ "n": "IFT Madrid: Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW)",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3241202",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://calls.ift.uam-csic.es/convocatoria/Njg=",
+ "unv": "Deadline taken from the INSPIRE listing; the IFT call page was not opened.",
+ "us": false
+}
