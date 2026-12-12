@@ -221,39 +221,6 @@
   "us": false
  },
  {
-  "a": "Up to $150K/yr for 3 years ($450K); ~37 awards plus 3 LPS-funded QIS YIPs",
-  "added": "2026-09-28",
-  "c": "Federal grant",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Required white paper was due Oct 9, 2026 (closed). Feedback by Nov 6, 2026. Full proposal due Dec 11, 2026, 11:59 pm ET, for those who submitted a white paper (FA9550-26-S-0003; the Grants.gov listing updated Nov 10, 2026 moved it from Dec 4).",
-  "e": "PhD on or after Apr 1, 2019, and a full-time permanent position at a US institution. Must be a US citizen, national or permanent resident at proposal submission; H-1B holders are ineligible.",
-  "f": "Air Force Office of Scientific Research",
-  "fields": [
-   "all",
-   "amo",
-   "cmx",
-   "cmt",
-   "qp",
-   "inst"
-  ],
-  "id": "afosr-young-investigator-program-yip-fy2027",
-  "n": "AFOSR Young Investigator Program (YIP) FY2027",
-  "nofo": [
-   {
-    "opp": "FA955026S0003",
-    "u": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0"
-   }
-  ],
-  "nom": false,
-  "s": "open",
-  "stages": [
-   "tt"
-  ],
-  "u": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
-  "us": true
- },
- {
   "a": "Grants/cooperative agreements, 1–5 years; program ceiling $49M",
   "added": "2026-10-03",
   "c": "Federal grant",
@@ -2426,36 +2393,6 @@
   ],
   "u": "https://quantiki.org/position/postdoctoral-position-modeling-sisige-and-gegesi-spin-qubits-cea-grenoble-france-1",
   "unv": "Salary not stated; did not open the announcement PDF; nationality or security checks not confirmed. Apply by email to the PI.",
-  "us": false
- },
- {
-  "a": "35,650.44 euros gross in the first year",
-  "added": "2026-12-01",
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Applications close 11 December 2026, 23:59 UTC; 1+1 year position starting January 2027.",
-  "e": "Requires a PhD, ideally in physics or engineering; experience with NV centers, electronics, RF, signal processing or optics is valued. No citizenship limit stated.",
-  "f": "Materials Physics Center (CFM, CSIC-EHU), Quantum Nanophotonics Lab and Quantum Sensing group",
-  "fields": [
-   "qp",
-   "dev",
-   "inst",
-   "cmx"
-  ],
-  "id": "cfm-nv-center-quantum-sensing-postdoc",
-  "n": "Materials Physics Center (CFM, San Sebastian): Postdoc in Quantum Sensing with Diamond NV Centers for Particle Physics",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:cfm-nv-quantum-sensing-pd-2026",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://euraxess.ec.europa.eu/jobs/483801",
-  "unv": "Posted 28 Nov 2026 on EURAXESS (listed 27 Nov on cfm.ehu.es/about-cfm/job-offers); EURAXESS shows an EXPIRED status label despite the 11 Dec deadline, and the CFM page still lists it (Dec 7, 2026). Apply via jobs.cfm@ehu.eus per the ad.",
   "us": false
  },
  {
@@ -5847,6 +5784,35 @@
   ],
   "u": "https://uwaterloo.ca/institute-for-quantum-computing/events/undergraduate-school-experimental-quantum-information-0",
   "unv": "Citizenship or nationality limits are not stated on the event page.",
+  "us": false
+ },
+ {
+  "a": "Two years, possible extension; ERC Consolidator Grant funded; start fall 2027",
+  "added": "2026-12-12",
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-02-15",
+  "dt": "Review begins Jan 15, 2027; deadline Feb 15, 2027",
+  "e": "Theory postdoc with Maksym Serbyn on monitored and open quantum systems, nonequilibrium steady states, tensor networks and quantum simulation platforms. Requires a PhD in physics or a related field.",
+  "f": "Institute of Science and Technology Austria (ISTA)",
+  "fields": [
+   "cmt",
+   "qp",
+   "amo"
+  ],
+  "id": "ista-serbyn-nonequilibrium-quantum-matter-postdoc",
+  "n": "ISTA: Postdoctoral position in nonequilibrium quantum matter (Serbyn group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33658",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33658",
+  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -11823,34 +11789,6 @@
   "us": true
  },
  {
-  "a": "Up to three posts, two years each from Oct 1, 2027; salary not stated on AJO",
-  "added": "2026-11-26",
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Closes noon GMT, Dec 11, 2026",
-  "e": "Postdocs in quantum condensed matter theory, including topological phases, many-body quantum information, non-equilibrium dynamics and quantum computing devices, funded by EPSRC, Simons and ERC awards. PhD held or nearly complete; no citizenship limit stated.",
-  "f": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics",
-  "fields": [
-   "cmt",
-   "qp"
-  ],
-  "id": "oxford-quantum-condensed-matter-theory-pdras-2027",
-  "n": "University of Oxford: Postdoctoral Research Associates in Quantum Condensed Matter Theory",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33537",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33537",
-  "unv": "Salary not shown on AJO; the Oxford CoreHR ad (ID 189923) was not opened.",
-  "us": false
- },
- {
   "a": "$875,000 over 5 yrs",
   "added": "2026-09-30",
   "c": "Fellowship",
@@ -12451,36 +12389,6 @@
    "gr"
   ],
   "u": "https://researchsoftwarecatalyst.fund/apply/",
-  "us": false
- },
- {
-  "a": "$75,000 per year for two years",
-  "added": "2026-10-11",
-  "c": "Fellowship",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Faculty nominations due Dec 11, 2026, 5 pm CST; awards around end of January 2027 for a July 1, 2027 start",
-  "e": "Two-year fellowship in electronic and photonic materials, energy materials, environmental materials or automated materials discovery. Candidates are nominated by a tenure-track Rice faculty member in RAMI and need a PhD from July 2025 or later with at most two years of prior postdoc; non-US citizens must be eligible for J-1 status.",
-  "f": "Rice Advanced Materials Institute (RAMI), Rice University",
-  "fields": [
-   "mat",
-   "phot",
-   "dev",
-   "energy"
-  ],
-  "id": "rice-rami-postdoctoral-fellowship-2027",
-  "n": "Rice University: RAMI Postdoctoral Fellowship Program (2027)",
-  "nfit": "Low",
-  "nom": true,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "other:rice-rami-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://rami.rice.edu/rami-postdoctoral-fellowship-program",
-  "unv": "Opening date not shown; nomination only, no direct applications.",
   "us": false
  },
  {
@@ -14147,6 +14055,34 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/32788",
+  "us": false
+ },
+ {
+  "a": "Salary listed as 12,000 NIS",
+  "added": "2026-12-12",
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-01-30",
+  "dt": "Apply via AJO by Jan 30, 2027; start Jul 1, 2027",
+  "e": "Experimental postdoc in Amit Kanigel's ARPES lab studying unconventional superconductivity, charge-density waves and excitonic states in quantum materials. Requires a PhD in physics and hands-on UHV surface-science experience.",
+  "f": "Technion – Israel Institute of Technology",
+  "fields": [
+   "cmx",
+   "mat"
+  ],
+  "id": "technion-kanigel-arpes-quantum-materials-postdoc",
+  "n": "Technion: Postdoctoral research associate in ARPES of quantum materials (Kanigel group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33650",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33650",
+  "unv": "The listing does not say whether the salary is monthly.",
   "us": false
  },
  {

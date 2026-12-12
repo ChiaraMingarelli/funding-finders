@@ -233,39 +233,6 @@
   "us": false
  },
  {
-  "a": "Up to $150K/yr for 3 years ($450K); ~37 awards plus 3 LPS-funded QIS YIPs",
-  "added": "2026-09-28",
-  "c": "Federal grant",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Required white paper was due Oct 9, 2026 (closed). Feedback by Nov 6, 2026. Full proposal due Dec 11, 2026, 11:59 pm ET, for those who submitted a white paper (FA9550-26-S-0003; the Grants.gov listing updated Nov 10, 2026 moved it from Dec 4).",
-  "e": "PhD on or after Apr 1, 2019, and a full-time permanent position at a US institution. Must be a US citizen, national or permanent resident at proposal submission; H-1B holders are ineligible.",
-  "f": "Air Force Office of Scientific Research",
-  "fields": [
-   "all",
-   "amo",
-   "cmx",
-   "cmt",
-   "qp",
-   "inst"
-  ],
-  "id": "afosr-young-investigator-program-yip-fy2027",
-  "n": "AFOSR Young Investigator Program (YIP) FY2027",
-  "nofo": [
-   {
-    "opp": "FA955026S0003",
-    "u": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0"
-   }
-  ],
-  "nom": false,
-  "s": "open",
-  "stages": [
-   "tt"
-  ],
-  "u": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
-  "us": true
- },
- {
   "a": "Up to $100,000 per research project; up to $20,000 per workshop; up to two $10,000 Yale and the World supplements",
   "added": "2026-09-28",
   "c": "Yale internal",
@@ -2036,6 +2003,38 @@
   "us": true
  },
  {
+  "a": "$84,500 per year, three years (third year contingent on progress)",
+  "added": "2026-12-12",
+  "asub": [
+   "exo",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-02-01",
+  "dt": "Apply via AJO by Feb 1, 2027; nominal start Sep 1, 2027",
+  "e": "Postdoc with Juliana García-Mejía and Andrew Szentgyorgyi on high-dispersion coronagraphy with G-CLEF and MagAO-X at Magellan (modeling, data pipeline or instrument work) toward reflected-light spectra of exoplanets. Requires a PhD in astronomy, physics, optics, engineering or a related field.",
+  "f": "Smithsonian Astrophysical Observatory, Center for Astrophysics | Harvard & Smithsonian",
+  "fields": [
+   "astro",
+   "inst"
+  ],
+  "id": "cfa-high-dispersion-coronagraphy-magellan-postdoc",
+  "n": "Center for Astrophysics | Harvard & Smithsonian: Postdoctoral appointment in high-dispersion coronagraphy at Magellan",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33661",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33661",
+  "unv": "Citizenship requirements not stated.",
+  "us": false
+ },
+ {
   "a": "Stipend (2026 listing: $800/week) and Harvard dormitory housing; May 30 - Aug 8, 2027",
   "added": "2026-11-23",
   "c": "Summer program",
@@ -3199,6 +3198,36 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33123",
+  "us": false
+ },
+ {
+  "a": "Two-year postdoc funded by ANR GeneraSyOn, with up to 6 months in Marseille",
+  "added": "2026-12-12",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": null,
+  "dt": "Review begins Jan 1, 2027 and continues until the position is filled; apply by email",
+  "e": "Two-year postdoc with Marc Geiller on classical general relativity, gravitational waves, asymptotic symmetries, black holes, quantum gravity and flat/celestial holography. Requires a PhD by the start in fall 2027; no nationality limit stated.",
+  "f": "Laboratoire de Physique, ENS de Lyon (LPENSL)",
+  "fields": [
+   "grav"
+  ],
+  "id": "ens-lyon-theoretical-gravitational-physics-postdoc-2027",
+  "n": "ENS Lyon: Postdoctoral position in theoretical gravitational physics",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "inspire:3241195",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3241195",
+  "unv": "No host web page; the INSPIRE listing shows Dec 31, 2026 as its deadline field, but the ad says review starts Jan 1, 2027.",
   "us": false
  },
  {
@@ -5277,6 +5306,38 @@
   "us": false
  },
  {
+  "a": "1-2 positions, two years plus a possible third, CSIC salary scale (Doctor FC4 or FC3)",
+  "added": "2026-12-12",
+  "asub": [
+   "he",
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-01-15",
+  "dt": "Apply through the IFT portal by Jan 15, 2027 (INSPIRE listing deadline), choosing \"cosmology\" as the field",
+  "e": "Postdocs in Miguel Zumalacárregui's ERC GLOW project on gravitational-wave data analysis and wave-optics lensing of gravitational waves and fast radio bursts. Open to PhD holders of any nationality; start by fall 2027.",
+  "f": "Instituto de Física Teórica (IFT UAM-CSIC), Madrid",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "ift-madrid-glow-gw-wave-optics-lensing-postdoc",
+  "n": "IFT Madrid: Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3241202",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://calls.ift.uam-csic.es/convocatoria/Njg=",
+  "unv": "Deadline taken from the INSPIRE listing; the IFT call page was not opened.",
+  "us": false
+ },
+ {
   "a": "Three years of guaranteed funding; salary not stated (\"competitive\"), with medical insurance and research travel support",
   "added": "2026-12-01",
   "asub": [
@@ -6037,37 +6098,6 @@
   ],
   "u": "https://hyperspace.uni-frankfurt.de/2026/11/19/phd-positions-in-gravitational-physics-lisbon-portugal/",
   "unv": "Stipend amount and the studentship call it feeds into are not stated in the post.",
-  "us": false
- },
- {
-  "a": "1.5 years; salary not stated",
-  "added": "2026-11-03",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Expressions of interest and letters by Dec 11, 2026; start Feb to Apr 2027 depending on funding",
-  "e": "FCT-funded postdoc with Nicola Franchini computing black-hole quasi-normal modes and their excitation in general relativity and beyond; experience in tests of GR, perturbation theory, waveform modelling or GW data analysis is welcome. Apply by email; no citizenship limit is stated.",
-  "f": "GRIT gravity group, CENTRA, Instituto Superior Tecnico (FCT project, Nicola Franchini)",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "ist-lisbon-ride-ringdown-gw-postdoc",
-  "n": "Instituto Superior Tecnico (Lisbon): Postdoc in gravitational-wave science (RiDE ringdown project)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:ist-lisbon-ride-postdoc-2026",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://hyperspace.uni-frankfurt.de/2026/11/03/postdoctoral-position-in-gravitational-waves-sciences-lisbon-portugal/",
-  "unv": "Only the Hyperspace@GU post was found; it links to the CENTRA homepage, not a separate host ad. Salary not stated.",
   "us": false
  },
  {
@@ -7684,34 +7714,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33321",
   "unv": "No citizenship requirement is stated in the ad.",
-  "us": false
- },
- {
-  "a": "$73,308-$90,000; ~$15,000 research budget",
-  "added": "2026-10-07",
-  "c": "Fellowship",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Dec 11, 2026 (all materials and letters)",
-  "e": "Two fellowships for independent research in any area of astrophysics (theory, observation, instrumentation), up to 3 years; fellows can work with TESS, LIGO, HERA, CHIME, WINTER, Chandra, Magellan and Cosmic Explorer efforts. PhD by appointment date.",
-  "f": "MIT Kavli Institute for Astrophysics and Space Research",
-  "fields": [
-   "astro",
-   "grav",
-   "inst"
-  ],
-  "id": "mit-kavli-institute-mit-kavli-postdoctoral-fellowship-an",
-  "n": "MIT Kavli Institute: MIT Kavli Postdoctoral Fellowship and Juan Carlos Torres Fellowship in Astrophysics",
-  "nfit": "High",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32990",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32990",
   "us": false
  },
  {
@@ -9422,9 +9424,9 @@
    "he"
   ],
   "c": "Observing time",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "VLA/VLBA/GBT Semester 27A SOS applications due Dec 11, 2026, 11:00 pm ET; rounds roughly Sep (ALMA), Dec and Jun (VLA/VLBA/GBT)",
+  "checked": "2026-12-12",
+  "d": null,
+  "dt": "Last deadline Dec 11, 2026 (VLA/VLBA/GBT 27A); rounds roughly Sep (ALMA), Dec and Jun (VLA/VLBA/GBT); the next deadline is not posted yet",
   "e": "PI (not a student or postdoc) at the student's institution applies after an accepted GBT/VLA/VLBA/ALMA project. Open only to students at US universities and colleges. Can fund students working on GBT pulsar-timing or radio projects.",
   "f": "NSF NRAO",
   "fields": [
@@ -9436,7 +9438,7 @@
   "nfit": "High",
   "nom": false,
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "src": "other:nrao",
   "stages": [
    "gr",
@@ -12249,6 +12251,37 @@
   "us": false
  },
  {
+  "a": "Two to three years; individual salary setting",
+  "added": "2026-12-12",
+  "asub": [
+   "he",
+   "star"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-01-20",
+  "dt": "Last application date Jan 20, 2027 (ref. SU FV-4126-26); start Sep 1, 2027 or by agreement",
+  "e": "Postdoc in Evan O'Connor's ERC COMPACTARS group running multidimensional FLASH/Flash-X simulations of extreme core-collapse supernovae, collapsars and magnetars. Preference for a PhD at most 3 years old at the deadline; no citizenship limit stated.",
+  "f": "Stockholm University, Department of Astronomy",
+  "fields": [
+   "astro"
+  ],
+  "id": "stockholm-oconnor-computational-supernova-postdoc",
+  "n": "Stockholm University: Postdoctoral fellow in computational supernova astrophysics (O'Connor group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-su-computational-supernova-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://su.varbi.com/en/what:job/jobID:998364/",
+  "unv": "Salary figure not stated.",
+  "us": false
+ },
+ {
   "a": "$6,500 stipend for the 10-week program",
   "added": "2026-10-07",
   "c": "Summer program",
@@ -12452,6 +12485,38 @@
   ],
   "u": "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-80-d-3-agigo-swift-fermi-and-tess-observatories-second-opportunities-in-roses-25/",
   "unv": "No Phase-2 budget date is posted (only invited proposers submit one). The call does not say whether students or postdocs may be PI, so institutional rules apply.",
+  "us": false
+ },
+ {
+  "a": "$62,400 to $70,000; one year, renewable",
+  "added": "2026-12-12",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": null,
+  "dt": "Open until filled",
+  "e": "Postdoc with Stefan Ballmer, Georgia Mansell and Craig Cahillane designing and testing optics, wavefront and interferometer control, cryogenics and coatings for current and next-generation gravitational-wave detectors. No citizenship limit stated.",
+  "f": "Syracuse University, Center for Gravitational Wave Astronomy and Astrophysics",
+  "fields": [
+   "grav",
+   "inst"
+  ],
+  "id": "syracuse-experimental-gw-postdoc",
+  "n": "Syracuse University: Postdoctoral scholar in experimental gravitational-wave physics",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:laac-syracuse-experimental-gw-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.sujobopps.com/postings/115261",
+  "unv": "Posted on Syracuse's site Nov 30, 2026; listed on the LIGO LAAC page Dec 11, 2026.",
   "us": false
  },
  {
@@ -12673,6 +12738,40 @@
   ],
   "u": "https://inspirehep.net/jobs/3227787",
   "unv": "Salary not stated in the INSPIRE listing; no host ad linked. The ad says applications are reviewed on a rolling basis until the position is filled.",
+  "us": false
+ },
+ {
+  "a": "Up to three years; start by October 2027",
+  "added": "2026-12-12",
+  "asub": [
+   "cos",
+   "he",
+   "xgal",
+   "ism"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-12",
+  "d": "2027-01-31",
+  "dt": "Apply via AJO by Jan 31, 2027",
+  "e": "Postdocs with the Technion astrophysics and cosmology group (cosmology and dark matter, X-ray astronomy and GRB detectors, supernovae and gravitational-wave sources, AGN, interstellar medium), combining independent and collaborative research.",
+  "f": "Technion – Israel Institute of Technology, Physics Department",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "technion-astrophysics-cosmology-postdocs-2027",
+  "n": "Technion: Postdoctoral fellowships in astrophysics and cosmology",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33649",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33649",
+  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -14690,38 +14789,6 @@
   ],
   "u": "https://aas.org/jobregister/ad/118861d9",
   "unv": "AAS Job Register ad blocks automated access (HTTP 403); details confirmed on Vanderbilt's own postdoc listing (vanderbilt.edu/postdoc, id 952) on Nov 30, 2026. Start date and salary figure not stated. aas.org blocked automated access (HTTP 403 \"Just a moment\" check) again on Dec 7, 2026, so the page was not reread. Search copies of the ad on Dec 7, 2026 still give the Dec 15, 2026 deadline.",
-  "us": false
- },
- {
-  "a": "up to 4 years, split between two Via partner institutions",
-  "added": "2026-09-30",
-  "asub": [
-   "xgal",
-   "galac",
-   "he",
-   "star"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-07",
-  "d": "2026-12-11",
-  "dt": "Dec 11, 2026, 23:59:59 Eastern",
-  "e": "Astrophysics enabled by the Via spectroscopic survey (stellar streams, dwarf galaxies, cold gas, transients). PhD 2024-2027; 1-2 positions.",
-  "f": "Stanford University Via Project (partners: Carnegie Observatories, CfA, Yale)",
-  "fields": [
-   "astro"
-  ],
-  "id": "via-project-via-postdoctoral-fellowship",
-  "n": "Via Project: Via Postdoctoral Fellowship",
-  "nfit": "High",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32740",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32740",
   "us": false
  },
  {
