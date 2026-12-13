@@ -4689,6 +4689,28 @@
   ]
  },
  {
+  "id": "fj-marietta-blau-cms-tracker-academy-scientist",
+  "n": "Marietta Blau Institute (Austrian Academy of Sciences): Academy Scientist in the CMS Group",
+  "f": "Marietta Blau Institute for Particle Physics, Austrian Academy of Sciences (Vienna)",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Applications open until Jan 31, 2027",
+  "a": "Minimum EUR 71,079.54 per year gross (from Jan 1, 2027); 5-year contract with an option to apply for tenure assessment",
+  "e": "Research scientist post in the institute's CMS group, leading CMS Tracker detector, reconstruction and performance work for the HL-LHC and building an independent research program. Requires a PhD in physics or a related field and detector, tracking or reconstruction experience; no citizenship limit stated.",
+  "u": "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje",
+  "unv": "An Academy Scientist post (staff-scientist track with a tenure option), not a professorship; start date not stated.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-13",
+  "added": "2026-12-13",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
   "id": "fj-mcdaniel-college-asst-prof-of-astronomy-astrophysics",
   "n": "McDaniel College: Asst Prof of Astronomy/Astrophysics",
   "f": "Dept. of Physics, McDaniel College",
@@ -17868,8 +17890,7 @@
   "n": "UT Austin: Postdoctoral Fellow, Quantum Information Science (Quantum Information Center)",
   "f": "University of Texas at Austin, Quantum Information Center and Texas Quantum Institute",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-12",
+  "s": "rolling",
   "dt": "Full consideration by Dec 12, 2026; considered until filled",
   "a": "$70,000 (listed salary range); two years, renewable for a third; research/travel budget; starts summer or fall 2027",
   "e": "Theory postdocs in quantum information, computation, complexity, quantum dynamics and many-body physics with the QIC (Aaronson, Hunter-Jones, Ippoliti, Kretschmer), affiliated with Physics and Computer Science. No citizenship limit stated.",
@@ -17879,11 +17900,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-07",
+  "checked": "2026-12-13",
   "added": "2026-11-06",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "utah-physics-astronomy-reu-2027",

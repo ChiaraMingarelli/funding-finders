@@ -10750,6 +10750,36 @@
   "us": false
  },
  {
+  "a": "Minimum EUR 71,079.54 per year gross (from Jan 1, 2027); 5-year contract with an option to apply for tenure assessment",
+  "added": "2026-12-13",
+  "aud": [
+   "ng"
+  ],
+  "c": "Faculty job",
+  "checked": "2026-12-13",
+  "d": "2027-01-31",
+  "dt": "Applications open until Jan 31, 2027",
+  "e": "Research scientist post in the institute's CMS group, leading CMS Tracker detector, reconstruction and performance work for the HL-LHC and building an independent research program. Requires a PhD in physics or a related field and detector, tracking or reconstruction experience; no citizenship limit stated.",
+  "f": "Marietta Blau Institute for Particle Physics, Austrian Academy of Sciences (Vienna)",
+  "fields": [
+   "ppx",
+   "inst"
+  ],
+  "id": "fj-marietta-blau-cms-tracker-academy-scientist",
+  "n": "Marietta Blau Institute (Austrian Academy of Sciences): Academy Scientist in the CMS Group",
+  "nfit": "Low",
+  "nom": false,
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3241191",
+  "stages": [
+   "fj"
+  ],
+  "u": "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje",
+  "unv": "An Academy Scientist post (staff-scientist track with a tenure option), not a professorship; start date not stated.",
+  "us": false
+ },
+ {
   "a": "Assistant Professor, tenure-track",
   "added": "2026-10-01",
   "aud": [
@@ -29851,9 +29881,9 @@
    "ap"
   ],
   "c": "Group postdoc",
-  "checked": "2026-11-30",
-  "d": "2026-12-12",
-  "dt": "Quantiki lists Dec 12, 2026; the NTU posting shows no closing date",
+  "checked": "2026-12-13",
+  "d": null,
+  "dt": "Last listed deadline Dec 12, 2026 (Quantiki); the NTU posting showed no closing date",
   "e": "Postdoc in a new group designing and deploying geometrically motivated quantum circuits (e.g. double-bracket algorithms) for preparing low-energy many-body states on commercial hardware. PhD required; no citizenship limits stated.",
   "f": "Nanyang Technological University, Singapore (Marek Gluza)",
   "fields": [
@@ -29865,13 +29895,13 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "watch",
   "src": "other:quantiki-ntu-gluza",
   "stages": [
    "pd"
   ],
   "u": "https://ntu.wd3.myworkdayjobs.com/Careers/job/NTU-Main-Campus-Singapore/Research-Fellow--Quantum-Circuits-_R00024438",
-  "unv": "Deadline comes from the Quantiki listing (not found in Quantiki's first listing pages on Nov 30, 2026); NTU's Workday posting (posted May 11, 2026, still live on Nov 30, 2026) gives no end date. Workday returned an HTTP 429 security check on Dec 7, 2026.",
+  "unv": "Deadline came from the Quantiki listing; NTU's Workday posting gave no end date. On Dec 13, 2026 Workday returned HTTP 429 and the posting could not be checked, and the post no longer appears on Quantiki's first listing page.",
   "us": false
  },
  {
@@ -42100,8 +42130,8 @@
    "ap"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-07",
-  "d": "2026-12-12",
+  "checked": "2026-12-13",
+  "d": null,
   "dt": "Full consideration by Dec 12, 2026; considered until filled",
   "e": "Theory postdocs in quantum information, computation, complexity, quantum dynamics and many-body physics with the QIC (Aaronson, Hunter-Jones, Ippoliti, Kretschmer), affiliated with Physics and Computer Science. No citizenship limit stated.",
   "f": "University of Texas at Austin, Quantum Information Center and Texas Quantum Institute",
@@ -42115,7 +42145,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33317",
   "stages": [
    "pd"
