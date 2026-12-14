@@ -839,6 +839,28 @@
   "d": null
  },
  {
+  "id": "astrotech-summer-school-2027",
+  "n": "AstroTech Summer School 2027 (astronomical instrumentation)",
+  "f": "UC Observatories Institute for Scientist & Engineer Educators (ISEE), UC Berkeley",
+  "c": "Training",
+  "s": "open",
+  "d": "2027-02-05",
+  "dt": "Apply by Feb 5, 2027 (application, unofficial transcripts and reference questionnaire); school June 21-25, 2027 at UC Berkeley",
+  "a": "Free: no fees, free shared hotel lodging, economy airfare if requested, and a $200 ground-transport stipend",
+  "e": "Five-day in-person workshop at UC Berkeley in which undergraduate and graduate students interested in astronomical instrumentation design and build a spectrograph. Applicants must be studying or working in the United States; U.S. citizenship is not required.",
+  "u": "https://uc-isee.org/astrotech/",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "ug",
+   "gr"
+  ]
+ },
+ {
   "id": "asu-simons-cosmic-magnetism-postdoc",
   "n": "Arizona State University: Postdoctoral Research Scholar, Targeted Simons Research Group on Cosmic Magnetism",
   "f": "Arizona State University, Department of Physics (Vachaspati group; Simons Foundation)",
@@ -860,6 +882,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "asu-templeton-nature-of-time-theory-postdocs",
+  "n": "Arizona State University: Postdoctoral Research Scholars in Theoretical Physics (Templeton project on the nature of time)",
+  "f": "Arizona State University, Department of Physics",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-11",
+  "dt": "INSPIRE deadline Jan 11, 2027; start Sep 1, 2027",
+  "a": "Two positions; two years with a possible third year; full-time fiscal-year appointment with travel and computing support (salary not stated)",
+  "e": "Two theory postdocs funded by a Templeton Foundation grant, \"A Modern Investigation into the Nature of Time\", with Damien Easson, Maulik Parikh and Frank Wilczek in Tempe. Applicants must be within five years of the PhD; on-site work required; no citizenship limit stated.",
+  "u": "https://apply.interfolio.com/198927",
+  "unv": "Details are from the INSPIRE listing; the Interfolio page loads its text with JavaScript and could not be read. Salary is not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "atnf-2027apr-semester",
@@ -2099,6 +2144,28 @@
   ]
  },
  {
+  "id": "charles-u-prague-physics-phd-f1-2027",
+  "n": "Charles University / Czech Academy of Sciences (Prague): PhD positions in astrophysics, cosmology and gravity, Fall 2027",
+  "f": "Charles University (Institute of Theoretical Physics, Astronomical Institute) with Czech Academy of Sciences institutes",
+  "c": "Graduate program",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Online applications open Dec 15, 2026; deadline Jan 15, 2027; positions start Fall 2027",
+  "a": "Four-year funded PhD (government stipend plus grant or institutional funding; amount not stated); symbolic tuition for foreign students",
+  "e": "Multiple four-year PhD positions in astronomy and astrophysics, cosmology, astroparticle physics, gravity, string theory, mathematical physics and atomic and molecular physics, in theory, observation and instrumentation. Open to candidates of any nationality.",
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/11/phd-positions-in-theory-and-observations-prague-czechia/",
+  "unv": "The program page (mff.cuni.cz/en/physicsphd/f1/program-overview) says 2027 projects are published on Dec 15, 2026 but did not yet show the Jan 15, 2027 deadline on Dec 14; the deadline comes from the Hyperspace post. Stipend amount not stated.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "charles-u-prague-postdoc-bsm-eft-graf",
   "n": "Charles University (Prague): Postdoc in theoretical particle physics (Graf group)",
   "f": "Charles University, Institute of Particle and Nuclear Physics (Lukas Graf)",
@@ -2727,6 +2794,28 @@
   "d": null
  },
  {
+  "id": "desy-summer-student-programme-2027",
+  "n": "DESY Summer Student Programme 2027",
+  "f": "Deutsches Elektronen-Synchrotron DESY (Hamburg and Zeuthen, Germany)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Applications open until Jan 31, 2027; programme runs July 20 – Sep 9, 2027 (full attendance required)",
+  "a": "Salary of €28.50 per day, free DESY Hostel accommodation, and at least partial reimbursement of travel costs",
+  "e": "A 7.5-week research stay at DESY in photon science, accelerators, particle physics or astroparticle physics, with lectures, for students with at least three years of university study in physics, related sciences or computing (about to finish a Bachelor's or enrolled in a Master's; no one holding a Master's by summer 2027). Applicants must stay enrolled at their university for the whole programme; students from outside the EU/EEA need a German work permit, for which DESY asks for passport and enrolment documents.",
+  "u": "https://summerstudents.desy.de/",
+  "unv": "The share of projects in each research area and whether DESY covers full travel costs for applicants from outside Europe were not stated (the page says at least partial reimbursement).",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "ug"
+  ]
+ },
+ {
   "id": "desy-zeuthen-lattice-theory-postdoc-2027",
   "n": "DESY Zeuthen: Postdoc in theoretical particle physics (lattice gauge theory)",
   "f": "DESY, Zeuthen Particle Physics Theory group",
@@ -3221,6 +3310,28 @@
   ]
  },
  {
+  "id": "eso-summer-research-programme-2027",
+  "n": "ESO Summer Research Programme 2027",
+  "f": "European Southern Observatory (ESO)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Apply by Jan 31, 2027, 23:59 CET through the ESO Recruitment Portal (the reference letter is due the same day); the programme runs June 28 - Aug 6, 2027",
+  "a": "Fully funded: travel to and from Garching, shared accommodation arranged by ESO, and an allowance for accommodation and living costs",
+  "e": "Six-week research programme with astronomers at ESO Headquarters in Garching, Germany, for university students in STEM fields who have completed at least two years of their degree by June 30, 2027 and have not started a PhD (students with a finished bachelor's or master's may apply). Open to any nationality, with priority to nationals of ESO member states, Chile and Australia.",
+  "u": "https://www.eso.org/sci/meetings/2027/SummerResearch2027.html",
+  "unv": "The allowance amount is not stated.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "ug"
+  ]
+ },
+ {
   "id": "evn-call-april-2027",
   "n": "European VLBI Network (EVN) Call for Proposals, 1 April 2027 deadline",
   "f": "European VLBI Network / JIVE",
@@ -3485,6 +3596,28 @@
   "nfit": "Low",
   "checked": "2026-12-14",
   "added": "2026-10-01",
+  "stages": [
+   "fj"
+  ],
+  "d": null
+ },
+ {
+  "id": "fj-angelo-state-tt-asst-prof-physics",
+  "n": "Angelo State University: Assistant Professor of Physics (tenure-track)",
+  "f": "Department of Physics and Geosciences, Angelo State University (San Angelo, Texas)",
+  "c": "Faculty job",
+  "s": "rolling",
+  "dt": "Open until filled; posted Nov 9, 2026 (no review date stated); desired start Aug 23, 2027",
+  "a": "Assistant Professor, tenure-track; salary commensurate",
+  "e": "Teaching-focused tenure-track physics position with undergraduate research; preference for experimental materials physics (electronic materials, semiconductor devices, sensors or instrumentation), but all areas of physics are considered. PhD in physics, astronomy or a closely related field required by the start date.",
+  "u": "https://employment.angelo.edu/postings/8272",
+  "unv": "Salary not stated (commensurate). No citizenship limit stated in the posting.",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
   "stages": [
    "fj"
   ],
@@ -6394,6 +6527,28 @@
   ]
  },
  {
+  "id": "fj-uwa-senior-lecturer-gw-instrumentation",
+  "n": "University of Western Australia: Senior Lecturer in Physics (Gravitational Wave Instrumentation)",
+  "f": "Department of Physics, University of Western Australia (Crawley, WA); OzGrav node",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "Closing 11:55 pm AWST, Dec 15, 2026 (10:55 am US Eastern); interviews mid to late January 2027",
+  "a": "Level C (Senior Lecturer), AUD $149,909 to $172,441 a year plus up to 17% superannuation; full-time, tenurable",
+  "e": "Tenurable faculty post leading experimental research on gravitational-wave detector technology (OzGrav, LIGO, third-generation detectors, Gingin High Optical Power Facility) and teaching physics. Requires a PhD and an established research record in experimental GW detector technology; open to international applicants.",
+  "u": "https://internal.jobs.uwa.edu.au/jobs/senior-lecturer-physics-gravitational-wave-instrumentation-crawley-wa-australia",
+  "unv": "Senior Lecturer (Level C) is a mid-career rank; the ad says tenurable rather than tenure-track. Found via lisamission.org.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
   "id": "fj-uwm-open-rank-gravitation-cosmology-astro",
   "n": "University of Wisconsin-Milwaukee: Open-Rank Faculty, Gravitation, Cosmology, Astronomy and Astrophysics",
   "f": "University of Wisconsin-Milwaukee, Department of Physics and Astronomy",
@@ -7970,6 +8125,29 @@
   ]
  },
  {
+  "id": "icts-tifr-postdoctoral-program-2027-fall",
+  "n": "ICTS-TIFR (Bengaluru): Postdoctoral Program 2027, Fall Cycle",
+  "f": "International Centre for Theoretical Sciences, Tata Institute of Fundamental Research (ICTS-TIFR)",
+  "c": "Fellowship",
+  "s": "open",
+  "d": "2026-12-23",
+  "dt": "AJO deadline 2026/12/24 00:30 (enforced); reference letters by 2026/12/27 00:30",
+  "a": "Two-year appointment, third year possible after review; pay per funding-agency norms; housing or HRA and medical benefits. Start Sep 1, 2027 (negotiable). CALIBRE fellows: up to Rs 1,25,000 a month plus up to Rs 3,00,000 a year research/travel support",
+  "e": "In-house postdoctoral positions in theoretical sciences at ICTS: statistical, condensed-matter and biological physics, string theory and QFT, astrophysical relativity (ICTS groups are in the LIGO Scientific Collaboration), cosmology, mathematics and fluid dynamics; applicants send a two-page research proposal. This cycle also offers one Simons cosmic-magnetism postdoc, the Vaish prize fellowship, CALIBRE (AI in biology) and a Monsoon Mission post; no citizenship limit is stated for these, but the N-PDF endorsement route is for Indian citizens only.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33081",
+  "unv": "Regular stipend amount not stated (per funding-agency norms); selection depends on available funding. The AJO time zone for the 00:30 Dec 24 deadline is not stated, so d is set to Dec 23.",
+  "us": false,
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "ifae-barcelona-atlas-postdoc-2026",
   "n": "IFAE Barcelona: Postdoctoral Position in Hadron Collider Physics with ATLAS",
   "f": "Institut de Física d'Altes Energies (IFAE), ATLAS group (Imma Riu, Tamara Vázquez Schröder)",
@@ -8937,6 +9115,28 @@
   ]
  },
  {
+  "id": "ista-phd-program-2027",
+  "n": "ISTA (Austria): Fully funded PhD Program, 2027 intake",
+  "f": "Institute of Science and Technology Austria (ISTA) Graduate School",
+  "c": "Graduate program",
+  "s": "open",
+  "d": "2027-01-08",
+  "dt": "Applications due Jan 8, 2027, 3:00 pm CET; reference letters due Jan 12, 2027; program starts Sep 15, 2027",
+  "a": "Fully funded PhD position with salary and social security coverage (amount not stated)",
+  "e": "Interdisciplinary PhD program with lab rotations before choosing a supervisor, covering physics (including quantum science), mathematics, computer science, chemistry and materials, biology, neuroscience and earth science. Open to applicants with a bachelor's or master's degree; no citizenship limit stated.",
+  "u": "https://phd.ista.ac.at/phd-application-admission/",
+  "unv": "Salary figure not stated on the admission page. Found via Quantiki.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "gr"
+  ]
+ },
+ {
   "id": "ista-serbyn-nonequilibrium-quantum-matter-postdoc",
   "n": "ISTA: Postdoctoral position in nonequilibrium quantum matter (Serbyn group)",
   "f": "Institute of Science and Technology Austria (ISTA)",
@@ -9793,6 +9993,30 @@
   "d": null
  },
  {
+  "id": "lambda-research-grant-program",
+  "n": "Lambda Research Grant Program (GPU cloud credits)",
+  "f": "Lambda",
+  "c": "Compute",
+  "s": "rolling",
+  "dt": "Rolling: applications are accepted on a rolling basis through the form on the program page",
+  "a": "Lambda GPU cloud credits; the amount is not stated on the program pages",
+  "e": "Lambda GPU cloud credits for research projects that need compute, mainly in AI and machine learning. Recipients range from university labs to independent researchers; no citizenship or country limits are stated.",
+  "u": "https://lambda.ai/research",
+  "unv": "The program pages read (lambda.ai/research and Lambda's report on grant recipients) give no award size or formal eligibility rules; the application form itself was not read.",
+  "us": false,
+  "nom": false,
+  "pt": "other",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "pd",
+   "gr"
+  ],
+  "d": null
+ },
+ {
   "id": "lancaster-open-quantum-systems-cosmology-postdoc",
   "n": "Lancaster University: Postdoctoral Research Associate in Mathematical Physics",
   "f": "Lancaster University, School of Physics and Astronomy (David Sloan)",
@@ -10350,6 +10574,29 @@
   "nfit": "Medium",
   "checked": "2026-12-14",
   "added": "2026-12-03",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "loreal-usa-for-women-in-science-2027",
+  "n": "L'Oréal USA For Women in Science Fellowship (2027)",
+  "f": "L'Oréal USA, administered by AAAS",
+  "c": "Fellowship",
+  "s": "open",
+  "d": "2027-02-12",
+  "dt": "Applications due Feb 12, 2027, 5:00 pm Eastern; awardees must be available for the awards week in November 2027",
+  "a": "Research grant (amount not stated on the application portal); five awards a year",
+  "e": "Grants for five women postdoctoral scientists a year in the life and physical/material sciences, engineering and technology, computer science and mathematics, who must have a conferred PhD, have started a postdoc by Jan 31, 2027, remain postdocs through the fellowship year, be at a US institution and do the research in the US, and commit at least 20 hours to supporting women and girls in science. US citizens and permanent residents only; faculty are not eligible.",
+  "u": "https://aaas.secure-platform.com/lorealfwis",
+  "unv": "The award amount is not given on the AAAS application portal; the AAAS program page (aaas.org) returned 'Forbidden' to automated access, and the L'Oréal USA page still describes the 2026 cycle.",
+  "us": true,
+  "nom": false,
+  "pt": "prize",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
   "stages": [
    "pd"
   ]
@@ -11098,6 +11345,27 @@
   "stages": [
    "ug",
    "gr"
+  ]
+ },
+ {
+  "id": "mpia-summer-internship-2027",
+  "n": "MPIA Summer Internship 2027 (Heidelberg)",
+  "f": "Max Planck Institute for Astronomy (MPIA)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-01-14",
+  "dt": "All documents due Jan 14, 2027, 11:59 CET in the online system (one reference letter arranged separately); internships usually run between May and September",
+  "a": "Salary of about 1,000 EUR/month net with social benefits, travel costs supported; up to three months",
+  "e": "Fully funded research or instrument-development internship of up to three months at MPIA in Heidelberg for bachelor's and master's students from any country; students already in a PhD program or who finished a master's in 2025 or earlier are not eligible. Non-EU bachelor's students must still be enrolled until the internship ends and have four completed semesters when it starts (visa rules).",
+  "u": "https://www.mpia.de/en/careers/internships/summer",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "ug"
   ]
  },
  {
@@ -13979,6 +14247,31 @@
   ]
  },
  {
+  "id": "sagan-summer-workshop-2027",
+  "n": "Sagan Summer Workshop 2027: Exoplanet Masses in the Era of Gaia and Extreme Precision Radial Velocities",
+  "f": "NASA Exoplanet Science Institute (NExScI), Caltech/IPAC",
+  "c": "Training",
+  "s": "watch",
+  "dt": "Registration and travel-support applications open in early February 2027; travel-support applications and recommendation letters are due in early March 2027 (exact date not posted); in-person registration closes 4 pm PT on July 13, 2027.",
+  "a": "No registration fee; limited travel support covers local expenses (hotel, per diem) but not airfare. Workshop July 19-23, 2027, in Pasadena, CA, and online.",
+  "e": "Annual hybrid workshop with talks and hands-on sessions, in 2027 on measuring exoplanet masses with astrometry (Gaia DR4) and radial velocities. It is aimed at advanced undergraduates, graduate students and postdocs, but all career stages may attend; no citizenship limits are stated.",
+  "u": "https://nexsci.caltech.edu/workshop/2027/",
+  "unv": "Registration and travel-support applications are not open yet; the page (read Dec 14, 2026) gives only 'early February' and 'early March', so no deadline is set. Eligibility rules for travel support are not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "other",
+  "region": "US",
+  "nfit": "Medium",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "ug",
+   "gr",
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "sandia-699304-trapped-ion-quantum-computing-pd",
   "n": "Sandia National Laboratories: Postdoctoral Appointee, Quantum Computing (trapped ions), Onsite",
   "f": "Sandia National Laboratories, Photonic Microsystems Technologies Department",
@@ -14225,6 +14518,29 @@
   "nfit": "Low",
   "checked": "2026-12-14",
   "added": "2026-11-12",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "sherbrooke-kourtis-neutral-atom-quantum-ai-postdoc",
+  "n": "Université de Sherbrooke: Postdoc in quantum AI with neutral-atom arrays (Kourtis group, with PASQAL)",
+  "f": "Université de Sherbrooke, Institut quantique; Prof. Stefanos Kourtis (NonTrivial group)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2026-12-17",
+  "dt": "Application deadline Dec 17, 2026 (by email)",
+  "a": "Competitive pay (amount not stated)",
+  "e": "Postdoc developing quantum simulation, quantum machine learning and optimization algorithms for neutral-atom quantum computers in partnership with PASQAL. Requires a PhD in quantum information theory, theoretical physics or theoretical computer science; no citizenship limit stated.",
+  "u": "https://quantiki.org/position/quantum-artificial-intelligence-neutral-atom-arrays",
+  "unv": "The group website (nontrivial.ca) does not show the posting, so details come from the Quantiki ad; salary, start date and term not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
   "stages": [
    "pd"
   ]
@@ -15148,6 +15464,28 @@
   "added": "2026-11-20",
   "stages": [
    "pd"
+  ]
+ },
+ {
+  "id": "tasi-2027-quantum-fields-strings-geometry",
+  "n": "TASI 2027: Quantum Fields, Strings, and Geometry",
+  "f": "University of Colorado Boulder, Department of Physics (NSF-supported)",
+  "c": "Summer program",
+  "s": "open",
+  "d": "2027-03-02",
+  "dt": "Applications due Mar 2, 2027, 5 pm MST; letters due Mar 6, 2027; school held June 7 – July 2, 2027 in Boulder",
+  "a": "Rooms and meals in university dormitories at reasonable rates; TASI typically gives some subsidy for student expenses, but students usually need partial support from other sources, especially for travel",
+  "e": "Four-week lecture school (Theoretical Advanced Study Institute) for advanced theoretical graduate students with some research experience in particle theory; preference goes to applicants who will not have their PhD before 2027.",
+  "u": "https://www.colorado.edu/physics/events/summer-intensive-programs/theoretical-advanced-study-institute-elementary-particle-physics-current",
+  "unv": "The page gives the Mar 2, 2027 deadline but also says 'The application for TASI 2027 is now closed', which appears to mean the form has not opened yet; the opening date and the subsidy amount are not stated.",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "gr"
   ]
  },
  {
@@ -16709,6 +17047,29 @@
   ]
  },
  {
+  "id": "uclouvain-cp3-particle-theory-postdocs-2027",
+  "n": "UCLouvain CP3: Three postdoctoral positions in particle theory",
+  "f": "Université catholique de Louvain, Centre for Cosmology, Particle Physics and Phenomenology (CP3)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-13",
+  "dt": "INSPIRE deadline Jan 13, 2027 (the ad text says apply by January 15); start fall 2027",
+  "a": "Three 2+1-year postdoctoral positions",
+  "e": "Postdocs in particle physics theory and phenomenology (effective field theories and their collider phenomenology, precision predictions, quantum-information observables, on-shell amplitudes) with Céline Degrande, Gauthier Durieux and Fabio Maltoni in Louvain-la-Neuve, Belgium. PhD no more than six years before the start; no citizenship limit stated.",
+  "u": "https://cp3.irmp.ucl.ac.be/job/123",
+  "unv": "The CP3 job page could not be reached on Dec 14, 2026 (connection reset); details are from the INSPIRE listing, whose deadline field (Jan 13) differs from the Jan 15 date in its text.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "ucm-madrid-oriti-quantum-gravity-postdoc",
   "n": "Universidad Complutense de Madrid: Postdoc in gravitational physics, quantum gravity and foundations",
   "f": "Universidad Complutense de Madrid, Department of Theoretical Physics",
@@ -18142,6 +18503,29 @@
   "nfit": "Low",
   "checked": "2026-12-14",
   "added": "2026-11-21",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "vanderbilt-cromartie-pulsar-timing-postdoc",
+  "n": "Vanderbilt University: Postdoctoral Scholar in Pulsar Timing (Cromartie group)",
+  "f": "Vanderbilt University, Department of Physics and Astronomy; Prof. Thankful Cromartie",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2026-12-15",
+  "dt": "Priority deadline 11:59 pm US Central, Dec 15, 2026 (one PDF by email plus three letters); later applications are accepted but may not get priority consideration",
+  "a": "Competitive salary and research budget with full benefits (amount not stated); one year from fall 2027 (start flexible), renewable for two more years",
+  "e": "Postdoc in pulsar timing within NANOGrav and the IPTA: timing and noise-analysis methods for radio and gamma-ray pulsar timing arrays, data pipelines for the Deep Synoptic Array, and observing programs on relativistic millisecond-pulsar binaries. PhD in physics, astronomy or equivalent required by the start date; Vanderbilt states it must follow current federal visa requirements.",
+  "u": "https://www.vanderbilt.edu/postdoc/prospective-postdocs/current-opportunities/?id=962",
+  "unv": "Read on Vanderbilt's postdoc opportunities page (posted Dec 10, 2026). Salary figure not stated. The AAS Job Register copy, if any, could not be checked (aas.org returned HTTP 403).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "High",
+  "checked": "2026-12-14",
+  "added": "2026-12-14",
   "stages": [
    "pd"
   ]
