@@ -7,7 +7,7 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-10",
+ "checked": "2026-12-14",
  "d": "2027-01-14",
  "dt": "Last date to apply Jan 14, 2027",
  "e": "IUCAA postdoctoral positions in astronomy and astrophysics, including extra positions in selected research areas listed on the IUCAA website each year. IUCAA takes part in AstroSat, SALT, LIGO-India and TMT.",
@@ -28,6 +28,6 @@
   "pd"
  ],
  "u": "https://www.lisamission.org/post-doctoral-positions-at-iucaa-in-pune/",
- "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed.",
+ "unv": "IUCAA's own website could not be reached (HTTP 503 and a TLS certificate error), so details come from the LISA Consortium posting of Dec 9, 2026; stipend, duration, eligibility and whether applicants propose their own research are not confirmed. The AAS Job Register ad it links to (aas.org/jobregister/ad/b6c2d79d) returned an HTTP 403 \"Just a moment\" check on Dec 14, 2026, so it was not read.",
  "us": false
 }

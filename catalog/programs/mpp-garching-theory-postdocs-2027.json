@@ -10,9 +10,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-07",
- "d": "2026-12-13",
- "dt": "Priority to applications received before Dec 13, 2026",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "Priority to applications received before Dec 13, 2026; the application form is still open and no closing date is stated",
  "e": "Postdoctoral appointments in theoretical particle physics, BSM, amplitudes, string theory, astroparticle physics, cosmology and gravitational theories. Apply through the MPP portal.",
  "f": "Max Planck Institute for Physics, Theory Department",
  "fields": [
@@ -26,12 +26,12 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "inspire:3227082",
  "stages": [
   "pd"
  ],
  "u": "https://apply.mpp.mpg.de/TH-2027/",
- "unv": "Salary and term not stated.",
+ "unv": "Salary and term not stated. INSPIRE closed its listing at the Dec 13, 2026 priority date; the MPP application page (read Dec 14, 2026) still has its upload form and states no closing date.",
  "us": false
 }

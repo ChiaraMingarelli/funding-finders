@@ -5,9 +5,9 @@
   "yale"
  ],
  "c": "Summer program",
- "checked": "2026-12-07",
- "d": "2027-01-11",
- "dt": "US students apply through the University of Michigan CERN REU portal linked from home.cern; the summer 2027 deadline is Jan 11, 2027, 11:59 pm ET.",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "The University of Michigan CERN REU, the route for US students linked from home.cern, says (Dec 14, 2026) it does not have the funding to run in 2027; its summer 2028 portal is expected to open around November 2027. The Jan 11, 2027 deadline listed earlier no longer applies.",
  "e": "US students apply to the CERN Summer Student Programme through the University of Michigan-CERN REU (NSF-supported): undergraduates majoring in physics, engineering, math or computer science who keep undergraduate status for the whole program. US citizens and permanent residents only.",
  "f": "CERN",
  "fields": [
@@ -19,11 +19,11 @@
  "id": "cern-summer-student-programme-us-applicants",
  "n": "CERN Summer Student Programme (US applicants)",
  "nom": false,
- "s": "open",
+ "s": "watch",
  "stages": [
   "ug"
  ],
  "u": "https://home.cern/summer-student-programme/",
- "unv": "The CERN stipend terms in a are from CERN's general programme page; how they apply to UM-CERN REU participants was not checked.",
+ "unv": "Whether US students may instead apply to CERN's own 2027 call (SUMM-2027, listed on careers.cern for member and non-member state nationals) was not confirmed; home.cern still tells US students to apply through the UM-CERN REU. The CERN stipend terms in a are from CERN's general programme page.",
  "us": true
 }

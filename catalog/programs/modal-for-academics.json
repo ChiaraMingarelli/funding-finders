@@ -1,5 +1,5 @@
 {
- "a": "Up to $10k serverless GPU credits",
+ "a": "Up to $20k of Modal compute credits; the amount depends on university affiliation, publication history and project quality",
  "added": "2026-09-28",
  "aud": [
   "radar",
@@ -7,10 +7,10 @@
   "ap"
  ],
  "c": "Compute",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "d": null,
- "dt": "Apply form on page",
- "e": "Serverless GPU credits for academic research projects, useful for bursty ML training such as simulation-based inference.",
+ "dt": "Apply any time through the form on the page; credits last until the conference submission results are final",
+ "e": "Modal compute credits (including GPUs) for academic research. Graduate students, postdocs and professors in academic labs working on submissions to select conferences that need compute may apply; undergraduates are not eligible.",
  "f": "Modal",
  "fields": [
   "ds",
@@ -20,14 +20,17 @@
  "n": "Modal for Academics",
  "nfit": "Medium",
  "nom": false,
+ "pt": "other",
  "region": "US",
  "s": "rolling",
  "src": "other:modal-academics",
  "stages": [
   "tt",
-  "ten"
+  "ten",
+  "pd",
+  "gr"
  ],
  "u": "https://modal.com/academics",
- "unv": "The page shows a sign-up form ('Sign up to hear about our grant programs') and mentions up to $10k of credits; cadence and eligibility not stated",
+ "unv": "Which conferences qualify is not listed; no country limits are stated.",
  "us": false
 }

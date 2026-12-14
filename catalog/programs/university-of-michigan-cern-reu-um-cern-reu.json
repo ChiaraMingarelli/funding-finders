@@ -5,9 +5,9 @@
   "yale"
  ],
  "c": "Summer program",
- "checked": "2026-12-07",
- "d": "2027-01-11",
- "dt": "Summer 2027 application portal is open; apply by Jan 11, 2027",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "No 2027 program: on Dec 14, 2026 the program page says there is no funding to run it in 2027; the portal for the summer 2028 program is expected to open around November 2027.",
  "e": "US citizens or permanent residents in a bachelor's program (physics, engineering, CS), typically between 3rd and 4th year. This is the main route for US undergrads to work at CERN.",
  "f": "University of Michigan (NSF-supported)",
  "fields": [
@@ -17,10 +17,11 @@
  "id": "university-of-michigan-cern-reu-um-cern-reu",
  "n": "University of Michigan CERN REU (UM-CERN-REU)",
  "nom": false,
- "s": "open",
+ "s": "watch",
  "stages": [
   "ug"
  ],
  "u": "https://cern-reu.physics.lsa.umich.edu/home",
+ "unv": "The Jan 11, 2027 deadline listed earlier no longer applies; the program page now says the 2027 program will not run for lack of funding.",
  "us": true
 }

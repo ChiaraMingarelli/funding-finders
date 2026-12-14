@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Summer program",
- "checked": "2026-12-07",
- "d": null,
- "dt": "Pre-registration dates are not announced yet (the event page says 'to be announced soon'); school July 4-30, 2027",
+ "checked": "2026-12-14",
+ "d": "2027-02-28",
+ "dt": "Pre-registration opens Dec 16, 2026; apply by Feb 28, 2027; school July 4-30, 2027",
  "e": "Four-week in-person school (July 4-30, 2027) at Les Houches on gravitational-wave detection and science, limited to 55 participants. PhD and Master's students have priority, and early-career scientists may also apply; prior exposure to general relativity is recommended, and selection applies if oversubscribed.",
  "f": "MaNiTou organizers (Marseille, Nice, Toulouse GW groups) at the Ecole de Physique des Houches",
  "fields": [
@@ -25,12 +25,12 @@
  "nfit": "High",
  "nom": false,
  "region": "International",
- "s": "watch",
+ "s": "open",
  "src": "other:manitou-2027",
  "stages": [
   "gr"
  ],
  "u": "https://indico.in2p3.fr/event/39154/",
- "unv": "On Nov 30, 2026 the Indico page gives no pre-registration, selection or payment dates and no fee amount; the earlier Feb 20 to Apr 10 pre-registration window (given without a year) no longer appears.",
+ "unv": "Selection-result and payment dates and the fee amount are not announced yet (Dec 14, 2026).",
  "us": false
 }

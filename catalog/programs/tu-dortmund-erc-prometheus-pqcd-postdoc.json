@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-07",
- "d": "2026-12-13",
- "dt": "Preference for applications by December 13, 2026; open until filled",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "Preference to applications received before Dec 13, 2026; applications are accepted until the position is filled",
  "e": "ERC Starting Grant postdoc on precision QCD (parton showers, resummation, higher-order and multi-loop calculations) with development of the APOLLO shower in PYTHIA, start autumn 2027. Requires a PhD in particle physics by the start date; no citizenship limit stated.",
  "f": "TU Dortmund University, High-Energy Theory group (Christian Preuss)",
  "fields": [
@@ -20,12 +20,12 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "inspire:3231477",
  "stages": [
   "pd"
  ],
  "u": "https://inspirehep.net/jobs/3231477",
- "unv": "No host ad URL; INSPIRE listing used. Ad says the department 'expects to open' the position. Apply by email to preuss@cern.ch.",
+ "unv": "INSPIRE closed its listing at the Dec 13, 2026 preference date, but the ad text says applications are accepted until the position is filled; no host ad URL. Apply by email to preuss@cern.ch.",
  "us": false
 }

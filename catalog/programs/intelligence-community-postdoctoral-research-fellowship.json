@@ -1,5 +1,5 @@
 {
- "a": "$87,000 to $91,000/yr (incl. health insurance)",
+ "a": "$85,000 to $90,000/yr stipend (incl. health insurance stipend); relocation allowance up to $3,500",
  "added": "2026-09-29",
  "aud": [
   "yale",
@@ -8,9 +8,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-07",
- "d": null,
- "dt": "Last deadline Apr 1, 2026, 5 pm ET; the 2027 cycle is not posted yet",
+ "checked": "2026-12-14",
+ "d": "2027-02-28",
+ "dt": "Applications open Jan 1, 2027; due Feb 28, 2027, 11:59 pm ET (2027 cycle)",
  "e": "US citizens only; recent PhDs proposing research with an IC research advisor.",
  "f": "ODNI / ORISE",
  "fields": [
@@ -26,11 +26,10 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "watch",
+ "s": "open",
  "stages": [
   "pd"
  ],
- "u": "https://www.zintellect.com/Opportunity/Details/ICPD-2026",
- "unv": "2027 cycle not posted; on Dec 7, 2026 the ICPD-2026 page said the opportunity is closed, and the ICPD-2027 listing on Zintellect is still in draft status (applications not accepted) with a Feb 28, 2027 deadline; d stays null until the call opens.",
+ "u": "https://www.zintellect.com/Opportunity/Details/ICPD-2027",
  "us": true
 }

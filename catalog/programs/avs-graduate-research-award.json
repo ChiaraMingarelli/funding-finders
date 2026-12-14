@@ -5,9 +5,9 @@
   "ap"
  ],
  "c": "Prize",
- "checked": "2026-12-07",
- "d": null,
- "dt": "Last deadline May 18, 2026, 11:59 pm ET (all nomination material); the 2027 deadline is not posted yet.",
+ "checked": "2026-12-14",
+ "d": "2027-05-05",
+ "dt": "All nomination material due May 5, 2027, 11:59 pm ET (AVS National Student Awards procedures; no extensions)",
  "e": "Recognizes graduate students doing research in vacuum, surface, thin-film and interface science. No citizenship limits stated.",
  "f": "AVS",
  "fields": [
@@ -18,12 +18,12 @@
  "id": "avs-graduate-research-award",
  "n": "AVS Graduate Research Award (GRA)",
  "nom": false,
- "s": "watch",
+ "s": "open",
  "src": "other:avs-gra",
  "stages": [
   "gr"
  ],
  "u": "https://avs.org/awards-and-recognition/national-student-awards/graduate-research-award-gra/",
- "unv": "The 2027 deadline and the cash amount are not posted. The old award page URL now returns 404; the award page moved to the URL above.",
+ "unv": "The deadline is on the AVS National Student Awards procedures page, which covers the GRA; the GRA page itself gives no date. The cash amount is not posted.",
  "us": false
 }

@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Fellowship",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "d": "2027-01-17",
- "dt": "Jan 17, 2027 (INSPIRE deadline)",
+ "dt": "Jan 17, 2027 (INSPIRE deadline); the cluster page says the positions remain open until filled; start planned for the first half of 2027",
  "e": "Independent fellowships at the interface of particle physics, mathematics and computer science (algorithms, lattice field theory, event generators, quantum computing, machine learning), hosted at one of the cluster's partner institutions with two PI mentors. Needs a PhD in physics, computer science, mathematics or a related field; no citizenship limit stated.",
  "f": "Cluster of Excellence Color meets Flavor (Bonn, TU Dortmund, Siegen, Forschungszentrum Jülich)",
  "fields": [
@@ -28,6 +28,6 @@
   "pd"
  ],
  "u": "https://color-meets-flavor.de/about/career/ial-research-fellowship",
- "unv": "Deadline taken from INSPIRE 3238720; the cluster's own page was not opened.",
+ "unv": "The Jan 17, 2027 deadline comes from INSPIRE 3238720; the cluster page gives no date and says the positions remain open until filled.",
  "us": false
 }

@@ -1,5 +1,5 @@
 {
- "a": "$5,000 stipend for 10 weeks + $1,570 for food + $300 travel + campus housing (2026 terms)",
+ "a": "$5,150 stipend for 10 weeks + $1,620 for food + up to $400 travel + dorm housing (2027 terms)",
  "added": "2026-10-01",
  "asub": [
   "cos",
@@ -11,17 +11,17 @@
   "ast"
  ],
  "c": "Summer program",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "d": null,
- "dt": "Summer 2026 program ran May 18-July 24, 2026; a Summer 2027 project list is posted (dates given only as May-July 2027), but no deadline yet",
- "e": "US citizens, nationals or permanent residents only. WVU's Gravitational Waves and Cosmology Center hosts NANOGrav pulsar-timing and GW projects.",
+ "dt": "Summer 2027 program runs May 24 - July 30, 2027; no application deadline posted yet",
+ "e": "Ten-week NSF REU at West Virginia University in astrophysics and plasma physics (projects include pulsars, supernova remnants, magnetic reconnection and telescope commissioning) for physics or astronomy majors with a STEM GPA of 2.8 or above. US citizens, nationals or permanent residents only. WVU's Gravitational Waves and Cosmology Center hosts NANOGrav pulsar-timing and GW projects.",
  "f": "West Virginia University (NSF REU)",
  "fields": [
   "astro",
   "grav"
  ],
  "id": "wvu-astrophysics-reu",
- "n": "WVU Astrophysics REU",
+ "n": "WVU Astrophysics & Plasma Physics REU",
  "nfit": "High",
  "nom": false,
  "region": "US",
@@ -31,6 +31,6 @@
   "ug"
  ],
  "u": "https://gwac.wvu.edu/reu",
- "unv": "2027 deadline, exact dates and terms not posted: on Dec 7, 2026 the REU page still described the Summer 2026 program, and the new Summer 2027 projects page lists projects with dates shown as 'May xx-July xx, 2027'.",
+ "unv": "2027 application deadline and application link not posted: on Dec 14, 2026 the REU page (updated Dec 8, 2026) gave 2027 dates and terms but no deadline.",
  "us": true
 }

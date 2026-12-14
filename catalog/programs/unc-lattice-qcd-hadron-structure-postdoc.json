@@ -2,10 +2,11 @@
  "a": "Not listed; UNC gives the hiring range as dependent on qualifications",
  "added": "2026-10-07",
  "aud": [
-  "yale"
+  "yale",
+  "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "d": null,
  "dt": "Open until filled (INSPIRE listed Dec 1, 2026)",
  "e": "Lattice QCD calculations of parton distributions and hadron structure, and algorithm and software development on DOE leadership computers.",
@@ -16,6 +17,7 @@
  ],
  "id": "unc-lattice-qcd-hadron-structure-postdoc",
  "n": "UNC Chapel Hill: Postdoc in lattice QCD (hadron structure)",
+ "nfit": "Low",
  "nom": false,
  "pt": "group",
  "region": "US",

@@ -8,7 +8,7 @@
   "ast"
  ],
  "c": "Compute",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "d": null,
  "dt": "Applications accepted year-round",
  "e": "Year-round requests for time on Oak Ridge leadership-class supercomputers, aimed at preparing and scaling codes for INCITE or ALCC proposals and at application performance work. Requests are reviewed by the OLCF Resource Utilization Council and independent referees.",
@@ -29,5 +29,5 @@
   "ten"
  ],
  "u": "https://www.olcf.ornl.gov/for-users/getting-started/",
- "unv": "The OLCF page still quotes typical award sizes (15,000-20,000 node hours) for the retired Summit system, so the current award size is not confirmed; PI eligibility rules not stated on the page"
+ "unv": "On Dec 14, 2026 the OLCF getting-started page gave no award size (small allocations, up to 12 months, applications any time); PI eligibility rules not stated on the page"
 }

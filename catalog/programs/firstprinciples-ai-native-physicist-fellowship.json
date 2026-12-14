@@ -8,7 +8,7 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-11-30",
+ "checked": "2026-12-14",
  "d": null,
  "dt": "Last deadline Oct 31, 2026 (inaugural cohort starting Jan 2027); three cohorts a year (Jan, May, Sep) are planned but the next call is not posted yet",
  "e": "Twelve-month, remote, full-time fellowship that funds physicists to do their own research project using AI and to document their AI workflow openly. Open to senior postdocs, research scientists, junior faculty, independent researchers and strong late-stage PhD students; no citizenship limits stated.",
@@ -31,6 +31,6 @@
   "pd"
  ],
  "u": "https://www.firstprinciplesfoundation.org/programs",
- "unv": "The AJO 33114 deadline field still says Nov 7, 2026, but AJO is not taking applications itself and points to the foundation, whose program page says Oct 31, 2026. The foundation's program page returned HTTP 403 to automated requests on Dec 7, 2026.",
+ "unv": "The AJO 33114 deadline field still says Nov 7, 2026, but AJO is not taking applications itself and points to the foundation, whose program page (read Dec 14, 2026) still gives Oct 31, 2026 and no next call date.",
  "us": false
 }
