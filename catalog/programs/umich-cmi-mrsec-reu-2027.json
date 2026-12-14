@@ -1,0 +1,27 @@
+{
+ "added": "2026-12-14",
+ "aud": [
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "2027 program dates posted (May 24-July 31, 2027); application and deadline not posted yet",
+ "e": "Ten-week materials research program on semiconductors and 2D materials or sustainable polymers (computational, theoretical and experimental projects), run with other Michigan summer programs. Priority goes to students from non-research-intensive institutions; US citizens or permanent residents.",
+ "f": "University of Michigan Center for Materials Innovation (NSF MRSEC)",
+ "fields": [
+  "mat",
+  "dev"
+ ],
+ "id": "umich-cmi-mrsec-reu-2027",
+ "n": "University of Michigan CMI MRSEC REU (Summer 2027)",
+ "nom": false,
+ "s": "watch",
+ "src": "other:umich-cmi-mrsec-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://mrsec.umich.edu/education/",
+ "unv": "Stipend and application deadline are not stated on the page.",
+ "us": true
+}

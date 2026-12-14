@@ -1,0 +1,30 @@
+{
+ "a": "$650",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Travel",
+ "checked": "2026-12-14",
+ "d": "2027-03-21",
+ "dt": "Applications for the 2027 DAMOP Meeting open Jan 15, 2027 and close Mar 21, 2027 (do not apply before Jan 15)",
+ "e": "Travel awards to the DAMOP meeting for PhD students and researchers within three years of their PhD who present a talk or poster. Applicant and advisor must both be GFB members; one award per research group per year, and past GFB awardees from the previous two cycles are not eligible.",
+ "f": "APS Topical Group on Few-Body Systems and Multi-Particle Dynamics (GFB)",
+ "fields": [
+  "amo"
+ ],
+ "id": "aps-gfb-travel-awards-damop-2027",
+ "n": "APS GFB Travel Awards (2027 DAMOP Meeting)",
+ "nom": false,
+ "pt": "other",
+ "s": "open",
+ "src": "other:aps-gfb-travel",
+ "stages": [
+  "gr",
+  "pd"
+ ],
+ "u": "https://engage.aps.org/gfb/honors/gfb-travel-awards",
+ "unv": "The page is headed 2025-2026 cycle but gives the 2027 DAMOP application window. The same award also covers the Global Physics Summit (2027 deadline Oct 25, 2026, passed).",
+ "us": false
+}

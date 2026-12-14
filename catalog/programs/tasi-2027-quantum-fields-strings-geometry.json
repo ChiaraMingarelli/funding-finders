@@ -1,0 +1,30 @@
+{
+ "a": "Rooms and meals in university dormitories at reasonable rates; TASI typically gives some subsidy for student expenses, but students usually need partial support from other sources, especially for travel",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-14",
+ "d": "2027-03-02",
+ "dt": "Applications due Mar 2, 2027, 5 pm MST; letters due Mar 6, 2027; school held June 7 – July 2, 2027 in Boulder",
+ "e": "Four-week lecture school (Theoretical Advanced Study Institute) for advanced theoretical graduate students with some research experience in particle theory; preference goes to applicants who will not have their PhD before 2027.",
+ "f": "University of Colorado Boulder, Department of Physics (NSF-supported)",
+ "fields": [
+  "ppt"
+ ],
+ "id": "tasi-2027-quantum-fields-strings-geometry",
+ "n": "TASI 2027: Quantum Fields, Strings, and Geometry",
+ "nfit": "Low",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:tasi-2027",
+ "stages": [
+  "gr"
+ ],
+ "u": "https://www.colorado.edu/physics/events/summer-intensive-programs/theoretical-advanced-study-institute-elementary-particle-physics-current",
+ "unv": "The page gives the Mar 2, 2027 deadline but also says 'The application for TASI 2027 is now closed', which appears to mean the form has not opened yet; the opening date and the subsidy amount are not stated.",
+ "us": false
+}

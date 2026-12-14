@@ -1,0 +1,33 @@
+{
+ "a": "Synchrotron beam time",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Instrumentation",
+ "checked": "2026-12-14",
+ "d": "2027-02-17",
+ "dt": "Call opens Jan 6, 2027; proposals due Feb 17, 2027 and beam time requests due Mar 3, 2027 (11:59 pm EST). Run Apr 28-Jun 29, 2027",
+ "e": "Call for new proposals and beam time requests for x-ray beamlines at CHESS for the April-June 2027 run. A submitted proposal stays active for two years; some beamlines (MacCHESS and MSN-C) also take Rapid Access proposals.",
+ "f": "Cornell High Energy Synchrotron Source (CHESS)",
+ "fields": [
+  "cmx",
+  "mat",
+  "inst"
+ ],
+ "id": "chess-general-user-2027-2",
+ "n": "CHESS Proposals and Beam Time Requests – 2027 Spring Run (2027_2)",
+ "nom": false,
+ "pt": "other",
+ "s": "open",
+ "src": "other:chess-gup",
+ "stages": [
+  "tt",
+  "ten",
+  "pd",
+  "gr"
+ ],
+ "u": "https://www.chess.cornell.edu/users/chess-deadlines",
+ "unv": "The deadlines page does not state who may apply or whether beam time is free of charge for non-proprietary research."
+}

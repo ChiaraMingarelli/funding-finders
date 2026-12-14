@@ -1,0 +1,28 @@
+{
+ "a": "$600/week stipend (includes meal allowance), on-campus housing, travel reimbursement up to $500",
+ "added": "2026-12-14",
+ "aud": [
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "Application portal for 2027 is posted; deadline not shown. Program runs June 21-Aug 13, 2027",
+ "e": "Eight-week summer materials research program at UC San Diego's MRSEC (quantum metamaterials and chemical superlattices), run within the RIMSE summer schools with training on characterization instruments and a final presentation. For undergraduates.",
+ "f": "UC San Diego MRSEC (NSF)",
+ "fields": [
+  "mat",
+  "cmx",
+  "phot"
+ ],
+ "id": "ucsd-mrsec-reu-2027",
+ "n": "UC San Diego MRSEC Advanced Materials REU (Summer 2027)",
+ "nom": false,
+ "s": "open",
+ "src": "other:ucsd-mrsec-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://mrsec.ucsd.edu/reu/",
+ "unv": "No deadline is given on the REU page, and the 2027 application portal (ucsdmrsec.embark.com/apply/2027) needs JavaScript; citizenship requirements are not stated."
+}

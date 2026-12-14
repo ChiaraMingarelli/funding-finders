@@ -1,0 +1,27 @@
+{
+ "a": "$7,000 stipend ($700/week), housing, travel allowance up to $600 and a small meal allowance",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-14",
+ "d": "2027-02-05",
+ "dt": "Applications open Dec 1, 2026 on NSF ETAP; due Feb 5, 2027, 11:59 pm EST. Program runs June 20-Aug 28, 2027",
+ "e": "Ten-week research program in Seattle on quantum information science and engineering, from quantum algorithms, cryptography and complexity theory to quantum hardware; about 10 students. Applicants must be undergraduates (graduating seniors may apply) with at least one course in quantum information or quantum mechanics, and US citizens, US nationals or permanent residents.",
+ "f": "University of Washington (NSF REU site)",
+ "fields": [
+  "qp"
+ ],
+ "id": "uw-quantum-reu-2027",
+ "n": "Quantum@UW REU Program (Summer 2027)",
+ "nom": false,
+ "s": "open",
+ "src": "other:uw-quantum-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://quantumreu.cs.washington.edu/",
+ "us": true
+}

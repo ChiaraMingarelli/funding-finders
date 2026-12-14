@@ -1,0 +1,33 @@
+{
+ "a": "Competitive pay (amount not stated)",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-14",
+ "d": "2026-12-17",
+ "dt": "Application deadline Dec 17, 2026 (by email)",
+ "e": "Postdoc developing quantum simulation, quantum machine learning and optimization algorithms for neutral-atom quantum computers in partnership with PASQAL. Requires a PhD in quantum information theory, theoretical physics or theoretical computer science; no citizenship limit stated.",
+ "f": "Université de Sherbrooke, Institut quantique; Prof. Stefanos Kourtis (NonTrivial group)",
+ "fields": [
+  "qp",
+  "amo"
+ ],
+ "id": "sherbrooke-kourtis-neutral-atom-quantum-ai-postdoc",
+ "n": "Université de Sherbrooke: Postdoc in quantum AI with neutral-atom arrays (Kourtis group, with PASQAL)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "Canada",
+ "s": "open",
+ "src": "other:quantiki-sherbrooke-kourtis-qai-postdoc",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://quantiki.org/position/quantum-artificial-intelligence-neutral-atom-arrays",
+ "unv": "The group website (nontrivial.ca) does not show the posting, so details come from the Quantiki ad; salary, start date and term not stated.",
+ "us": false
+}

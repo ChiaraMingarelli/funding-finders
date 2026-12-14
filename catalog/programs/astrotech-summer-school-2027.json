@@ -1,0 +1,34 @@
+{
+ "a": "Free: no fees, free shared hotel lodging, economy airfare if requested, and a $200 ground-transport stipend",
+ "added": "2026-12-14",
+ "asub": [
+  "inst"
+ ],
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Training",
+ "checked": "2026-12-14",
+ "d": "2027-02-05",
+ "dt": "Apply by Feb 5, 2027 (application, unofficial transcripts and reference questionnaire); school June 21-25, 2027 at UC Berkeley",
+ "e": "Five-day in-person workshop at UC Berkeley in which undergraduate and graduate students interested in astronomical instrumentation design and build a spectrograph. Applicants must be studying or working in the United States; U.S. citizenship is not required.",
+ "f": "UC Observatories Institute for Scientist & Engineer Educators (ISEE), UC Berkeley",
+ "fields": [
+  "astro",
+  "inst"
+ ],
+ "id": "astrotech-summer-school-2027",
+ "n": "AstroTech Summer School 2027 (astronomical instrumentation)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:astrotech-2027",
+ "stages": [
+  "ug",
+  "gr"
+ ],
+ "u": "https://uc-isee.org/astrotech/",
+ "us": false
+}

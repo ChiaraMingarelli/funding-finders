@@ -1,0 +1,38 @@
+{
+ "a": "Salary of €28.50 per day, free DESY Hostel accommodation, and at least partial reimbursement of travel costs",
+ "added": "2026-12-14",
+ "asub": [
+  "he"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "ap",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-14",
+ "d": "2027-01-31",
+ "dt": "Applications open until Jan 31, 2027; programme runs July 20 – Sep 9, 2027 (full attendance required)",
+ "e": "A 7.5-week research stay at DESY in photon science, accelerators, particle physics or astroparticle physics, with lectures, for students with at least three years of university study in physics, related sciences or computing (about to finish a Bachelor's or enrolled in a Master's; no one holding a Master's by summer 2027). Applicants must stay enrolled at their university for the whole programme; students from outside the EU/EEA need a German work permit, for which DESY asks for passport and enrolment documents.",
+ "f": "Deutsches Elektronen-Synchrotron DESY (Hamburg and Zeuthen, Germany)",
+ "fields": [
+  "ppx",
+  "astro",
+  "inst",
+  "cmx"
+ ],
+ "id": "desy-summer-student-programme-2027",
+ "n": "DESY Summer Student Programme 2027",
+ "nfit": "Low",
+ "nom": false,
+ "region": "International",
+ "s": "open",
+ "src": "other:desy-summer-students-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://summerstudents.desy.de/",
+ "unv": "The share of projects in each research area and whether DESY covers full travel costs for applicants from outside Europe were not stated (the page says at least partial reimbursement).",
+ "us": false
+}

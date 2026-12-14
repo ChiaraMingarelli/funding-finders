@@ -1,0 +1,33 @@
+{
+ "a": "Research grant (amount not stated on the application portal); five awards a year",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ng",
+  "ap",
+  "ast"
+ ],
+ "c": "Fellowship",
+ "checked": "2026-12-14",
+ "d": "2027-02-12",
+ "dt": "Applications due Feb 12, 2027, 5:00 pm Eastern; awardees must be available for the awards week in November 2027",
+ "e": "Grants for five women postdoctoral scientists a year in the life and physical/material sciences, engineering and technology, computer science and mathematics, who must have a conferred PhD, have started a postdoc by Jan 31, 2027, remain postdocs through the fellowship year, be at a US institution and do the research in the US, and commit at least 20 hours to supporting women and girls in science. US citizens and permanent residents only; faculty are not eligible.",
+ "f": "L'Oréal USA, administered by AAAS",
+ "fields": [
+  "all"
+ ],
+ "id": "loreal-usa-for-women-in-science-2027",
+ "n": "L'Oréal USA For Women in Science Fellowship (2027)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "prize",
+ "region": "US",
+ "s": "open",
+ "src": "other:loreal-fwis",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://aaas.secure-platform.com/lorealfwis",
+ "unv": "The award amount is not given on the AAAS application portal; the AAAS program page (aaas.org) returned 'Forbidden' to automated access, and the L'Oréal USA page still describes the 2026 cycle.",
+ "us": true
+}

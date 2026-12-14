@@ -1,0 +1,36 @@
+{
+ "a": "No registration fee; limited travel support covers local expenses (hotel, per diem) but not airfare. Workshop July 19-23, 2027, in Pasadena, CA, and online.",
+ "added": "2026-12-14",
+ "asub": [
+  "exo"
+ ],
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Training",
+ "checked": "2026-12-14",
+ "d": null,
+ "dt": "Registration and travel-support applications open in early February 2027; travel-support applications and recommendation letters are due in early March 2027 (exact date not posted); in-person registration closes 4 pm PT on July 13, 2027.",
+ "e": "Annual hybrid workshop with talks and hands-on sessions, in 2027 on measuring exoplanet masses with astrometry (Gaia DR4) and radial velocities. It is aimed at advanced undergraduates, graduate students and postdocs, but all career stages may attend; no citizenship limits are stated.",
+ "f": "NASA Exoplanet Science Institute (NExScI), Caltech/IPAC",
+ "fields": [
+  "astro"
+ ],
+ "id": "sagan-summer-workshop-2027",
+ "n": "Sagan Summer Workshop 2027: Exoplanet Masses in the Era of Gaia and Extreme Precision Radial Velocities",
+ "nfit": "Medium",
+ "nom": false,
+ "pt": "other",
+ "region": "US",
+ "s": "watch",
+ "src": "other:nexsci-sagan-2027",
+ "stages": [
+  "ug",
+  "gr",
+  "pd"
+ ],
+ "u": "https://nexsci.caltech.edu/workshop/2027/",
+ "unv": "Registration and travel-support applications are not open yet; the page (read Dec 14, 2026) gives only 'early February' and 'early March', so no deadline is set. Eligibility rules for travel support are not stated.",
+ "us": false
+}

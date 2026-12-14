@@ -1,0 +1,29 @@
+{
+ "a": "FNR-funded PhD position (salary not stated)",
+ "added": "2026-12-14",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Graduate program",
+ "checked": "2026-12-14",
+ "d": "2027-01-15",
+ "dt": "Application deadline Jan 15, 2027 (per the Quantiki listing)",
+ "e": "Theoretical PhD at the interface of quantum measurement theory, quantum control and quantum metrology, funded by the Luxembourg National Research Fund. Requires an MSc in physics or equivalent and excellent English; no citizenship limit stated.",
+ "f": "Quantum Theory Group, University of Luxembourg; Adolfo del Campo",
+ "fields": [
+  "qp",
+  "amo"
+ ],
+ "id": "luxembourg-quantum-measurement-control-phd",
+ "n": "University of Luxembourg: Doctoral researcher in quantum measurement theory and control (del Campo group)",
+ "nom": false,
+ "s": "open",
+ "src": "other:quantiki-uni-lu-quantum-measurement-phd",
+ "stages": [
+  "gr"
+ ],
+ "u": "https://www.uni.lu/en/jobs/doctoral-researcher-in-quantum-measurements-theory-and-control/",
+ "unv": "The University of Luxembourg job page returned an empty bot-check response (HTTP 202) on Dec 14, 2026, so details come from the Quantiki listing; salary and start date not stated.",
+ "us": false
+}
