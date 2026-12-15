@@ -1204,38 +1204,6 @@
   "us": false
  },
  {
-  "a": "$71,491-$85,736 (UC postdoc scale)",
-  "added": "2026-11-21",
-  "asub": [
-   "exo",
-   "inst"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "Most recent review Nov 29, 2026; later applications reviewed if not yet filled; final date Dec 14, 2026",
-  "e": "Two-year postdoc in high-contrast imaging of exoplanets: adaptive optics, wavefront sensing and control, coronagraphy, and technology development for the Habitable Worlds Observatory, starting spring 2027. Open to PhDs with no more than 3 years of postdoctoral experience at start; no citizenship limits stated.",
-  "f": "UC Berkeley, Department of Astronomy (Bottom group)",
-  "fields": [
-   "astro",
-   "inst"
-  ],
-  "id": "berkeley-astro-high-contrast-imaging-postdoc",
-  "n": "UC Berkeley: Postdoctoral Scholar, High Contrast Imaging (Department of Astronomy)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:berkeley-JPF05608",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://aprecruit.berkeley.edu/JPF05608",
-  "unv": "Opened Nov 13, 2026. Group named only as 'Bottom group' on the posting.",
-  "us": false
- },
- {
   "a": "$71,491-$85,736 minimum",
   "added": "2026-10-17",
   "asub": [
@@ -5729,6 +5697,33 @@
   "us": false
  },
  {
+  "a": "MSCA European Postdoctoral Fellowship, 12 to 24 months",
+  "added": "2026-12-15",
+  "c": "Fellowship",
+  "checked": "2026-12-15",
+  "d": "2027-08-18",
+  "dt": "Imperial Physics application finalisation deadline Aug 18, 2027; the departmental process is open ahead of the 2027 MSCA call",
+  "e": "Imperial Physics invites researchers who want to apply for a 2027 Marie Skłodowska-Curie European Postdoctoral Fellowship hosted in the department to start its departmental process early. Open to any nationality meeting the MSCA mobility rules; Imperial Physics cannot host Global Fellowships.",
+  "f": "Imperial College London, Department of Physics",
+  "fields": [
+   "all"
+  ],
+  "id": "imperial-physics-msca-postdoctoral-fellowships-2027",
+  "n": "Imperial College London Physics: departmental support for MSCA Postdoctoral Fellowship applications (2027)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3241360",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.imperial.ac.uk/physics/opportunities/research-fellowships/",
+  "unv": "The official 2027 MSCA call (HORIZON-MSCA-2027-PF-01) dates were not checked; details from the INSPIRE record (read Dec 15, 2026).",
+  "us": false
+ },
+ {
   "a": "Three years from autumn 2027; salary not stated in the ad",
   "added": "2026-12-08",
   "asub": [
@@ -7057,9 +7052,9 @@
    "inst"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "Full consideration by end of 2026-12-14",
+  "checked": "2026-12-15",
+  "d": null,
+  "dt": "Full consideration by Dec 14, 2026; applications accepted until the posting is removed",
   "e": "Multiple postdocs on DESI data operations (spectroscopic pipeline, QA, imaging for Run 2) and/or characterization and commissioning of new CCD detectors for the DESI Run 2 upgrade, with time reserved for own DESI science; two-year appointment. Applicants need a recent PhD and under 3 years of paid postdoc experience; no citizenship limit stated.",
   "f": "Lawrence Berkeley National Laboratory, Physics Division",
   "fields": [
@@ -7073,7 +7068,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33479",
   "stages": [
    "pd"
@@ -7453,9 +7448,9 @@
    "star"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "Dec 14, 2026 (no TZ stated); Oct 5, 2026 for fellowship consideration",
+  "checked": "2026-12-15",
+  "d": "2026-12-16",
+  "dt": "Full consideration by Dec 14, 2026; the AJO listing accepts applications until Dec 16, 2026",
   "e": "EFTs, heavy-ion/QGP, neutrino and nuclear astrophysics, nuclear structure, perturbative QCD, few/many-body and quantum computing. PhD no earlier than Dec 2021; start Fall 2027.",
   "f": "Los Alamos National Laboratory, Theoretical Division T-2 (contacts Duff Neill, Ingo Tews)",
   "fields": [
@@ -13885,6 +13880,36 @@
   "us": false
  },
  {
+  "a": "£44,861 to £55,099; fixed term, full time; start October 2027 or earlier by arrangement",
+  "added": "2026-12-15",
+  "c": "Fellowship",
+  "checked": "2026-12-15",
+  "d": "2026-12-15",
+  "dt": "Apply by Dec 15, 2026 for full consideration; applications considered until the positions are filled",
+  "e": "Several postdoctoral fellowships at UCL's new institute working where quantum information meets gravity, including tests of the graviton, gravitationally mediated entanglement, levitated-oscillator experiments and postquantum classical gravity; fellows may pursue their own interests. No citizenship limit stated.",
+  "f": "University College London, David Potter Institute for Quantum Information and Spacetime (DPI-QIS)",
+  "fields": [
+   "qp",
+   "grav",
+   "amo",
+   "ppt"
+  ],
+  "id": "ucl-dpi-qis-postdoc-fellows-2027",
+  "n": "UCL DPI-QIS: Postdoctoral Research Fellows in Quantum Information and Spacetime",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:ucl-dpi-qis-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.ucl.ac.uk/mathematical-physical-sciences/dpi-qis/opportunities",
+  "unv": "Details from the Hyperspace@GU post of Dec 15, 2026; UCL's own page blocked automated access (HTTP 403), so the full ad and job reference were not seen.",
+  "us": false
+ },
+ {
   "a": "Two years; €2,500–3,500/month before tax plus travel and research allowance",
   "added": "2026-12-03",
   "asub": [
@@ -14459,9 +14484,9 @@
    "he"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "2026/12/14 23:59:59 (time zone not stated on page); submissions considered until the position is filled",
+  "checked": "2026-12-15",
+  "d": null,
+  "dt": "Review began Dec 14, 2026; submissions considered until the position is filled",
   "e": "NCN MAESTRO grant 'Elementary Particles in Curved Spacetime'; background in QFT, GR and mathematical physics, with links to the Simons Collaboration on Celestial Holography. Start Fall 2027.",
   "f": "University of Warsaw, Department of Physics, Chair of Quantum Mathematical Physics (posting by Northeastern University CoS/Physics, 'Taylor'; full name not given)",
   "fields": [
@@ -14474,7 +14499,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32880",
   "stages": [
    "pd"

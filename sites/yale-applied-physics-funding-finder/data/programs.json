@@ -3634,32 +3634,6 @@
   "us": false
  },
  {
-  "a": "Two years; salary under the Danish academic agreement",
-  "added": "2026-11-25",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "Deadline Dec 14, 2026",
-  "e": "Postdoc on ultrafast nonlinear optics in gas-filled hollow-core fibers and high-power near-infrared ultrafast sources. DTU may run open-source background checks for export-controlled technology.",
-  "f": "Technical University of Denmark, DTU Electro GasLab (Christos Markos, Yazhou Wang)",
-  "fields": [
-   "phot"
-  ],
-  "id": "dtu-8618-gas-photonics-postdoc",
-  "n": "DTU Electro: Postdoc in gas photonics (hollow-core fibers)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:dtu-8618-gas-photonics",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8618",
-  "us": false
- },
- {
   "a": "Two years from March 2027; salary under the Danish academic agreement",
   "added": "2026-11-25",
   "c": "Group postdoc",
@@ -5696,6 +5670,33 @@
   "us": true
  },
  {
+  "a": "MSCA European Postdoctoral Fellowship, 12 to 24 months",
+  "added": "2026-12-15",
+  "c": "Fellowship",
+  "checked": "2026-12-15",
+  "d": "2027-08-18",
+  "dt": "Imperial Physics application finalisation deadline Aug 18, 2027; the departmental process is open ahead of the 2027 MSCA call",
+  "e": "Imperial Physics invites researchers who want to apply for a 2027 Marie Skłodowska-Curie European Postdoctoral Fellowship hosted in the department to start its departmental process early. Open to any nationality meeting the MSCA mobility rules; Imperial Physics cannot host Global Fellowships.",
+  "f": "Imperial College London, Department of Physics",
+  "fields": [
+   "all"
+  ],
+  "id": "imperial-physics-msca-postdoctoral-fellowships-2027",
+  "n": "Imperial College London Physics: departmental support for MSCA Postdoctoral Fellowship applications (2027)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3241360",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.imperial.ac.uk/physics/opportunities/research-fellowships/",
+  "unv": "The official 2027 MSCA call (HORIZON-MSCA-2027-PF-01) dates were not checked; details from the INSPIRE record (read Dec 15, 2026).",
+  "us": false
+ },
+ {
   "a": "Competitive salary; amount not stated",
   "added": "2026-11-27",
   "c": "Group postdoc",
@@ -7527,36 +7528,6 @@
    "pd"
   ],
   "u": "https://sites.google.com/site/tpetresc/openings/postdoctoral-researcher-in-theoretical-circuit-quantum-electrodynamics",
-  "us": false
- },
- {
-  "a": "Not listed (covers the position for 2 years plus consumables and travel)",
-  "added": "2026-11-13",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "Apply by email (single PDF) by 14 Dec 2026; start autumn 2027 at the earliest",
-  "e": "A two-year independent postdoctoral fellowship in quantum science and technology, experimental or theoretical, hosted in an ML4Q group in Aachen, Berlin, Bochum, Bonn, Cologne, Düsseldorf, Jülich, Paderborn or Siegen; applicants should normally be within four years of the PhD. Current or recent ML4Q group members and people whose PhD supervisor is an ML4Q member cannot apply; no citizenship limit is stated.",
-  "f": "ML4Q Cluster of Excellence (Matter and Light for Quantum Computing), Germany",
-  "fields": [
-   "qp",
-   "cmx",
-   "amo",
-   "dev"
-  ],
-  "id": "ml4q-fellowship-2027",
-  "n": "ML4Q Cluster of Excellence: ML4Q Postdoctoral Fellowship (Call 2027)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "other:ml4q-fellowship-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://ml4q.de/ml4q-fellowships/",
-  "unv": "Salary is not on the official page (an aggregator estimates EUR 49,500-60,500 per year); time zone of the deadline not stated.",
   "us": false
  },
  {
@@ -9577,6 +9548,34 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33058",
   "unv": "Salary not stated; citizenship rules not stated. This is a different group from the existing row inspire:3205351 (Figueroa-Feliciano).",
+  "us": false
+ },
+ {
+  "a": "Postdoctoral research associate; salary not stated",
+  "added": "2026-12-15",
+  "c": "Group postdoc",
+  "checked": "2026-12-15",
+  "d": null,
+  "dt": "No deadline stated; posted Dec 14, 2026 and listed on AJO until Mar 22, 2027; apply through Interfolio",
+  "e": "Postdoc in Dipanjan Chaudhuri's lab studying collective excitations in correlated and topological quantum materials with linear and nonlinear terahertz spectroscopy and momentum-resolved inelastic scattering (ARPES, EELS, inelastic X-ray). Requires a PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "University of Notre Dame, Department of Physics and Astronomy",
+  "fields": [
+   "cmx",
+   "mat"
+  ],
+  "id": "notre-dame-chaudhuri-thz-quantum-materials-postdoc",
+  "n": "University of Notre Dame: Postdoc in experimental condensed matter (Quantum Matter Spectroscopy Lab, Chaudhuri)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "ajo:33676",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://apply.interfolio.com/198153",
+  "unv": "Salary, start date and review date not stated in the AJO ad (job 33676, read Dec 15, 2026); the Interfolio page was not opened.",
   "us": false
  },
  {
@@ -12574,33 +12573,6 @@
   "us": false
  },
  {
-  "a": "Monthly salary plus discretionary work allowance of at least JPY 1,000,000 at hire; contract runs to the end of the 3rd fiscal year, renewable up to 4 years in total",
-  "added": "2026-10-22",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-14",
-  "dt": "A reference must pre-register the candidate by Nov 13, 2026; applications are due Dec 14, 2026 (10:00 JST)",
-  "e": "Independent theory research fellowships at RIKEN Wako in fundamental physics and chemistry, mathematics, quantum information and non-equilibrium science. Open to candidates no more than 4 years past the PhD as of Nov 13, 2026. A supervisor or other reference has to register the candidate first (one candidate per reference). No citizenship limit is stated.",
-  "f": "RIKEN (TRIP Headquarters, Fundamental Quantum Science Program)",
-  "fields": [
-   "qp",
-   "cmt"
-  ],
-  "id": "riken-fqsp-distinguished-fellowships-2027",
-  "n": "RIKEN Fundamental Quantum Science Program: FQSP Distinguished Fellowships (Research Scientist)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33172",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33172",
-  "us": false
- },
- {
   "a": "Postdoctoral researcher: 480,000 JPY or more per month; research scientist: 550,000 JPY or more",
   "added": "2026-10-31",
   "c": "Group postdoc",
@@ -15184,6 +15156,36 @@
   ],
   "u": "https://physics.uchicago.edu/academics/postdoctoral-fellowships/quantum-fellows/",
   "unv": "Salary is from the AJO postings (#32652, #32650); travel funding not mentioned.",
+  "us": false
+ },
+ {
+  "a": "£44,861 to £55,099; fixed term, full time; start October 2027 or earlier by arrangement",
+  "added": "2026-12-15",
+  "c": "Fellowship",
+  "checked": "2026-12-15",
+  "d": "2026-12-15",
+  "dt": "Apply by Dec 15, 2026 for full consideration; applications considered until the positions are filled",
+  "e": "Several postdoctoral fellowships at UCL's new institute working where quantum information meets gravity, including tests of the graviton, gravitationally mediated entanglement, levitated-oscillator experiments and postquantum classical gravity; fellows may pursue their own interests. No citizenship limit stated.",
+  "f": "University College London, David Potter Institute for Quantum Information and Spacetime (DPI-QIS)",
+  "fields": [
+   "qp",
+   "grav",
+   "amo",
+   "ppt"
+  ],
+  "id": "ucl-dpi-qis-postdoc-fellows-2027",
+  "n": "UCL DPI-QIS: Postdoctoral Research Fellows in Quantum Information and Spacetime",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:ucl-dpi-qis-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.ucl.ac.uk/mathematical-physical-sciences/dpi-qis/opportunities",
+  "unv": "Details from the Hyperspace@GU post of Dec 15, 2026; UCL's own page blocked automated access (HTTP 403), so the full ad and job reference were not seen.",
   "us": false
  },
  {
