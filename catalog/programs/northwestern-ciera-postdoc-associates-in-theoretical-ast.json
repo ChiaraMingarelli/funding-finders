@@ -14,9 +14,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "2026/12/15 23:59:59 for full consideration (time zone not stated on page); later applications considered until all positions are filled",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "2026/12/15 23:59:59 for full consideration (time zone not stated on page); later applications considered until all positions are filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "GW data analysis, stellar/binary and compact-object astrophysics, statistics/ML, and protoplanetary/accretion disk theory. PhD before appointment; start Fall 2027.",
  "f": "Northwestern University, CIERA (Vicky Kalogera, Yoram Lithwick)",
  "fields": [
@@ -30,7 +30,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32507",
  "stages": [
   "pd"

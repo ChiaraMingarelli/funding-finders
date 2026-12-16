@@ -5,9 +5,9 @@
   "ng"
  ],
  "c": "Faculty job",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Dec 15, 2026 for full consideration; later reviewed until filled",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Dec 15, 2026 for full consideration; later reviewed until filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Tenure-track experimental physics faculty to complement areas such as cold atoms, condensed and soft matter, photonics, quantum optics and ultrafast optics. Postdoctoral experience required; teaching in English.",
  "f": "Koç University, Department of Physics (Istanbul)",
  "fields": [
@@ -20,7 +20,7 @@
  "nfit": "Low",
  "nom": false,
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32968",
  "stages": [
   "fj"

@@ -5,9 +5,9 @@
   "ng"
  ],
  "c": "Faculty job",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Apply by Dec 15, 2026",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Last deadline Dec 15, 2026; the EPFL posting could not be read on Dec 16, 2026 to confirm whether it is still open",
  "e": "Joint IC/SB tenure-track post in areas including quantum information, AI for physics, the physics of machine learning and scientific computing. No citizenship limit stated.",
  "f": "EPFL, School of Computer and Communication Sciences (IC) and School of Basic Sciences (SB)",
  "fields": [
@@ -19,7 +19,7 @@
  "nfit": "Low",
  "nom": false,
  "region": "International",
- "s": "open",
+ "s": "watch",
  "src": "other:epfl-65863687",
  "stages": [
   "fj"

@@ -1,0 +1,37 @@
+{
+ "a": "EUR 3,706-5,760 gross/month (scale 10); 3-year contract",
+ "added": "2026-12-16",
+ "asub": [
+  "he",
+  "star"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-16",
+ "d": "2027-01-24",
+ "dt": "Application deadline Jan 24, 2027; preferred start on or before Sep 1, 2027",
+ "e": "Three-year postdoc with Lieke van Son on how massive binary stars evolve into merging black holes and neutron stars, using binary evolution/population synthesis or GW population inference. Requires a PhD in astronomy, astrophysics or physics by start; no citizenship limits stated.",
+ "f": "Radboud University Nijmegen, Faculty of Science (group of Dr Lieke van Son)",
+ "fields": [
+  "astro",
+  "grav"
+ ],
+ "id": "radboud-van-son-binary-gw-populations-postdoc",
+ "n": "Radboud University: Postdoc in Massive Binary Stellar Evolution and Gravitational-Wave Source Populations",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:lisa-radboud-van-son-binary-gw-postdoc",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.ru.nl/en/working-at/job-opportunities/postdoc-position-massive-binary-stellar-evolution-and-gravitational-wave-source-populations",
+ "us": false
+}

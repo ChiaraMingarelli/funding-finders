@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Priority deadline 11:59 pm US Central, Dec 15, 2026 (one PDF by email plus three letters); later applications are accepted but may not get priority consideration",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Priority deadline 11:59 pm US Central, Dec 15, 2026 (one PDF by email plus three letters); later applications are accepted but may not get priority consideration; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Postdoc in pulsar timing within NANOGrav and the IPTA: timing and noise-analysis methods for radio and gamma-ray pulsar timing arrays, data pipelines for the Deep Synoptic Array, and observing programs on relativistic millisecond-pulsar binaries. PhD in physics, astronomy or equivalent required by the start date; Vanderbilt states it must follow current federal visa requirements.",
  "f": "Vanderbilt University, Department of Physics and Astronomy; Prof. Thankful Cromartie",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "other:vanderbilt-postdoc-962",
  "stages": [
   "pd"

@@ -5,9 +5,9 @@
   "ng"
  ],
  "c": "Faculty job",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Review begins Dec 15, 2026",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Review begins Dec 15, 2026; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Tenure-track assistant professor with an emphasis on formal quantum field theory and/or quantum gravity, joint with the Department of Physics and Astronomy. Requires a PhD in theoretical physics or a related field.",
  "f": "Stony Brook University, C.N. Yang Institute for Theoretical Physics",
  "fields": [
@@ -18,7 +18,7 @@
  "nfit": "Low",
  "nom": false,
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33269",
  "stages": [
   "fj"

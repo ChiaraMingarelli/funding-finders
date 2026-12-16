@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Full consideration for applications by Dec 15, 2026, 11:59 pm ET; open until filled",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Full consideration for applications by Dec 15, 2026, 11:59 pm ET; open until filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Two-year postdoc (renewable for a third), half on instrument, pipeline and data work (precision radial velocity preferred) and half on independent research in exoplanets and related astrophysics. PhD required by the start; preference for those within 3 years of the PhD; no citizenship limit is stated.",
  "f": "Université de Montréal, Trottier Institute for Research on Exoplanets",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "prize",
  "region": "Canada",
- "s": "open",
+ "s": "rolling",
  "src": "other:irex-diar-pdf-2027",
  "stages": [
   "pd"

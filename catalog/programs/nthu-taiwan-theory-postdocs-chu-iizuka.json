@@ -7,9 +7,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-14",
- "d": "2026-12-15",
- "dt": "Priority to applications received by Dec 15, 2026; accepted until positions are filled",
+ "checked": "2026-12-16",
+ "d": null,
+ "dt": "Priority to applications received by Dec 15, 2026; accepted until positions are filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Several postdocs with Chong-Sun Chu and Norihiro Iizuka on quantum gravity, holography, quantum information, black hole physics and quantum many-body or condensed matter theory; AI/LLM applications to theory are welcome. Apply by email; no citizenship limit is stated.",
  "f": "National Tsing Hua University, Department of Physics",
  "fields": [
@@ -23,7 +23,7 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "inspire:3220936",
  "stages": [
   "pd"

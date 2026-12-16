@@ -1,0 +1,33 @@
+{
+ "a": "TV-L E13 (German public-sector scale), full time",
+ "added": "2026-12-16",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-16",
+ "d": "2027-01-07",
+ "dt": "Application deadline 7 January 2027; start as soon as possible",
+ "e": "Postdoc in the Chair for Design Automation at TUM, working on quantum compilation, fault-tolerant quantum computing and quantum software infrastructure for the open-source Munich Quantum Toolkit. Applications go by email; no citizenship limit is stated.",
+ "f": "Technical University of Munich (Chair for Design Automation)",
+ "fields": [
+  "qp",
+  "ds"
+ ],
+ "id": "tum-cda-quantum-computing-software-postdoc",
+ "n": "Technical University of Munich: Postdoc in Quantum Computing Software (Chair for Design Automation)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:tum-cda-quantum-computing-software-postdoc",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.cda.cit.tum.de/jobs/postdoc-quantum-computing-software/",
+ "unv": "Contract length not checked; no citizenship restriction stated",
+ "us": false
+}
