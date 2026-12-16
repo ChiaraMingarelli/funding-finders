@@ -1,5 +1,34 @@
 [
  {
+  "a": "About 4256-4667 EUR/month; fixed term, typically up to 3 years",
+  "added": "2026-12-16",
+  "c": "Group postdoc",
+  "checked": "2026-12-16",
+  "d": "2027-01-18",
+  "dt": "Apply by 18 January 2027, 23:59 EET",
+  "e": "Experimental postdoc in the Quantum Computing and Devices group (Dept. of Applied Physics), working on cryogenic microwave measurements and readout for superconducting quantum processors. Requires a PhD in superconducting circuits/cQED/low-temperature physics and 2-3 years of hands-on dilution-fridge microwave experience; no citizenship limit stated.",
+  "f": "Aalto University (QCD group, Prof. Mikko Möttönen)",
+  "fields": [
+   "qp",
+   "dev",
+   "cmx"
+  ],
+  "id": "aalto-mottonen-sc-processor-readout-postdoc",
+  "n": "Aalto University: Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:aalto-mottonen-autonomous-sc-processor-readout-pd",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
+  "unv": "Details read via a fetch summary; a related Aalto URL (postdoctoral-researcher-in-autonomous-superconducting-quantum-processors, possibly a sibling post) returned 403 and was not checked",
+  "us": false
+ },
+ {
   "a": "EUR 4,229-4,649/month",
   "added": "2026-11-11",
   "c": "Group postdoc",
@@ -5107,51 +5136,6 @@
    "ug"
   ],
   "u": "https://www.hhmi.org/programs/cech-fellows",
-  "us": false
- },
- {
-  "a": "HHMI employment with salary and benefits plus a research budget (about $500–600K/yr per HHMI), 5-year term renewable once",
-  "added": "2026-09-28",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Applications open now; close Dec 15, 2026, 5 pm ET",
-  "e": "Tenured or tenure-track faculty (or those starting such a post by May 1, 2028) at an HHMI-eligible institution with no more than 7 years as an independent lab head as of Dec 15, 2026, doing basic biological or biomedical research. Applicants must be authorized to work in the US or eligible to obtain work authorization.",
-  "f": "Howard Hughes Medical Institute",
-  "fields": [
-   "bio"
-  ],
-  "id": "hhmi-freeman-hrabowski-scholars-2028-competition",
-  "n": "HHMI Freeman Hrabowski Scholars (2028 competition)",
-  "nom": false,
-  "s": "open",
-  "stages": [
-   "tt"
-  ],
-  "u": "https://www.hhmi.org/programs/freeman-hrabowski-scholars",
-  "us": false
- },
- {
-  "a": "Salary/stipend plus up to $50K/yr in research funds for up to 2 years; fellows move on to the Freeman Hrabowski Scholars faculty phase",
-  "added": "2026-09-28",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Opens Nov 3, 2026; closes Dec 15, 2026",
-  "e": "Postdocs with no more than 7 years of postdoctoral training by Dec 15, 2026, at an HHMI-eligible institution and authorized to work in the US. Research must be basic biological/biomedical science, and the fellow must plan to start a faculty job by May 1, 2030.",
-  "f": "Howard Hughes Medical Institute",
-  "fields": [
-   "bio"
-  ],
-  "id": "hhmi-hanna-h-gray-fellows-2028-competition",
-  "n": "HHMI Hanna H. Gray Fellows (2028 competition)",
-  "nom": false,
-  "pt": "prize",
-  "s": "open",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.hhmi.org/programs/hanna-h-gray-fellows",
   "us": false
  },
  {
@@ -10979,9 +10963,9 @@
   "a": "About TWD 64,000 per month for a new PhD, plus bonus up to 1.5 months' salary; no teaching",
   "added": "2026-11-03",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Priority to applications received by Dec 15, 2026; accepted until positions are filled",
+  "checked": "2026-12-16",
+  "d": null,
+  "dt": "Priority to applications received by Dec 15, 2026; accepted until positions are filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
   "e": "Several postdocs with Chong-Sun Chu and Norihiro Iizuka on quantum gravity, holography, quantum information, black hole physics and quantum many-body or condensed matter theory; AI/LLM applications to theory are welcome. Apply by email; no citizenship limit is stated.",
   "f": "National Tsing Hua University, Department of Physics",
   "fields": [
@@ -10995,7 +10979,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3220936",
   "stages": [
    "pd"
@@ -11390,34 +11374,6 @@
   ],
   "u": "https://www.oist.jp/research/research-units/light",
   "unv": "Found on Quantiki (posted Dec 8, 2026); apply by email to the unit head. On Dec 14, 2026 oist.jp returned a browser check (\"Client Challenge\") to automated access, so the OIST unit page could not be read; the Quantiki ad (reread Dec 14, 2026) still gives Jan 30, 2027 and says applications are reviewed as received and the post may close early.",
-  "us": false
- },
- {
-  "a": "$65,000/yr plus benefits and a $4,000/yr travel budget; 2 years, possible third",
-  "added": "2026-10-14",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Dec 15, 2026; apply via Interfolio",
-  "e": "Departmental postdoctoral fellowship in experimental quantum information science using Sr and Cs neutral-atom optical tweezer arrays with Rydberg interactions, including entangled matter-wave interferometry and quantum-gravity interface tests. Apply via Interfolio; no citizenship restriction is stated in the Quantiki post.",
-  "f": "University of Oklahoma, Biedermann Experimental Atomic Physics Group (Grant Biedermann)",
-  "fields": [
-   "amo",
-   "qp"
-  ],
-  "id": "oklahoma-rydberg-tweezer-arrays-postdoc-biedermann",
-  "n": "University of Oklahoma: Postdoctoral Fellowship in Rydberg Optical Tweezer Arrays (Biedermann group)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:quantiki-ou-biedermann-rydberg",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://apply.interfolio.com/184320",
-  "unv": "The Interfolio posting (read Dec 14, 2026 from the data the page loads) is still open but states no deadline; the Dec 15, 2026 date is from the Quantiki listing.",
   "us": false
  },
  {
@@ -13159,34 +13115,6 @@
   "us": false
  },
  {
-  "a": "1 year from Mar 1, 2027, extension possible; salary per Danish collective agreement",
-  "added": "2026-11-12",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Dec 15, 2026, 23:59 CET",
-  "e": "One-year postdoc on hybrid quantum-classical machine learning under realistic hardware constraints in an engineering department. Requires a PhD in computer science, engineering, quantum computing, machine learning or a related field earned within the last six years.",
-  "f": "University of Southern Denmark, SDU Microelectronics (Alberto Marchisio)",
-  "fields": [
-   "qp",
-   "ds"
-  ],
-  "id": "sdu-hardware-aware-quantum-ml-postdoc",
-  "n": "University of Southern Denmark: Postdoc in hardware-aware quantum machine learning",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:sdu-ime-hw-aware-qml-postdoc",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4445",
-  "unv": "The ad mentions screening for critical technologies, so nationality-related screening may apply; salary amount not stated.",
-  "us": false
- },
- {
   "a": "Several 2–3 year positions, start Aug 1, 2027 or later; salary not stated",
   "added": "2026-11-07",
   "c": "Group postdoc",
@@ -14645,6 +14573,34 @@
   "us": false
  },
  {
+  "a": "TV-L E13 (German public-sector scale), full time",
+  "added": "2026-12-16",
+  "c": "Group postdoc",
+  "checked": "2026-12-16",
+  "d": "2027-01-07",
+  "dt": "Application deadline 7 January 2027; start as soon as possible",
+  "e": "Postdoc in the Chair for Design Automation at TUM, working on quantum compilation, fault-tolerant quantum computing and quantum software infrastructure for the open-source Munich Quantum Toolkit. Applications go by email; no citizenship limit is stated.",
+  "f": "Technical University of Munich (Chair for Design Automation)",
+  "fields": [
+   "qp",
+   "ds"
+  ],
+  "id": "tum-cda-quantum-computing-software-postdoc",
+  "n": "Technical University of Munich: Postdoc in Quantum Computing Software (Chair for Design Automation)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:tum-cda-quantum-computing-software-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.cda.cit.tum.de/jobs/postdoc-quantum-computing-software/",
+  "unv": "Contract length not checked; no citizenship restriction stated",
+  "us": false
+ },
+ {
   "a": "TV-L E14; 2+3 year contract; funding for one PhD student plus travel",
   "added": "2026-10-02",
   "c": "Fellowship",
@@ -15162,9 +15118,9 @@
   "a": "£44,861 to £55,099; fixed term, full time; start October 2027 or earlier by arrangement",
   "added": "2026-12-15",
   "c": "Fellowship",
-  "checked": "2026-12-15",
-  "d": "2026-12-15",
-  "dt": "Apply by Dec 15, 2026 for full consideration; applications considered until the positions are filled",
+  "checked": "2026-12-16",
+  "d": null,
+  "dt": "Apply by Dec 15, 2026 for full consideration; applications considered until the positions are filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
   "e": "Several postdoctoral fellowships at UCL's new institute working where quantum information meets gravity, including tests of the graviton, gravitationally mediated entanglement, levitated-oscillator experiments and postquantum classical gravity; fellows may pursue their own interests. No citizenship limit stated.",
   "f": "University College London, David Potter Institute for Quantum Information and Spacetime (DPI-QIS)",
   "fields": [
@@ -15179,7 +15135,7 @@
   "nom": false,
   "pt": "prize",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:ucl-dpi-qis-postdocs-2027",
   "stages": [
    "pd"
@@ -15297,9 +15253,9 @@
   "a": "2 years, renewable for a third",
   "added": "2026-10-17",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "Review begins Dec 1, 2026; AJO deadline Dec 15, 2026; open until filled",
+  "checked": "2026-12-16",
+  "d": null,
+  "dt": "Review begins Dec 1, 2026; AJO deadline Dec 15, 2026; open until filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
   "e": "Postdoc in Daniel Parker's group on strongly correlated 2D systems (moire materials, FQH, electron crystals), topological phases and many-body numerics, starting Fall 2027 or earlier. No citizenship limits stated.",
   "f": "University of California, San Diego, Department of Physics",
   "fields": [
@@ -15311,7 +15267,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33118",
   "stages": [
    "pd"
@@ -15324,9 +15280,9 @@
   "a": "Two-year initial appointment, renewed annually, possible third year; starts Fall 2027",
   "added": "2026-10-25",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-15",
-  "dt": "AJO deadline Dec 15, 2026; review begins Dec 15, 2026, open until filled",
+  "checked": "2026-12-16",
+  "d": null,
+  "dt": "AJO deadline Dec 15, 2026; review begins Dec 15, 2026, open until filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
   "e": "Postdoc in Prof. Haining Pan's group in UF Physics on numerical and theoretical quantum information and condensed matter (quantum computing, AI-accelerated quantum simulation, quantum machine learning, topological quantum materials). Requires a PhD in physics, computer science or a related area; no citizenship limits stated.",
   "f": "University of Florida",
   "fields": [
@@ -15339,7 +15295,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33229",
   "stages": [
    "pd"
