@@ -23,6 +23,29 @@
   ]
  },
  {
+  "id": "aalto-sfq-autonomous-qpu-postdoc",
+  "n": "Aalto University: Postdoctoral Researcher, SFQ Electronics for Superconducting Autonomous Quantum Processor (Mottonen QCD group)",
+  "f": "Aalto University, Department of Applied Physics",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-18",
+  "dt": "Apply by 18 Jan 2027, 23:59 EET",
+  "a": "About 4,256-4,667 EUR/month; fixed-term, typically up to 3 years",
+  "e": "Postdoc in Mikko Mottonen's QCD group (with VTT) developing energy-efficient single-flux-quantum circuits that operate at millikelvin temperatures for readout and control of superconducting qubits. Requires a PhD in physics, electrical engineering or a related field and hands-on superconducting digital logic design experience; no citizenship limit stated.",
+  "u": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+  "unv": "Posting date not shown; found via web search rather than one of the listed boards.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "aalto-university-postdoctoral-researcher-in-experimental",
   "n": "Aalto University: Postdoctoral Researcher in Experimental Circuit QED (Kvantti group)",
   "f": "Aalto University, Department of Applied Physics",
@@ -315,29 +338,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "apc-paris-holography-qcd-neutron-stars-postdoc-2027",
-  "n": "APC Paris: Postdoc in theoretical high-energy physics, gravity and string theory (holography, QCD and neutron stars)",
-  "f": "APC (AstroParticule et Cosmologie) Theory Group, Paris",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 (11:59 PM CET) via the Joint European Postdoc Application (AJO 32558), naming APC Paris; start Sep 2027",
-  "a": "Postdoc starting fall 2027",
-  "e": "Postdoc in the APC theory group on gauge/gravity duality and its applications to QCD and neutron stars (contacts F. Nitti, E. Kiritsis). Requires a PhD in theoretical physics; apply through the joint European application and indicate a preference for APC; no citizenship limit stated.",
-  "u": "https://inspirehep.net/jobs/3222663",
-  "unv": "Salary and appointment length are not stated in the posting; the INSPIRE text says Dec 16 2027, but the INSPIRE deadline field and the AJO joint application give Dec 16, 2026.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "High",
-  "checked": "2026-12-14",
-  "added": "2026-11-16",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "apctp-jrg-qi-black-holes-holography-postdoc",
@@ -2835,29 +2835,6 @@
   ]
  },
  {
-  "id": "durham-particle-theory-postdocs-2027",
-  "n": "Durham University: Postdocs in particle theory (three positions)",
-  "f": "Durham University",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply via European postdoc AJO system by 16 Dec 2026 and Durham HR portal by 11 Jan 2027",
-  "a": "One 3-year and two 2-year positions, starting October 2027",
-  "e": "Three postdocs in the Mathematical and Theoretical Physics group (symmetry/anomalies/phases of matter; strings and holography; amplitudes and correlators). No citizenship restriction is stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
-  "unv": "Durham Taleo ad (job 26001379) not opened; salary not stated in INSPIRE text.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-14",
-  "added": "2026-11-20",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "edinburgh-ml-lattice-foundlatt-postdoc",
   "n": "University of Edinburgh: Postdoc in machine learning for lattice field theory (FoundLatt, Kanwar)",
   "f": "University of Edinburgh, Higgs Centre for Theoretical Physics",
@@ -4339,22 +4316,22 @@
   "n": "Johns Hopkins University: Assistant Professor in Astronomy and Astrophysics",
   "f": "Johns Hopkins University (William H. Miller III Department of Physics and Astronomy)",
   "c": "Faculty job",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Review begins Dec 16, 2026 and continues until filled",
+  "s": "rolling",
+  "dt": "Review began Dec 16, 2026 and continues until the position is filled",
   "a": "Assistant Professor",
   "e": "Johns Hopkins seeks an assistant professor in any area of astrophysics (observation, theory, computation and/or instrumentation), with teaching and advising duties.",
   "u": "https://aas.org/jobregister/ad/e39262d4",
-  "unv": "Taken from the Hyperspace@GU copy; the AAS ad and the JHU site returned 403 (bot check), so tenure-track status, salary, citizenship terms and the application portal are not verified. AAS still returned 403 on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026. aas.org blocked automated access (HTTP 403 \"Just a moment\" check) again on Dec 7, 2026, so the page was not reread. aas.org blocked automated access (HTTP 403) again on Dec 14, 2026, so the page was not reread.",
+  "unv": "Taken from the Hyperspace@GU copy; the AAS ad and the JHU site returned 403 (bot check), so tenure-track status, salary, citizenship terms and the application portal are not verified. AAS still returned 403 on Nov 23, 2026. AAS Job Register still blocked automated access (HTTP 403) on Nov 30, 2026. aas.org blocked automated access (HTTP 403 \"Just a moment\" check) again on Dec 7, 2026, so the page was not reread. aas.org blocked automated access (HTTP 403) again on Dec 14, 2026, so the page was not reread. AAS Job Register blocked automated access (HTTP 403) on Dec 17, 2026; status taken from the earlier ad text.",
   "us": false,
   "nom": false,
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-11-20",
+  "checked": "2026-12-17",
   "added": "2026-11-20",
   "stages": [
    "fj"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "fj-kcl-lecturer-disordered-systems-maths",
@@ -7744,52 +7721,6 @@
   ]
  },
  {
-  "id": "iccub-holography-gravitational-waves-postdocs",
-  "n": "ICCUB (University of Barcelona): Postdocs on Holographic Applications to Gravitational Waves (ERC Advanced Grant)",
-  "f": "Institute of Cosmos Sciences, University of Barcelona (ICCUB)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, 23:59; apply through AJO #32558 (Barcelona centralized postdoc call)",
-  "a": "Several three-year postdocs funded by David Mateos's ERC Advanced Grant, starting fall 2027",
-  "e": "Several postdocs with Mateos, Casalderrey-Solana and others applying holography to cosmology and astrophysics with a focus on gravitational waves: cosmological phase transitions, baryogenesis, neutron star mergers. Prior holography experience is not required.",
-  "u": "https://icc.ub.edu/node/1738889",
-  "unv": "Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "High",
-  "checked": "2026-12-14",
-  "added": "2026-11-05",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "iccub-string-gravitation-cosmology-postdoc-2027",
-  "n": "ICCUB (University of Barcelona): Postdoc in String Theory, Gravitation and Cosmology",
-  "f": "Institute of Cosmos Sciences, University of Barcelona (ICCUB)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, 23:59; apply through AJO #32558 (centralized European postdoc application)",
-  "a": "2+1 years starting fall 2027",
-  "e": "Postdoc in the String Theory, Gravitation and Cosmology group (Bueno, Emparan, Figueras, Garriga, Mateos and others). Open to PhDs in theoretical physics; applications also go through a European network of institutes with a joint postdoc application system.",
-  "u": "https://icc.ub.edu/node/1745012",
-  "unv": "Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-14",
-  "added": "2026-11-05",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "iccub-theory-particle-cosmology-astroparticle-postdoc",
   "n": "ICCUB (University of Barcelona): Postdoc in Theoretical Particle Physics, Cosmology and Astroparticle Physics",
   "f": "Institute of Cosmos Sciences, University of Barcelona (project PID2025-169343NB-C22)",
@@ -8778,24 +8709,24 @@
   "d": null
  },
  {
-  "id": "ipht-lpthe-string-theory-postdocs-2027",
-  "n": "IPhT Saclay and LPTHE Paris: Joint Postdoctoral Positions in String Theory",
-  "f": "IPhT (CEA Saclay) and LPTHE (Sorbonne Université), ANR grant \"Beyond Supergravity\"",
+  "id": "ipht-saclay-math-physics-postdoc-harmonicon",
+  "n": "CEA-Saclay IPhT: Postdoc in mathematical physics (ERC HARMONICON, Mazáč group)",
+  "f": "IPhT, CEA Saclay (ERC Consolidator Grant HARMONICON)",
   "c": "Group postdoc",
   "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, through the common European postdoc call on AJO (job 32558)",
-  "a": "Two positions starting fall 2027; salary not stated",
-  "e": "Two joint postdocs with the string theory groups of Bena, Graña and Minasian (IPhT) and Israel, Lüst and Petrini (LPTHE). Apply through the European \"Leuven\" network call on Academic Jobs Online.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
-  "unv": "Salary and appointment length not listed.",
+  "d": "2027-01-10",
+  "dt": "Apply by Jan 10, 2027 via AcademicJobsOnline; start fall 2027",
+  "a": "Salary not listed",
+  "e": "Postdoc at IPhT Saclay connecting harmonic analysis and conformal field theory, funded by an ERC Consolidator Grant. PhD in theoretical physics or mathematics; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33692",
+  "unv": "Deadline taken from INSPIRE record; AJO page not opened.",
   "us": false,
   "nom": false,
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-14",
-  "added": "2026-10-30",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
   "stages": [
    "pd"
   ]
@@ -9413,6 +9344,28 @@
   "d": null
  },
  {
+  "id": "kcl-ra-neutrino-ai-liquido-cloud",
+  "n": "King's College London: Research Associate in Experimental Particle and Astroparticle Physics (AI for neutrino physics)",
+  "f": "King's College London, Department of Physics (UKRI Turing AI Pioneer Fellowship)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-24",
+  "dt": "Closes Jan 24, 2027 (23:59 UK); may close early",
+  "a": "£46,004-£49,652 per year (Grade 6), 2.5-year fixed term",
+  "e": "Postdoc developing machine-learning triggers and reconstruction for the CLOUD opaque-scintillator reactor antineutrino experiment, in Sogo Bezerra's team. Open to candidates needing a UK visa (Skilled Worker sponsorship available); no citizenship limit stated.",
+  "u": "https://www.kcl.ac.uk/jobs/165605-research-associate-in-experimental-particle-and-astroparticle-physics",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "kek-ipns-lattice-qcd-gpu-ai-postdoc",
   "n": "KEK Theory Center (Tsukuba): Postdoc in lattice QCD codes, GPUs and AI (Researcher 26-6)",
   "f": "KEK, Institute of Particle and Nuclear Studies, Theory Center",
@@ -9726,29 +9679,6 @@
   ]
  },
  {
-  "id": "ku-leuven-hep-th-postdocs-2027",
-  "n": "KU Leuven: Postdoctoral researchers in theoretical high energy physics and gravity",
-  "f": "KU Leuven, Institute for Theoretical Physics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via the Joint European Postdoc Application (AJO 32558), naming KU Leuven; start Sep 2027",
-  "a": "3 years",
-  "e": "At least two 3-year postdocs in the hep-th group (quantum cosmology, quantum gravity, holography, supergravity, string theory, supersymmetric QFTs, gravitational waves). Apply through the joint European application and indicate a preference for KU Leuven.",
-  "u": "https://inspirehep.net/jobs/3225295",
-  "unv": "Salary is not stated in the posting.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-14",
-  "added": "2026-11-10",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "ku-neutrino-postdoc-fermilab-sbn-dune",
   "n": "University of Kansas: Postdoctoral Researcher in Experimental Neutrino Physics (based at Fermilab)",
   "f": "University of Kansas",
@@ -9883,6 +9813,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "lanzhou-u-postdoc-nonperturbative-qcd",
+  "n": "Lanzhou University: Postdoc in non-perturbative QCD (inverse-problem methods)",
+  "f": "Lanzhou University, Particle Physics Group",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Email by Jan 15, 2027; later applications considered until filled",
+  "a": "RMB 400,000 per year; 2 years plus possible 1-year extension",
+  "e": "Theory postdoc applying inverse-problem methods to non-perturbative QCD (PDFs, GPDs, LCDAs, hadron spectroscopy). Applicants must be under 35; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3243348",
+  "unv": "No host-page ad found; details from INSPIRE posting only.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "lapth-annecy-quantum-gravity-cosmology-ai-postdoc",
@@ -10424,28 +10377,6 @@
   ]
  },
  {
-  "id": "los-alamos-postdocs-in-nuclear-theory-t-2",
-  "n": "Los Alamos: Postdocs in Nuclear Theory (T-2)",
-  "f": "Los Alamos National Laboratory, Theoretical Division T-2 (contacts Duff Neill, Ingo Tews)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Full consideration by Dec 14, 2026; the AJO listing accepts applications until Dec 16, 2026",
-  "a": "2 years",
-  "e": "EFTs, heavy-ion/QGP, neutrino and nuclear astrophysics, nuclear structure, perturbative QCD, few/many-body and quantum computing. PhD no earlier than Dec 2021; start Fall 2027.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32729",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "nfit": "Medium",
-  "checked": "2026-12-15",
-  "added": "2026-09-30",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "los-alamos-postdoctoral-research-associate-in-quantum-ma",
   "n": "Los Alamos National Laboratory: Postdoctoral Research Associate in Quantum Many-Body Perturbation Theory (T-4)",
   "f": "Los Alamos National Laboratory, Theoretical Division T-4",
@@ -10648,13 +10579,35 @@
   ]
  },
  {
+  "id": "mainz-kph-hadron-nuclear-theory-postdoc",
+  "n": "Mainz University: Postdoc in hadron/nuclear theory (DFG FOR 5327, photon-photon interactions)",
+  "f": "Johannes Gutenberg University Mainz, Institute for Nuclear Physics (DFG)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-08",
+  "dt": "Apply by Jan 8, 2027 or until filled; start by summer 2027",
+  "a": "TV-L E13; 2 years plus possible 1-year extension",
+  "e": "Postdoc using dispersive methods for photon-photon fusion at BESIII and hadronic light-by-light scattering (Danilkin, Vanderhaeghen). PhD in theoretical nuclear, particle or atomic physics; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3242714",
+  "unv": "No host-page ad found; details from INSPIRE posting only.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "mainz-thep-postdoc-positions-2027",
   "n": "Mainz University: Postdoctoral positions in theoretical high energy physics",
   "f": "Johannes Gutenberg University Mainz, Institute for Physics (THEP group)",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026; later applications considered until the positions are filled",
+  "s": "rolling",
+  "dt": "Deadline was Dec 16, 2026; later applications are considered until the positions are filled",
   "a": "TV-L E13",
   "e": "Several postdocs in the theoretical high energy physics group (particle and astroparticle physics, cosmology, field theory, string theory, mathematical physics), including posts on Matthias Neubert's ERC grant on collider effective field theory.",
   "u": "https://academicjobsonline.org/ajo/jobs/33133",
@@ -10664,11 +10617,12 @@
   "pt": "group",
   "region": "International",
   "nfit": "Medium",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-11-14",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "manchester-plasma-acceleration-postdoc",
@@ -11623,28 +11577,6 @@
   "d": null
  },
  {
-  "id": "nbi-villum-quantum-quenches-postdoc",
-  "n": "Niels Bohr International Academy: Postdoc in theoretical high energy/mathematical physics (Villum group “Quantum Quenches from Quantum Fields”)",
-  "f": "Niels Bohr Institute, University of Copenhagen",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via the Joint European Postdoc Application (AJO 32558); start fall 2027",
-  "e": "One or two postdoc openings in Prof. Charlotte Kristjansen's Villum Investigator group, working between high energy theory, condensed matter and quantum information (AdS/CFT, integrability, bootstrap, localization). Requires a PhD in theoretical high energy physics.",
-  "u": "https://inspirehep.net/jobs/3225758",
-  "unv": "Salary is not stated in the posting.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-14",
-  "added": "2026-11-10",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "nbia-theoretical-gw-astrophysics-phd-2027",
   "n": "Niels Bohr International Academy: PhD Fellowships in Theoretical and Gravitational-Wave Astrophysics (Pessah and Chael groups)",
   "f": "Niels Bohr International Academy, Niels Bohr Institute, University of Copenhagen",
@@ -12345,9 +12277,8 @@
   "n": "NRC Canada / TRIUMF: Research Associate, quantum-assisted generative machine learning",
   "f": "National Research Council Canada, stationed at TRIUMF (with D-Wave and Perimeter Institute)",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 (INSPIRE listing); applications reviewed on receipt and the position stays open until filled; upload CV, cover letter and 3 letters to the TRIUMF application folder",
+  "s": "rolling",
+  "dt": "Applications reviewed on receipt; the position stays open until filled (the INSPIRE listing closed Dec 16, 2026); upload CV, cover letter and 3 letters to the TRIUMF application folder",
   "a": "NRC RO/RCO-2 scale, from CAD $83,985",
   "e": "Research associate leading quantum-assisted generative machine learning (QVAE with quantum annealing, transformers, graph neural networks) as an alternative to Monte Carlo particle simulation, for calorimetry and proton radiotherapy. Requires a PhD in a quantitative field with a strong machine-learning record; preference is given to Canadian citizens and permanent residents.",
   "u": "https://inspirehep.net/jobs/3236658",
@@ -12357,11 +12288,12 @@
   "pt": "group",
   "region": "Canada",
   "nfit": "Low",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-12-05",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "nserc-canada-graduate-research-scholarship-doctoral-cgrs-d",
@@ -12667,28 +12599,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "ohio-state-presidents-postdoctoral-scholars-2027",
-  "n": "Ohio State: President's Postdoctoral Scholars Program (2027-2029)",
-  "f": "Ohio State University",
-  "c": "Fellowship",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Faculty Form of Intent Nov 30, 2026; full nomination Dec 16, 2026",
-  "a": "Minimum $62,232 plus $5,000/yr research funds",
-  "e": "University-wide two-year postdoctoral fellowship in any field; candidates are nominated by an Ohio State tenure-track faculty sponsor (one nominee per sponsor) and must have a PhD earned after Dec 1, 2024. No citizenship limit stated.",
-  "u": "https://gradsch.osu.edu/postdocs/postdoctoral-affairs-awards-and-recognitions/presidents-postdoctoral-scholars-program",
-  "us": false,
-  "nom": true,
-  "pt": "prize",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-12-14",
-  "added": "2026-10-17",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "oist-cdqt-postdoc-cmt-2027",
@@ -13091,29 +13001,6 @@
   "nfit": "Medium",
   "checked": "2026-12-14",
   "added": "2026-11-27",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "padova-gss-string-theory-postdoc-2027",
-  "n": "University of Padua: Postdoc in theoretical physics (Gauge Theories, Strings and Supergravity group)",
-  "f": "University of Padua and INFN Padova, Gauge Theories, Strings and Supergravity group (Fabio Apruzzi)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 through the Joint European Postdoc Application on AJO",
-  "a": "2+1 years from fall 2027",
-  "e": "One postdoc on string compactifications, supergravity, generalized symmetries, black holes and holography, within the FIS3 project on topological calculus for fields, strings and gravity. Applications only through AJO.",
-  "u": "https://inspirehep.net/jobs/3232697",
-  "unv": "Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-14",
-  "added": "2026-11-25",
   "stages": [
    "pd"
   ]
@@ -14456,29 +14343,6 @@
   ]
  },
  {
-  "id": "sissa-tpp-string-qft-postdocs-2027",
-  "n": "SISSA Trieste: Postdoctoral Positions in Theoretical Physics (String Theory, QFT)",
-  "f": "SISSA, Theoretical Particle Physics group (Simons Collaboration on the Virtue of Defects; ERC grant of G. Cuomo)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, through the common European postdoc call on AJO (job 32558)",
-  "a": "2 years with possible third, or 3 years; from fall 2027; salary not stated",
-  "e": "Several postdocs in quantum field theory, holography, string theory and their links to condensed matter and mathematical physics. Apply through the common European postdoc application site.",
-  "u": "https://www.sissa.it/tpp/joinus/joinus.php.html",
-  "unv": "Salary not listed. The SISSA TPP join-us page returned HTTP 404 on Nov 9, 16, 23 and 30 Dec 7 and Dec 14, 2026; the INSPIRE record (status open) and AJO job 32558, read Dec 14, 2026, both give the Dec 16, 2026 deadline.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-11-30",
-  "added": "2026-10-30",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "skai-postdoctoral-associate",
   "n": "SkAI Postdoctoral Associate",
   "f": "NSF-Simons SkAI Institute",
@@ -15427,9 +15291,8 @@
   "n": "Technion: Postdoctoral Research Associate in string theory and QFT",
   "f": "Technion - Israel Institute of Technology, string theory group (Bergman, Razamat, Yarom)",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Review begins Dec 16, 2026 and continues until the positions are filled",
+  "s": "rolling",
+  "dt": "Review began Dec 16, 2026 and continues until the positions are filled",
   "a": "Start Oct 1, 2027; salary not stated",
   "e": "Postdoc in quantum field theory, gravity, holography and string theory with the Technion string group, which works closely with Haifa/Oranim. No citizenship limit stated.",
   "u": "https://academicjobsonline.org/ajo/jobs/33588",
@@ -15438,11 +15301,12 @@
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-12-08",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "telecom-sudparis-bosonic-quantum-info-postdoc",
@@ -15737,29 +15601,6 @@
   "nfit": "Low",
   "checked": "2026-12-14",
   "added": "2026-12-09",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "tu-wien-postdoc-hep-gravitational-physics-oling",
-  "n": "TU Wien: Postdoc in theoretical high-energy and gravitational physics (Oling ERC group)",
-  "f": "TU Wien, Institute for Theoretical Physics, Fundamental Interactions group (Gerben Oling, ERC Starting Grant)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via AJO",
-  "a": "€71,112.86–€78,575.37 gross per year plus travel allowance; two years, third by mutual agreement",
-  "e": "One or more postdocs from fall 2027 for candidates with research experience in general relativity, string theory and/or holography; non-Lorentzian geometry is useful. No citizenship limit stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
-  "unv": "Deadline confirmed on the INSPIRE listing and the joint European AJO application (job 32558), which lists the TU Wien Fundamental Interactions group.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-14",
-  "added": "2026-11-26",
   "stages": [
    "pd"
   ]
@@ -16287,9 +16128,9 @@
   "n": "UC Davis: Postdoc in theoretical condensed matter (Cookmeyer group)",
   "f": "University of California, Davis, Department of Physics & Astronomy",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Full consideration by Dec 16, 2026; open until filled (AJO closing date Apr 30, 2027)",
+  "s": "rolling",
+  "d": "2027-04-30",
+  "dt": "Full consideration by Dec 16, 2026; considered until filled (AJO closing date Apr 30, 2027)",
   "a": "not listed",
   "e": "Two-year postdoc in theoretical condensed matter with Tessa Cookmeyer, studying many-body phenomena in quantum materials, quantum magnets and quantum simulators, starting fall 2027. Applicants need a PhD in theoretical condensed matter, theoretical AMO or a similar field by the start date.",
   "u": "https://academicjobsonline.org/ajo/jobs/31394",
@@ -16298,7 +16139,7 @@
   "pt": "group",
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-11-01",
   "stages": [
    "pd"
@@ -16439,28 +16280,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "ucd-pantelidou-theoretical-gravitational-physics-postdoc",
-  "n": "University College Dublin: Postdoc in Theoretical and Gravitational Physics (Pantelidou)",
-  "f": "University College Dublin, Relativity Group (Royal Society - Research Ireland grant)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, through the common European postdoc call on AJO (job 32558)",
-  "a": "About €47,273 or €55,399/yr depending on experience, plus research and travel funds; 2 years from Oct 2027",
-  "e": "Postdoc with Christiana Pantelidou on black holes in AdS, AdS/CFT and quasinormal-mode computations, with links to the UCD Relativity Group. Some numerical experience wanted.",
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-14",
-  "added": "2026-10-30",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "ucdavis-aggarwal-rf-gw-axion-postdoc",
@@ -17253,29 +17072,6 @@
   ]
  },
  {
-  "id": "umd-jsi-gehrels-prize-postdoc-2027",
-  "n": "University of Maryland JSI: Neil Gehrels Prize Postdoctoral Fellowship",
-  "f": "Joint Space-Science Institute (UMD Astronomy, UMD Physics and NASA Goddard)",
-  "c": "Fellowship",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Full consideration for applications received by Dec 9, 2026; AJO accepts applications until Dec 16, 2026",
-  "a": "Two years, possibly a third; start fall 2027; salary not stated",
-  "e": "Independent prize postdoc at JSI, whose interests include strong gravity, gravitational waves, compact objects, high-energy, time-domain and multi-messenger astronomy and cosmology. Requires a PhD in physics, astronomy or a related field by the start date; no citizenship limits stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33254",
-  "unv": "Salary amount not stated; JSI's own page mentions a yearly salary and research stipend without figures.",
-  "us": false,
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "nfit": "High",
-  "checked": "2026-12-14",
-  "added": "2026-10-28",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "umk-torun-scala-quantum-info-postdoc",
   "n": "Nicolaus Copernicus University (Toruń): Postdoc in quantum information and open quantum systems (DyResQ, Scala group)",
   "f": "Nicolaus Copernicus University in Toruń (Giovanni Scala, NCN SONATA 21 project DyResQ)",
@@ -17705,6 +17501,29 @@
   "d": null
  },
  {
+  "id": "usp-particle-phenomenology-postdocs-2027",
+  "n": "University of São Paulo: Postdocs in particle physics phenomenology",
+  "f": "University of São Paulo, Institute of Physics (Particle Theory group)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-17",
+  "dt": "Email application by Jan 17, 2027; start as early as July 2027",
+  "a": "About BRL 12,570/month tax free, plus BRL 15,000/year research funds",
+  "e": "Two postdoc positions in LHC, neutrino and dark-matter phenomenology and BSM model building at USP. No citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3243398",
+  "unv": "No host-page ad found; details from INSPIRE posting only.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-17",
+  "added": "2026-12-17",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "usp-postdoc-non-susy-yang-mills-integrability",
   "n": "University of São Paulo: Postdoc in non-supersymmetric Yang-Mills theories and integrability",
   "f": "University of São Paulo",
@@ -18000,9 +17819,8 @@
   "n": "University of Amsterdam: Simons Fellow in Celestial Holography",
   "f": "University of Amsterdam, Institute of Physics, String Theory Group (Andrea Puhm); Simons Collaboration on Celestial Holography",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Priority to applications by Dec 16, 2026, when review starts",
+  "s": "rolling",
+  "dt": "Priority to applications by Dec 16, 2026, when review started; the AJO listing is still accepting applications",
   "a": "EUR 3,706-5,760 gross per month (scale 10); 3 years from fall 2027, third year subject to performance and funding",
   "e": "Three-year postdoc in celestial holography with Andrea Puhm, funded by the Simons Collaboration on Celestial Holography, with travel to collaboration meetings and freedom to pursue independent research. Requires a PhD in theoretical physics with a background in quantum field theory and general relativity.",
   "u": "https://academicjobsonline.org/ajo/jobs/33323",
@@ -18011,11 +17829,12 @@
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-11-04",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "uvic-mcdonald-institute-theory-fellows-2027",
@@ -18200,9 +18019,8 @@
   "n": "Vanderbilt University: Postdoctoral Position in High-Energy Nuclear Theory",
   "f": "Vanderbilt University, Physics & Astronomy",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-16",
-  "dt": "Review begins Dec 16, 2026; continues until filled",
+  "s": "rolling",
+  "dt": "Review began Dec 16, 2026 and continues until the position is filled",
   "a": "Two years (initial one-year contract, renewal anticipated); research funds available",
   "e": "Postdoc with Prof. Jean-Francois Paquet on theory of QCD matter in heavy-ion collisions, relativistic hydrodynamics and statistical/computational modeling. No citizenship restriction stated.",
   "u": "https://academicjobsonline.org/ajo/jobs/33490",
@@ -18212,11 +18030,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "added": "2026-11-20",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "vanderbilt-postdoc-on-black-holes-in-dwarf-galaxies",

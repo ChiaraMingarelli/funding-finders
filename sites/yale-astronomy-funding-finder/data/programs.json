@@ -406,37 +406,6 @@
   "us": false
  },
  {
-  "a": "Postdoc starting fall 2027",
-  "added": "2026-11-16",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 (11:59 PM CET) via the Joint European Postdoc Application (AJO 32558), naming APC Paris; start Sep 2027",
-  "e": "Postdoc in the APC theory group on gauge/gravity duality and its applications to QCD and neutron stars (contacts F. Nitti, E. Kiritsis). Requires a PhD in theoretical physics; apply through the joint European application and indicate a preference for APC; no citizenship limit stated.",
-  "f": "APC (AstroParticule et Cosmologie) Theory Group, Paris",
-  "fields": [
-   "ppt",
-   "grav"
-  ],
-  "id": "apc-paris-holography-qcd-neutron-stars-postdoc-2027",
-  "n": "APC Paris: Postdoc in theoretical high-energy physics, gravity and string theory (holography, QCD and neutron stars)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3222663",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3222663",
-  "unv": "Salary and appointment length are not stated in the posting; the INSPIRE text says Dec 16 2027, but the INSPIRE deadline field and the AJO joint application give Dec 16, 2026.",
-  "us": false
- },
- {
   "a": "Typically a few hundred to ~$1,000+",
   "added": "2026-09-29",
   "c": "Travel",
@@ -3184,20 +3153,20 @@
   "added": "2026-10-03",
   "asub": [],
   "c": "Observing time",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "FTC 117B: Dec 16, 2026, 12:00 noon CET, for VLT/VLTI programmes of up to 30 h observed Mar 1 to Apr 30, 2027",
+  "checked": "2026-12-17",
+  "d": null,
+  "dt": "Last deadline Dec 16, 2026 (FTC 117B); the next FTC call is not posted yet",
   "e": "ESO's quick channel for small programs, with staggered deadlines. Open to scientists worldwide.",
   "f": "European Southern Observatory",
   "fields": [
    "astro"
   ],
   "id": "eso-fast-track-channel",
-  "n": "ESO Fast Track Channel (FTC 117B)",
+  "n": "ESO Fast Track Channel",
   "nom": false,
   "pt": "other",
   "region": "International",
-  "s": "open",
+  "s": "watch",
   "src": "other:eso-ftc-cfp",
   "stages": [
    "tt",
@@ -4797,70 +4766,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33382",
   "unv": "Initial contract length and salary not stated; separate from the CTPU-CGA YSF postdoc (ajo:33244) already in catalog",
-  "us": false
- },
- {
-  "a": "Several three-year postdocs funded by David Mateos's ERC Advanced Grant, starting fall 2027",
-  "added": "2026-11-05",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, 23:59; apply through AJO #32558 (Barcelona centralized postdoc call)",
-  "e": "Several postdocs with Mateos, Casalderrey-Solana and others applying holography to cosmology and astrophysics with a focus on gravitational waves: cosmological phase transitions, baryogenesis, neutron star mergers. Prior holography experience is not required.",
-  "f": "Institute of Cosmos Sciences, University of Barcelona (ICCUB)",
-  "fields": [
-   "grav",
-   "ppt",
-   "astro"
-  ],
-  "id": "iccub-holography-gravitational-waves-postdocs",
-  "n": "ICCUB (University of Barcelona): Postdocs on Holographic Applications to Gravitational Waves (ERC Advanced Grant)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3221916",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://icc.ub.edu/node/1738889",
-  "unv": "Salary not stated.",
-  "us": false
- },
- {
-  "a": "2+1 years starting fall 2027",
-  "added": "2026-11-05",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, 23:59; apply through AJO #32558 (centralized European postdoc application)",
-  "e": "Postdoc in the String Theory, Gravitation and Cosmology group (Bueno, Emparan, Figueras, Garriga, Mateos and others). Open to PhDs in theoretical physics; applications also go through a European network of institutes with a joint postdoc application system.",
-  "f": "Institute of Cosmos Sciences, University of Barcelona (ICCUB)",
-  "fields": [
-   "grav",
-   "ppt"
-  ],
-  "id": "iccub-string-gravitation-cosmology-postdoc-2027",
-  "n": "ICCUB (University of Barcelona): Postdoc in String Theory, Gravitation and Cosmology",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3221915",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://icc.ub.edu/node/1745012",
-  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -6587,37 +6492,6 @@
   "us": false
  },
  {
-  "a": "3 years",
-  "added": "2026-11-10",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via the Joint European Postdoc Application (AJO 32558), naming KU Leuven; start Sep 2027",
-  "e": "At least two 3-year postdocs in the hep-th group (quantum cosmology, quantum gravity, holography, supergravity, string theory, supersymmetric QFTs, gravitational waves). Apply through the joint European application and indicate a preference for KU Leuven.",
-  "f": "KU Leuven, Institute for Theoretical Physics",
-  "fields": [
-   "ppt",
-   "grav"
-  ],
-  "id": "ku-leuven-hep-th-postdocs-2027",
-  "n": "KU Leuven: Postdoctoral researchers in theoretical high energy physics and gravity",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3225295",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3225295",
-  "unv": "Salary is not stated in the posting.",
-  "us": false
- },
- {
   "a": "JPY 320,000-370,000 per month; contract to March 31, 2030, renewed yearly",
   "added": "2026-11-03",
   "asub": [
@@ -7228,37 +7102,6 @@
    "pd"
   ],
   "u": "https://lanl.jobs/search/jobdetails/astrophysics-postdoctoral-researcher/53d46566-456a-46a9-8107-755a725b2849",
-  "us": false
- },
- {
-  "a": "2 years",
-  "added": "2026-09-30",
-  "asub": [
-   "he",
-   "star"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-15",
-  "d": "2026-12-16",
-  "dt": "Full consideration by Dec 14, 2026; the AJO listing accepts applications until Dec 16, 2026",
-  "e": "EFTs, heavy-ion/QGP, neutrino and nuclear astrophysics, nuclear structure, perturbative QCD, few/many-body and quantum computing. PhD no earlier than Dec 2021; start Fall 2027.",
-  "f": "Los Alamos National Laboratory, Theoretical Division T-2 (contacts Duff Neill, Ingo Tews)",
-  "fields": [
-   "nut",
-   "astro"
-  ],
-  "id": "los-alamos-postdocs-in-nuclear-theory-t-2",
-  "n": "Los Alamos: Postdocs in Nuclear Theory (T-2)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32729",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32729",
   "us": false
  },
  {
@@ -10451,38 +10294,6 @@
   "us": false
  },
  {
-  "a": "Minimum $62,232 plus $5,000/yr research funds",
-  "added": "2026-10-17",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Faculty Form of Intent Nov 30, 2026; full nomination Dec 16, 2026",
-  "e": "University-wide two-year postdoctoral fellowship in any field; candidates are nominated by an Ohio State tenure-track faculty sponsor (one nominee per sponsor) and must have a PhD earned after Dec 1, 2024. No citizenship limit stated.",
-  "f": "Ohio State University",
-  "fields": [
-   "astro",
-   "cmx",
-   "cmt",
-   "amo",
-   "qp",
-   "phot",
-   "mat"
-  ],
-  "id": "ohio-state-presidents-postdoctoral-scholars-2027",
-  "n": "Ohio State: President's Postdoctoral Scholars Program (2027-2029)",
-  "nfit": "Low",
-  "nom": true,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "other:osu-presidents-postdoc-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://gradsch.osu.edu/postdocs/postdoctoral-affairs-awards-and-recognitions/presidents-postdoctoral-scholars-program",
-  "us": false
- },
- {
   "a": "Small allocations on OLCF leadership systems for up to 12 months",
   "added": "2026-10-12",
   "c": "Compute",
@@ -13049,37 +12860,6 @@
   "us": false
  },
  {
-  "a": "€71,112.86–€78,575.37 gross per year plus travel allowance; two years, third by mutual agreement",
-  "added": "2026-11-26",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via AJO",
-  "e": "One or more postdocs from fall 2027 for candidates with research experience in general relativity, string theory and/or holography; non-Lorentzian geometry is useful. No citizenship limit stated.",
-  "f": "TU Wien, Institute for Theoretical Physics, Fundamental Interactions group (Gerben Oling, ERC Starting Grant)",
-  "fields": [
-   "ppt",
-   "grav"
-  ],
-  "id": "tu-wien-postdoc-hep-gravitational-physics-oling",
-  "n": "TU Wien: Postdoc in theoretical high-energy and gravitational physics (Oling ERC group)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3233724",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
-  "unv": "Deadline confirmed on the INSPIRE listing and the joint European AJO application (job 32558), which lists the TU Wien Fundamental Interactions group.",
-  "us": false
- },
- {
   "a": "TV-L E13; usually 2 years, may be extended subject to funding",
   "added": "2026-12-02",
   "asub": [
@@ -13479,36 +13259,6 @@
   ],
   "u": "https://inspirehep.net/jobs/3218289",
   "unv": "No UCD-hosted ad found; applications go through a Google form (https://forms.gle/VARZsnqbz4SeGM39A). Salary not listed.",
-  "us": false
- },
- {
-  "a": "About €47,273 or €55,399/yr depending on experience, plus research and travel funds; 2 years from Oct 2027",
-  "added": "2026-10-30",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Dec 16, 2026, through the common European postdoc call on AJO (job 32558)",
-  "e": "Postdoc with Christiana Pantelidou on black holes in AdS, AdS/CFT and quasinormal-mode computations, with links to the UCD Relativity Group. Some numerical experience wanted.",
-  "f": "University College Dublin, Relativity Group (Royal Society - Research Ireland grant)",
-  "fields": [
-   "grav",
-   "ppt"
-  ],
-  "id": "ucd-pantelidou-theoretical-gravitational-physics-postdoc",
-  "n": "University College Dublin: Postdoc in Theoretical and Gravitational Physics (Pantelidou)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3219979",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32558",
   "us": false
  },
  {
@@ -14011,38 +13761,6 @@
   ],
   "u": "https://inspirehep.net/jobs/3227141",
   "unv": "Only the INSPIRE listing was found; salary and term not stated, and the deadline is taken from INSPIRE.",
-  "us": false
- },
- {
-  "a": "Two years, possibly a third; start fall 2027; salary not stated",
-  "added": "2026-10-28",
-  "asub": [
-   "he",
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Full consideration for applications received by Dec 9, 2026; AJO accepts applications until Dec 16, 2026",
-  "e": "Independent prize postdoc at JSI, whose interests include strong gravity, gravitational waves, compact objects, high-energy, time-domain and multi-messenger astronomy and cosmology. Requires a PhD in physics, astronomy or a related field by the start date; no citizenship limits stated.",
-  "f": "Joint Space-Science Institute (UMD Astronomy, UMD Physics and NASA Goddard)",
-  "fields": [
-   "astro",
-   "grav"
-  ],
-  "id": "umd-jsi-gehrels-prize-postdoc-2027",
-  "n": "University of Maryland JSI: Neil Gehrels Prize Postdoctoral Fellowship",
-  "nfit": "High",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33254",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33254",
-  "unv": "Salary amount not stated; JSI's own page mentions a yearly salary and research stipend without figures.",
   "us": false
  },
  {

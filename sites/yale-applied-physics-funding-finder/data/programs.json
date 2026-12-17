@@ -29,6 +29,34 @@
   "us": false
  },
  {
+  "a": "About 4,256-4,667 EUR/month; fixed-term, typically up to 3 years",
+  "added": "2026-12-17",
+  "c": "Group postdoc",
+  "checked": "2026-12-17",
+  "d": "2027-01-18",
+  "dt": "Apply by 18 Jan 2027, 23:59 EET",
+  "e": "Postdoc in Mikko Mottonen's QCD group (with VTT) developing energy-efficient single-flux-quantum circuits that operate at millikelvin temperatures for readout and control of superconducting qubits. Requires a PhD in physics, electrical engineering or a related field and hands-on superconducting digital logic design experience; no citizenship limit stated.",
+  "f": "Aalto University, Department of Applied Physics",
+  "fields": [
+   "dev",
+   "qp"
+  ],
+  "id": "aalto-sfq-autonomous-qpu-postdoc",
+  "n": "Aalto University: Postdoctoral Researcher, SFQ Electronics for Superconducting Autonomous Quantum Processor (Mottonen QCD group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:aalto-sfq-qcd",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+  "unv": "Posting date not shown; found via web search rather than one of the listed boards.",
+  "us": false
+ },
+ {
   "a": "EUR 4,229-4,649/month",
   "added": "2026-11-11",
   "c": "Group postdoc",
@@ -7866,35 +7894,6 @@
   "us": true
  },
  {
-  "a": null,
-  "added": "2026-11-10",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 via the Joint European Postdoc Application (AJO 32558); start fall 2027",
-  "e": "One or two postdoc openings in Prof. Charlotte Kristjansen's Villum Investigator group, working between high energy theory, condensed matter and quantum information (AdS/CFT, integrability, bootstrap, localization). Requires a PhD in theoretical high energy physics.",
-  "f": "Niels Bohr Institute, University of Copenhagen",
-  "fields": [
-   "ppt",
-   "cmt",
-   "qp"
-  ],
-  "id": "nbi-villum-quantum-quenches-postdoc",
-  "n": "Niels Bohr International Academy: Postdoc in theoretical high energy/mathematical physics (Villum group “Quantum Quenches from Quantum Fields”)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3225758",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3225758",
-  "unv": "Salary is not stated in the posting.",
-  "us": false
- },
- {
   "a": "Under $500K direct per year; up to 5 years",
   "added": "2026-10-03",
   "c": "Federal grant",
@@ -9566,9 +9565,9 @@
   "a": "NRC RO/RCO-2 scale, from CAD $83,985",
   "added": "2026-12-05",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Apply by Dec 16, 2026 (INSPIRE listing); applications reviewed on receipt and the position stays open until filled; upload CV, cover letter and 3 letters to the TRIUMF application folder",
+  "checked": "2026-12-17",
+  "d": null,
+  "dt": "Applications reviewed on receipt; the position stays open until filled (the INSPIRE listing closed Dec 16, 2026); upload CV, cover letter and 3 letters to the TRIUMF application folder",
   "e": "Research associate leading quantum-assisted generative machine learning (QVAE with quantum annealing, transformers, graph neural networks) as an alternative to Monte Carlo particle simulation, for calorimetry and proton radiotherapy. Requires a PhD in a quantitative field with a strong machine-learning record; preference is given to Canadian citizens and permanent residents.",
   "f": "National Research Council Canada, stationed at TRIUMF (with D-Wave and Perimeter Institute)",
   "fields": [
@@ -9581,7 +9580,7 @@
   "nom": false,
   "pt": "group",
   "region": "Canada",
-  "s": "open",
+  "s": "rolling",
   "src": "inspire:3236658",
   "stages": [
    "pd"
@@ -11228,38 +11227,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33467",
   "unv": "Salary not stated.",
-  "us": false
- },
- {
-  "a": "Minimum $62,232 plus $5,000/yr research funds",
-  "added": "2026-10-17",
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Faculty Form of Intent Nov 30, 2026; full nomination Dec 16, 2026",
-  "e": "University-wide two-year postdoctoral fellowship in any field; candidates are nominated by an Ohio State tenure-track faculty sponsor (one nominee per sponsor) and must have a PhD earned after Dec 1, 2024. No citizenship limit stated.",
-  "f": "Ohio State University",
-  "fields": [
-   "astro",
-   "cmx",
-   "cmt",
-   "amo",
-   "qp",
-   "phot",
-   "mat"
-  ],
-  "id": "ohio-state-presidents-postdoctoral-scholars-2027",
-  "n": "Ohio State: President's Postdoctoral Scholars Program (2027-2029)",
-  "nfit": "Low",
-  "nom": true,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "other:osu-presidents-postdoc-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://gradsch.osu.edu/postdocs/postdoctoral-affairs-awards-and-recognitions/presidents-postdoctoral-scholars-program",
   "us": false
  },
  {
@@ -14788,9 +14755,9 @@
   "a": "not listed",
   "added": "2026-11-01",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-16",
-  "dt": "Full consideration by Dec 16, 2026; open until filled (AJO closing date Apr 30, 2027)",
+  "checked": "2026-12-17",
+  "d": "2027-04-30",
+  "dt": "Full consideration by Dec 16, 2026; considered until filled (AJO closing date Apr 30, 2027)",
   "e": "Two-year postdoc in theoretical condensed matter with Tessa Cookmeyer, studying many-body phenomena in quantum materials, quantum magnets and quantum simulators, starting fall 2027. Applicants need a PhD in theoretical condensed matter, theoretical AMO or a similar field by the start date.",
   "f": "University of California, Davis, Department of Physics & Astronomy",
   "fields": [
@@ -14803,7 +14770,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:31394",
   "stages": [
    "pd"
