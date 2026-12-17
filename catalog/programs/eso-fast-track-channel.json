@@ -6,20 +6,20 @@
   "ast"
  ],
  "c": "Observing time",
- "checked": "2026-12-14",
- "d": "2026-12-16",
- "dt": "FTC 117B: Dec 16, 2026, 12:00 noon CET, for VLT/VLTI programmes of up to 30 h observed Mar 1 to Apr 30, 2027",
+ "checked": "2026-12-17",
+ "d": null,
+ "dt": "Last deadline Dec 16, 2026 (FTC 117B); the next FTC call is not posted yet",
  "e": "ESO's quick channel for small programs, with staggered deadlines. Open to scientists worldwide.",
  "f": "European Southern Observatory",
  "fields": [
   "astro"
  ],
  "id": "eso-fast-track-channel",
- "n": "ESO Fast Track Channel (FTC 117B)",
+ "n": "ESO Fast Track Channel",
  "nom": false,
  "pt": "other",
  "region": "International",
- "s": "open",
+ "s": "watch",
  "src": "other:eso-ftc-cfp",
  "stages": [
   "tt",
