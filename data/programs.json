@@ -6192,38 +6192,6 @@
   "us": false
  },
  {
-  "a": "€3,131.32 to €4,341.70 per month depending on experience (CNRS ad); 24 months, possible +1",
-  "added": "2026-12-01",
-  "aud": [
-   "yale",
-   "ng"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-17",
-  "dt": "Dec 17, 2026, 23:59 (CNRS portal); start Sep 1, 2027",
-  "e": "Postdoc running lattice QCD simulations to extract parton distributions and GPDs, funded by Savvas Zafeiropoulos's ERC Consolidator grant. No citizenship limit stated.",
-  "f": "Centre de Physique Théorique (CNRS / Aix-Marseille University)",
-  "fields": [
-   "ppt",
-   "nut"
-  ],
-  "id": "cpt-marseille-lattice-qcd-hadron-structure-postdoc",
-  "n": "CPT Marseille: Postdoc in lattice QCD and hadron structure (HADaSTRaLS ERC)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3234072",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://emploi.cnrs.fr/Offres/CDD/UMR7332-CATLEV-066/Default.aspx?lang=EN",
-  "unv": "Whether the CNRS monthly figure is gross was not confirmed.",
-  "us": false
- },
- {
   "a": "competitive; not specified",
   "added": "2026-09-30",
   "aud": [
@@ -6686,6 +6654,88 @@
   "us": false
  },
  {
+  "a": "Two postdoctoral scholarships; salary not stated in the listing",
+  "added": "2026-12-18",
+  "asub": [
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast",
+   "ap"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-18",
+  "d": "2027-01-10",
+  "dt": "Deadline Jan 10, 2027 (as listed on Hyperspace@GU)",
+  "e": "Two postdoctoral scholarships at the DIAS School of Theoretical Physics in Dublin, Ireland, open to all fields of theoretical and mathematical physics, with preference for overlap with the school's work in general relativity, black holes, gravitational waves, string theory, conformal and quantum field theory, statistical mechanics, condensed matter, disordered systems and quantum information theory. No citizenship limit is stated.",
+  "f": "Dublin Institute for Advanced Studies (DIAS), School of Theoretical Physics",
+  "fields": [
+   "grav",
+   "ppt",
+   "cmt",
+   "qp"
+  ],
+  "id": "dias-theoretical-physics-postdoc-scholarships-2027",
+  "n": "Dublin Institute for Advanced Studies: Postdoctoral Scholarships in Theoretical Physics (2027)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:dias-stp-postdoc-scholarship-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.dias.ie/2026/12/15/dias-post-doctoral-scholarship-in-theoretical-physics-2027/",
+  "unv": "The DIAS page needs JavaScript and could not be read by automated access; details are from the Hyperspace@GU listing (posted Dec 17, 2026). Salary, term and any limit on postdoctoral experience (the 2025 round excluded candidates with more than one year of postdoctoral experience) not confirmed.",
+  "us": false
+ },
+ {
+  "a": "Fixed-term contract of up to five years; salary EUR 66,132–73,559 a year (EUR 62,873–69,881 on the non-personal-pension scale)",
+  "added": "2026-12-18",
+  "asub": [
+   "he",
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast",
+   "ap"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-18",
+  "d": "2027-01-10",
+  "dt": "Deadline Jan 10, 2027 (as listed on Hyperspace@GU)",
+  "e": "Two research fellowships of up to five years at the DIAS School of Theoretical Physics in Dublin, Ireland, in general relativity, black holes, gravitational waves, quantum field theory, string theory, mathematical physics, statistical mechanics, condensed matter theory, particle theory, quantum information and computing, or theoretical cosmology. Applicants need a proven record as independent researchers and at least two years of postdoctoral experience; no citizenship limit is stated.",
+  "f": "Dublin Institute for Advanced Studies (DIAS), School of Theoretical Physics",
+  "fields": [
+   "grav",
+   "ppt",
+   "cmt",
+   "qp",
+   "astro"
+  ],
+  "id": "dias-theoretical-physics-research-fellowships-2027",
+  "n": "Dublin Institute for Advanced Studies: Research Fellowships in Theoretical Physics (2027)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "open",
+  "src": "other:dias-stp-research-fellowship-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.dias.ie/2026/12/15/dias-research-fellowship-in-theoretical-physics-2027/",
+  "unv": "The DIAS page needs JavaScript and could not be read by automated access; deadline, salary and terms are taken from the Hyperspace@GU listing (posted Dec 17, 2026).",
+  "us": false
+ },
+ {
   "a": "Up to $3M over 5 years",
   "added": "2026-10-03",
   "aud": [
@@ -6783,37 +6833,6 @@
   ],
   "u": "https://www.krellinst.org/csgf/how-apply",
   "us": true
- },
- {
-  "a": "No funding: responses inform DOE's planning and possible future funding opportunities",
-  "added": "2026-12-10",
-  "aud": [
-   "yale",
-   "ap"
-  ],
-  "c": "Request for information",
-  "checked": "2026-12-10",
-  "d": "2026-12-17",
-  "dt": "Responses due Dec 17, 2026, 5 pm ET; at most 10 pages",
-  "e": "DOE asks potential users and suppliers (universities, national laboratories and companies) for input on two proposed testbeds: a cryogenic testbed for quantum computing, quantum sensing and cryogenic classical electronics, and a testbed that integrates quantum computers with high-performance computing, including work toward fault-tolerant quantum computing. Responding is voluntary and does not commit DOE to funding.",
-  "f": "U.S. Department of Energy",
-  "fields": [
-   "qp",
-   "dev",
-   "inst"
-  ],
-  "id": "doe-cryogenic-quantum-hpc-testbed-rfi",
-  "n": "DOE Request for Information: Partnerships for Cryogenic and Quantum/Classical High-Performance Computing Testbed Capabilities",
-  "nom": false,
-  "s": "open",
-  "src": "other:doe-cryo-quantum-hpc-testbed-rfi",
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "u": "https://sam.gov/opp/5d74304ff75846808d167850608650dc/view",
-  "unv": "The SAM.gov notice did not load for automated checking (also on Dec 14, 2026). The deadline is from the Yale Funding Opportunities newsletter (early Dec 2026); scope, time and page limit are from news reports (Nextgov, Nov 16, 2026; The Quantum Insider, Nov 17, 2026), and The Quantum Insider names DOE's Advanced Scientific Computing Research program as the issuer.",
-  "us": false
  },
  {
   "a": "$12M to $25M per award over 5 years; about 4 to 8 awards ($100M total, about $20M per year)",
@@ -9686,35 +9705,6 @@
   "us": true
  },
  {
-  "a": "Assistant professor with conditional tenure track or associate professor, 100%; mid-career; salary not listed",
-  "added": "2026-10-02",
-  "aud": [
-   "ng"
-  ],
-  "c": "Faculty job",
-  "checked": "2026-12-14",
-  "d": "2026-12-17",
-  "dt": "Deadline Dec 17, 2026, 23:59 Geneva time",
-  "e": "Faculty chair in high-energy collider physics anchored on detector hardware and R&D (ATLAS HL-LHC, FASER, FCC). Aimed at mid-career candidates; Bachelor teaching in French expected within about three years; no citizenship limit stated.",
-  "f": "University of Geneva, Department of Nuclear and Corpuscular Physics (DPNC)",
-  "fields": [
-   "ppx",
-   "inst"
-  ],
-  "id": "fj-geneva-dpnc-collider-detector-prof",
-  "n": "University of Geneva: Assistant Professor (tenure-track) or Associate Professor, High-Energy Collider Physics",
-  "nfit": "Low",
-  "nom": false,
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3208143",
-  "stages": [
-   "fj"
-  ],
-  "u": "https://jobs.unige.ch/www/wd_portal.show_job?p_web_site_id=1&p_web_page_id=75916",
-  "us": false
- },
- {
   "a": "Open rank (tenured/tenure-track)",
   "added": "2026-10-01",
   "aud": [
@@ -11953,6 +11943,35 @@
    "fj"
   ],
   "u": "https://recruit.ap.uci.edu/JPF10460",
+  "us": false
+ },
+ {
+  "a": "Tenure-track or tenured, Assistant, Associate or Full Professor (nine-month)",
+  "added": "2026-12-18",
+  "aud": [
+   "ng"
+  ],
+  "c": "Faculty job",
+  "checked": "2026-12-18",
+  "d": "2027-01-31",
+  "dt": "Review begins immediately; full consideration for applications completed by Jan 31, 2027",
+  "e": "Open-rank tenure-track or tenured faculty position in quantum computing, broadly construed (theory, algorithms, software, systems or applications), in the School of Computing at UConn in Storrs, part of a cluster hire tied to the NSF-funded QuantumCT Engine. No citizenship limit is stated.",
+  "f": "University of Connecticut, College of Engineering, School of Computing",
+  "fields": [
+   "qp"
+  ],
+  "id": "fj-uconn-open-rank-quantum-computing",
+  "n": "University of Connecticut: Assistant, Associate or Full Professor in Quantum Computing (School of Computing)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:quantiki-uconn-open-rank-quantum-computing",
+  "stages": [
+   "fj"
+  ],
+  "u": "https://jobs.hr.uconn.edu/en-us/job/499925/assistantassociatefull-professor-in-soc-quantum-computing",
+  "unv": "Salary not stated in the ad.",
   "us": false
  },
  {
@@ -15614,8 +15633,8 @@
   ],
   "c": "Summer program",
   "checked": "2026-12-14",
-  "d": "2026-12-17",
-  "dt": "Opens Nov 10, 2026; closes Dec 17, 2026. Program runs June 14–Aug 12, 2027",
+  "d": null,
+  "dt": "Last deadline Dec 17, 2026 (program runs June 14–Aug 12, 2027); the next cycle is not posted yet",
   "e": "Rising juniors and seniors at accredited US institutions who are US citizens, permanent residents or visa holders with work authorization. Students join HHMI labs, including Janelia.",
   "f": "Howard Hughes Medical Institute",
   "fields": [
@@ -15624,7 +15643,7 @@
   "id": "hhmi-cech-fellows-summer-undergraduate-research-experience",
   "n": "HHMI Cech Fellows (Summer Undergraduate Research Experience)",
   "nom": false,
-  "s": "open",
+  "s": "watch",
   "stages": [
    "ug"
   ],
@@ -33896,39 +33915,6 @@
   "us": false
  },
  {
-  "a": "Competitive pay (amount not stated)",
-  "added": "2026-12-14",
-  "aud": [
-   "yale",
-   "ng",
-   "ap"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-17",
-  "dt": "Application deadline Dec 17, 2026 (by email)",
-  "e": "Postdoc developing quantum simulation, quantum machine learning and optimization algorithms for neutral-atom quantum computers in partnership with PASQAL. Requires a PhD in quantum information theory, theoretical physics or theoretical computer science; no citizenship limit stated.",
-  "f": "Université de Sherbrooke, Institut quantique; Prof. Stefanos Kourtis (NonTrivial group)",
-  "fields": [
-   "qp",
-   "amo"
-  ],
-  "id": "sherbrooke-kourtis-neutral-atom-quantum-ai-postdoc",
-  "n": "Université de Sherbrooke: Postdoc in quantum AI with neutral-atom arrays (Kourtis group, with PASQAL)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "Canada",
-  "s": "open",
-  "src": "other:quantiki-sherbrooke-kourtis-qai-postdoc",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://quantiki.org/position/quantum-artificial-intelligence-neutral-atom-arrays",
-  "unv": "The group website (nontrivial.ca) does not show the posting, so details come from the Quantiki ad; salary, start date and term not stated.",
-  "us": false
- },
- {
   "a": "Fully funded PhD (guaranteed financial support; amount not stated)",
   "added": "2026-12-14",
   "aud": [
@@ -42787,37 +42773,6 @@
   ],
   "u": "https://uwaterloo.ca/institute-for-quantum-computing/postdoctoral-researcher-theoretical-quantum-optomechanics",
   "unv": "Posted Oct 27, 2026 according to the page; currency of the salary assumed Canadian dollars from the Waterloo ad.",
-  "us": false
- },
- {
-  "a": "Postdoctoral fellowship starting fall 2027; salary not listed",
-  "added": "2026-11-02",
-  "aud": [
-   "yale",
-   "ng"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-17",
-  "dt": "Full consideration by Dec 17, 2026; no offers with deadlines before Jan 29, 2027",
-  "e": "Postdoctoral fellowships with the high-energy theory group (Ofer Aharony, Micha Berkooz, Adar Sharon) in quantum field theory, string theory and quantum chaos. A joint Weizmann-Max Planck postdoc option (two years at each) has a Dec 21 deadline; no citizenship limits stated.",
-  "f": "Weizmann Institute of Science, Department of Particle Physics and Astrophysics",
-  "fields": [
-   "ppt"
-  ],
-  "id": "weizmann-hep-theory-postdoc-2027",
-  "n": "Weizmann Institute: Postdoc in Theoretical High-Energy Physics",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33305",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33305",
-  "unv": "Salary and term length not stated.",
   "us": false
  },
  {
