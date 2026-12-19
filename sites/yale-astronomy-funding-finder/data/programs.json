@@ -751,36 +751,6 @@
   "us": false
  },
  {
-  "a": "Fully funded: all expenses covered by the program",
-  "added": "2026-11-30",
-  "asub": [
-   "exo",
-   "he",
-   "star",
-   "ism"
-  ],
-  "c": "Summer program",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Application deadline Dec 18, 2026",
-  "e": "Six-week on-site research summer school in Amsterdam, June 28 to August 6, 2027, with mentored projects in exoplanets, massive star explosions, transients, black holes, neutron stars, star and planet formation and high-energy astrophysics. Open to students currently in or recently finished with an MSc programme, from any country.",
-  "f": "Anton Pannekoek Institute for Astronomy, University of Amsterdam",
-  "fields": [
-   "astro"
-  ],
-  "id": "aspire-amsterdam-summer-program-2027",
-  "n": "ASPIRE 2027: Astrophysics Summer Program for International Research Education (Amsterdam)",
-  "nfit": "High",
-  "region": "International",
-  "s": "open",
-  "src": "other:aspire-uva",
-  "stages": [
-   "gr"
-  ],
-  "u": "https://aspire.science.uva.nl/",
-  "unv": "The page addresses MSc students only; it does not say whether PhD students or undergraduates may apply."
- },
- {
   "a": "2 years, possible third year; start in 2027",
   "added": "2026-11-05",
   "asub": [
@@ -1381,36 +1351,6 @@
   "us": true
  },
  {
-  "a": "Grade 7 (RA) or Grade 8 (SRA); two years, possible one-year extension; salary not stated in the AJO ad",
-  "added": "2026-11-27",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Dec 18, 2026, 23:59 (AJO); ref. LE51771; interviews mid-January 2027",
-  "e": "Theoretical cosmology postdoc supervised by Daniel Baumann, starting Oct 1, 2027; the holder may pursue their own research programme. Must be eligible to live and work in the UK; no nationality limit stated.",
-  "f": "University of Cambridge, DAMTP (Stephen Hawking Centre for Theoretical Cosmology)",
-  "fields": [
-   "astro"
-  ],
-  "id": "cambridge-damtp-baumann-cosmology-pdra",
-  "n": "University of Cambridge DAMTP: Postdoctoral Research Associate in Cosmology (Baumann)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33540",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33540",
-  "unv": "Salary amount not confirmed on the Cambridge ad (jobs.cam.ac.uk job 57857).",
-  "us": false
- },
- {
   "a": "£38,448–£46,970; Grade 7 (RA) or Grade 8 (SRA); fixed term 3 years",
   "added": "2026-11-18",
   "asub": [
@@ -1669,36 +1609,6 @@
   "us": false
  },
  {
-  "a": "two 3-year and one 2-year position (possibly a 4th 2-year)",
-  "added": "2026-09-30",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "2026/12/18 23:59:59 (time zone not stated on page)",
-  "e": "Scattering amplitudes, gravitational-wave observables, EFT constraints, soft theorems, asymptotic symmetries and celestial/Carroll holography. PhD in theoretical physics; start Sep/Oct 2027.",
-  "f": "CEA-Saclay, Institut de Physique Theorique (Brando Bellazzini, Stefano De Angelis, Carlo Heissenberg)",
-  "fields": [
-   "ppt",
-   "grav"
-  ],
-  "id": "cea-saclay-ipht-postdocs-in-high-energy-theory-amplitude",
-  "n": "CEA-Saclay IPhT: Postdocs in High-Energy Theory (amplitudes/GW)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:32841",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32841",
-  "us": false
- },
- {
   "a": "About EUR 42,695 gross/yr; 48 months; 4 fellowships",
   "added": "2026-10-02",
   "asub": [
@@ -1934,6 +1844,36 @@
    "pd"
   ],
   "u": "https://academicpositions.harvard.edu/postings/16785",
+  "us": false
+ },
+ {
+  "a": "$85,000; up to 3 years (third year subject to progress and funding)",
+  "added": "2026-12-19",
+  "asub": [
+   "cos",
+   "xgal"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-02-03",
+  "dt": "Feb 3, 2027, 17:00 (AJO); start June to October 2027",
+  "e": "Two postdocs with Kim-Vy Tran and Rodrigo Cordova Rosado finding and studying strong gravitational lenses with Roman Space Telescope imaging and IFU spectroscopy from Keck and VLT. PhD awarded Jan 1, 2026 or later; open to English-speaking applicants of any nationality.",
+  "f": "Center for Astrophysics | Harvard & Smithsonian",
+  "fields": [
+   "astro"
+  ],
+  "id": "cfa-tran-strong-lensing-roman-postdocs",
+  "n": "Center for Astrophysics | Harvard & Smithsonian: Postdocs in galaxy evolution with strong gravitational lensing",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33663",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33663",
   "us": false
  },
  {
@@ -3077,35 +3017,6 @@
   "us": false
  },
  {
-  "a": "Postdoctoral research associate, start fall 2027",
-  "added": "2026-11-09",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Preference to applications received by Dec 18, 2026",
-  "e": "Postdoctoral position in the EPFL High Energy Theory group working in the areas of Rattazzi and Riembau: quantum field theory, high energy phenomenology, physics beyond the Standard Model and cosmology. Applicants of any nationality apply through AcademicJobsOnline with three letters.",
-  "f": "Ecole Polytechnique Federale de Lausanne (EPFL), Theoretical Particle Physics Laboratory",
-  "fields": [
-   "ppt",
-   "astro"
-  ],
-  "id": "epfl-het-postdoc-2027",
-  "n": "EPFL: Postdoctoral Research Associate in High Energy Theory (Rattazzi/Riembau)",
-  "nfit": "Medium",
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33369",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33369",
-  "unv": "Salary and appointment length not stated in the ad."
- },
- {
   "a": "See host institution",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -4232,6 +4143,100 @@
   ],
   "u": "https://gwic.science/thesis-prize.html",
   "unv": "2027 date",
+  "us": false
+ },
+ {
+  "a": "TV-L E13; fixed term 20 months",
+  "added": "2026-12-19",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-01-18",
+  "dt": "Jan 18, 2027; start May 1, 2027",
+  "e": "Postdoc measuring 1550 nm optical absorption in silicon substrates and mirror coatings from below 1 K upward, using closed-cycle cryostats and a dilution refrigerator, for the Einstein Telescope's low-frequency detector. Requires a doctorate; no citizenship limit stated.",
+  "f": "University of Hamburg, Institute for Quantum Physics",
+  "fields": [
+   "grav",
+   "inst"
+  ],
+  "id": "hamburg-et-cryogenic-silicon-optics-postdoc",
+  "n": "University of Hamburg: Research Associate, Silicon optics at cryogenic temperature (Einstein Telescope)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:uhh-b403656d79",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=b403656d799ce7b8efc3342b2b6e7eb31c3d15f9",
+  "us": false
+ },
+ {
+  "a": "TV-L E13; fixed term 24 months",
+  "added": "2026-12-19",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-01-18",
+  "dt": "Jan 18, 2027; start Apr 1, 2027",
+  "e": "Postdoc linking nanoscale surface structure to optical loss in silicon optics and near-unity-efficiency 1550 nm photodiodes for squeezed light in the Einstein Telescope, using AFM and cw-laser measurements. Requires a doctorate; no citizenship limit stated.",
+  "f": "University of Hamburg, Institute for Quantum Physics",
+  "fields": [
+   "grav",
+   "inst",
+   "phot"
+  ],
+  "id": "hamburg-et-low-loss-optics-photodiodes-postdoc",
+  "n": "University of Hamburg: Research Associate, Low-loss silicon optics and high-efficiency photodiodes (Einstein Telescope)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:uhh-ed1d353f15",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=ed1d353f15f2bb6d74d6df7966f5dfac656c9271",
+  "us": false
+ },
+ {
+  "a": "TV-L E13; fixed term 12 months",
+  "added": "2026-12-19",
+  "asub": [
+   "he",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-01-18",
+  "dt": "Jan 18, 2027; start May 1, 2027",
+  "e": "Postdoc polishing 1-inch crystalline silicon optics for 1550 nm light with minimal surface contamination, and characterising them by white-light microscopy and AFM, for the Einstein Telescope's cryogenic test masses. Requires a doctorate; no citizenship limit stated.",
+  "f": "University of Hamburg, Institute for Quantum Physics",
+  "fields": [
+   "grav",
+   "inst"
+  ],
+  "id": "hamburg-et-silicon-polishing-postdoc",
+  "n": "University of Hamburg: Research Associate, Polishing processes for crystalline silicon (Einstein Telescope)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:uhh-de105b1f5e",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=de105b1f5ec2b6b15b03cadb60467803e7783ec5",
   "us": false
  },
  {
@@ -6688,9 +6693,9 @@
    "cos"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Full consideration by Dec 18, 2026 (incl. letters); open until filled",
+  "checked": "2026-12-19",
+  "d": null,
+  "dt": "Full consideration by Dec 18, 2026 has passed; the position remains open until filled",
   "e": "Theory postdoc on dark energy and accelerated expansion in string and M-theory compactifications, using machine-learning methods, with work on the physics of learning. No citizenship restriction stated.",
   "f": "Laboratoire d'Annecy de Physique Théorique (LAPTh), CNRS / Université Savoie Mont Blanc",
   "fields": [
@@ -6704,7 +6709,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33159",
   "stages": [
    "pd"
@@ -7553,9 +7558,9 @@
    "xgal"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Review begins Dec 18, 2026 and continues until the position is filled",
+  "checked": "2026-12-19",
+  "d": null,
+  "dt": "Review began Dec 18, 2026 and continues until the position is filled",
   "e": "Postdoc in Anna-Christina Eilers's group studying the formation of galaxies, quasars and supermassive black holes in the early universe, with JWST and Chandra programs and MIT access to Magellan. Requires a PhD in physics, astronomy or a related field by the start date.",
   "f": "MIT Kavli Institute for Astrophysics and Space Research (Anna-Christina Eilers)",
   "fields": [
@@ -7567,7 +7572,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33321",
   "stages": [
    "pd"
@@ -9007,36 +9012,6 @@
   "us": false
  },
  {
-  "a": "2 years, possible 3rd",
-  "added": "2026-09-30",
-  "asub": [
-   "he",
-   "star"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "2026/12/18 23:59:59 (time zone not stated on page)",
-  "e": "Transients, fast radio bursts, massive stars and supernova progenitors with multi-wavelength observations; NASA imaging pipeline experience encouraged. Start Fall 2027.",
-  "f": "Northwestern University, CIERA (Charles Kilpatrick; Tarraneh Eftekhari, Wen-fai Fong)",
-  "fields": [
-   "astro"
-  ],
-  "id": "northwestern-ciera-postdocs-in-time-domain-astronomy-res",
-  "n": "Northwestern CIERA: Postdocs in Time-Domain Astronomy & Resolved Stellar Populations",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:32643",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32643",
-  "us": false
- },
- {
   "a": "$88.5k + $18.5k/yr research + $5k relocation, 3 yr",
   "added": "2026-09-29",
   "asub": [
@@ -10180,37 +10155,6 @@
   "us": false
  },
  {
-  "a": "Several postdoctoral positions; salary not stated in the ad",
-  "added": "2026-11-28",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Applications received by Dec 18, 2026 get full consideration (AJO #33550); start fall 2027",
-  "e": "Several postdocs at LeCosPA in Taipei, supervised by Daniel Baumann, with freedom to pursue an independent research program in any area of cosmology, astroparticle physics or theoretical high-energy physics. The positions are part of the new Max Planck-IAS-NTU Center, with collaboration links to IAS Princeton and MPP Munich; no citizenship limits stated.",
-  "f": "Leung Center for Cosmology and Particle Astrophysics (LeCosPA), National Taiwan University",
-  "fields": [
-   "astro",
-   "ppt"
-  ],
-  "id": "ntu-lecospa-cosmology-astroparticle-postdocs-2027",
-  "n": "National Taiwan University LeCosPA: Postdoctoral positions in cosmology, astroparticle physics and theoretical high-energy physics",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33550",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33550",
-  "unv": "Salary, appointment length and whether full consideration ends the search not stated in the AJO ad.",
-  "us": false
- },
- {
   "a": "2+1 years from Fall 2027; salary not stated (\"competitive\")",
   "added": "2026-12-01",
   "asub": [
@@ -11116,9 +11060,9 @@
    "he"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Dec 18, 2026, 23:55 UK time; apply on AJO and also on QMUL's own jobs site",
+  "checked": "2026-12-19",
+  "d": "2026-12-26",
+  "dt": "Dec 26, 2026, 23:59 UK time (AJO deadline extended); apply on AJO and also on QMUL's own jobs site",
   "e": "Theory postdoc funded by Mogull's Royal Society URF 'Gravitational Waves from Worldline Quantum Field Theory': WQFT, bound binaries and gravitational waveform modelling. Needs a PhD in theoretical physics with QFT, EFT and two-body problem background; no citizenship limit stated.",
   "f": "Queen Mary University of London, Centre for Geometry, Analysis and Gravitation (Gustav Mogull)",
   "fields": [
@@ -11816,39 +11760,6 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/SkAIInstitute/PDASSOCIATE",
-  "us": false
- },
- {
-  "a": "Associate Scientist, 3-5 year fixed term with possible appointment to Staff Scientist; salary not listed",
-  "added": "2026-11-02",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Deadline Dec 18, 2026",
-  "e": "Research staff position at a level the lab compares to assistant professor, to build a research program in AI and fundamental physics (including astrophysics and cosmology) at SLAC. Requires a PhD and at least two years of postdoctoral experience in AI for fundamental physics; on-site work; no citizenship limits stated.",
-  "f": "SLAC National Accelerator Laboratory, Fundamental Physics Directorate",
-  "fields": [
-   "ppx",
-   "ppt",
-   "astro",
-   "ds"
-  ],
-  "id": "slac-associate-scientist-ai-fundamental-physics",
-  "n": "SLAC: Associate Scientist, AI and Fundamental Physics",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33299",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33299",
-  "unv": "Salary and start date not stated.",
   "us": false
  },
  {
@@ -13703,37 +13614,6 @@
   ],
   "u": "https://ireu.phys.ufl.edu/",
   "unv": "The application page gives the full-consideration date as January 12th without a year, so no deadline date is set. The Summer 2027 ETAP portal (etap.nsf.gov/award/8347/opportunity/12379) is linked as open on Dec 14, 2026; its page needs JavaScript and was not read.",
-  "us": false
- },
- {
-  "a": "not stated; benefits-eligible; 2-year term, possible third year",
-  "added": "2026-11-19",
-  "asub": [
-   "he"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Applications and all reference letters due Dec 18, 2026 for full consideration (portal shows 12/19/2026 12:00a)",
-  "e": "Postdoc in Prof. Silva's group on black-hole and stellar perturbation theory, neutron-star pulse-profile modeling, tests of GR and GW-source modeling; PhD in physics, astronomy or related field required before the Aug 15, 2027 start. No citizenship limit stated.",
-  "f": "University of Illinois Urbana-Champaign, Department of Physics, Illinois Relativity Group (Hector O. Silva)",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "uiuc-silva-gravitational-physics-postdoc-2027",
-  "n": "University of Illinois Urbana-Champaign: Postdoc in Theoretical Gravitational Physics (Silva group)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "other:uiuc-silva-grav-postdoc-2027",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://my.physics.illinois.edu/join",
-  "unv": "Salary not stated; ad notes the university must comply with federal export-control laws.",
   "us": false
  },
  {

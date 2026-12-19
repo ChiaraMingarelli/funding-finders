@@ -2145,9 +2145,9 @@
   "a": "1-year renewable; salary not listed",
   "added": "2026-10-03",
   "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Due Dec 18, 2026 (AJO); applications reviewed on a rolling basis until the position is filled",
+  "checked": "2026-12-19",
+  "d": null,
+  "dt": "Listed deadline Dec 18, 2026 passed; applications reviewed on a rolling basis until the position is filled",
   "e": "Postdoc linking agentic AI and RL with robotic high-throughput synthesis and characterization in self-driving laboratories (polymer and systems-biology workflows).",
   "f": "Boston University, Division of Materials Science & Engineering and Division of Systems Engineering",
   "fields": [
@@ -2158,7 +2158,7 @@
   "n": "Boston University: Postdoc in Autonomous Science & Robotic AI Orchestration",
   "nom": false,
   "pt": "group",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32658",
   "stages": [
    "pd"
@@ -2718,6 +2718,33 @@
   "us": false
  },
  {
+  "a": "Associate Research Scientist; 1 year, renewable",
+  "added": "2026-12-19",
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2026-12-25",
+  "dt": "Dec 25, 2026 (AJO); review is under way and continues until the position is filled",
+  "e": "Research position in Tanya Zelevinsky's lab on molecular-clock precision measurements, starting Jan 1, 2027. Requires a PhD in physics or a related field and at least 3 years of research experience; apply through Columbia's ASR system.",
+  "f": "Columbia University, Department of Physics",
+  "fields": [
+   "amo"
+  ],
+  "id": "columbia-zelevinsky-molecular-clock-research-scientist",
+  "n": "Columbia University: Associate Research Scientist in molecular-clock precision measurement (AMO)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33695",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33695",
+  "unv": "Salary range not captured.",
+  "us": false
+ },
+ {
   "a": "$80,000/yr + up to $5,000/yr research; 1 year renewable up to 2 more",
   "added": "2026-09-30",
   "c": "Fellowship",
@@ -2895,32 +2922,6 @@
    "pd"
   ],
   "u": "https://www.damonrunyon.org/for-scientists/application-guidelines/quantitative",
-  "us": false
- },
- {
-  "a": "not listed",
-  "added": "2026-10-03",
-  "c": "Federal grant",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Abstracts required (abstract deadline extended by Amendment 01 of Oct 27, 2026); full proposals due Dec 18, 2026, 1:00 pm ET (DARPA-PS-26-141)",
-  "e": "Funds new ways to synthesize polymers and nonlinear optical materials with molecular-level control, with sub-nanosecond electro-optic modulators as the target application. It suits teams that combine synthesis, computation, characterization, microfabrication and photonics; universities can take part.",
-  "f": "DARPA Multi X Office (MXO)",
-  "fields": [
-   "phot",
-   "mat"
-  ],
-  "id": "darpa-apm-atomically-precise-molecules",
-  "n": "DARPA: Atomically Precise Molecules (APM) – precision polymers and nonlinear optical materials",
-  "nom": false,
-  "s": "open",
-  "src": "other:darpa-ps-26-141",
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "u": "https://www.darpa.mil/research/programs/apm",
-  "unv": "The APM program page no longer shows a deadline. The SAM.gov notice for DARPA-PS-26-141 (Amendment 01, posted Oct 27, 2026) gives a response date of Dec 18, 2026, 1:00 pm ET and says abstracts are required; the extended abstract date was not seen. DARPA's APM Q&A confirms Other Transaction agreements and that non-US organizations may not take part.",
   "us": false
  },
  {
@@ -4077,6 +4078,33 @@
   "us": false
  },
  {
+  "a": "2+1 years, with travel support (ERC-funded)",
+  "added": "2026-12-19",
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": null,
+  "dt": "Review starts late December 2026; applications accepted until the position is filled",
+  "e": "Postdoc with Adam Nahum on the statistical mechanics of quantum measurement and entanglement, quantum dynamics and phase transitions, starting September/October 2027. No citizenship limit stated.",
+  "f": "Ecole Normale Superieure, Laboratoire de Physique (LPENS)",
+  "fields": [
+   "cmt",
+   "qp"
+  ],
+  "id": "ens-paris-nahum-quantum-dynamics-postdoc",
+  "n": "ENS Paris: Postdoc in theoretical condensed matter and quantum dynamics (Nahum group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "ajo:33696",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33696",
+  "us": false
+ },
+ {
   "a": "Not stated",
   "added": "2026-11-21",
   "c": "Group postdoc",
@@ -4786,6 +4814,34 @@
   ],
   "u": "https://www.gf.org/program/how-to-apply",
   "unv": "2028 dates not posted; award amount not published",
+  "us": false
+ },
+ {
+  "a": "TV-L E13, 100%; 2+1 years",
+  "added": "2026-12-19",
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-01-06",
+  "dt": "Jan 6, 2027 (three letters by email); interviews Jan 7 to 13",
+  "e": "Theory postdoc on searches for new physics with clock-based quantum sensors (highly charged ion, multi-ion and thorium nuclear clocks), with possible projects on atom interferometry and cavities for dark matter and gravitational-wave searches; part of the QuantumFrontiers cluster, starting Oct 1, 2027.",
+  "f": "Leibniz University Hannover, Institute of Theoretical Physics",
+  "fields": [
+   "ppt",
+   "amo",
+   "qp"
+  ],
+  "id": "hannover-itp-bsm-quantum-sensing-postdoc",
+  "n": "Leibniz University Hannover: Postdoc in BSM phenomenology with quantum sensing",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3244776",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3244776",
   "us": false
  },
  {
@@ -6128,35 +6184,6 @@
   "us": false
  },
  {
-  "a": "TV-L E13, full time, at least 2 years",
-  "added": "2026-11-19",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Application deadline Dec 18, 2026; applications considered until filled",
-  "e": "Theory postdoc on numerical and quantum simulation of bosonic many-body dynamics, certification of many-body states and entanglement detection; requires PhD in theoretical physics, includes some teaching and student co-supervision. No citizenship limit stated.",
-  "f": "Friedrich Schiller University Jena, Quantum Information and Quantum Simulation group (Martin Gärttner)",
-  "fields": [
-   "qp",
-   "amo",
-   "cmt"
-  ],
-  "id": "jena-gaerttner-qis-many-body-postdoc",
-  "n": "Friedrich Schiller University Jena: Postdoc in Quantum Information Science and Quantum Many-Body Dynamics (Gärttner group)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:quantiki-jena-gaerttner-qis",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://quantiki.org/position/postdoc-quantum-information-science-and-quantum-many-body-dynamics-jena-university-germany",
-  "unv": "Host university's own ad not located; details from the Quantiki posting by the PI (Nov 18, 2026).",
-  "us": false
- },
- {
   "a": "not listed",
   "added": "2026-09-30",
   "c": "Group postdoc",
@@ -6832,31 +6859,6 @@
   ],
   "u": "https://dyn1d-houches.sciencesconf.org/",
   "unv": "Eligible career stages are not stated (the page targets tutorials plus posters); stages gr and pd are assumed from the format. Number of fee grants not stated.",
-  "us": false
- },
- {
-  "a": "School fee €550 (tax included), covering accommodation, meals and hosting; travel not included",
-  "added": "2026-11-02",
-  "c": "Summer program",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Apply before Dec 18, 2026; selection early 2027, registration opens in February; school Apr 18-23, 2027",
-  "e": "One-week school at Les Houches on nonlinear light-matter interactions, optics in complex media, quantum state engineering for imaging and sensing, and advanced microscopy. Only registered PhD students (any year) may apply, through an online form.",
-  "f": "Les Houches School of Physics",
-  "fields": [
-   "phot",
-   "amo"
-  ],
-  "id": "les-houches-2027-niqo-nonlinear-imaging-quantum-optics",
-  "n": "Les Houches School 2027: Non-linear, Imaging and Quantum Optics (NIQO 2027)",
-  "nom": false,
-  "s": "open",
-  "src": "other:niqo2027",
-  "stages": [
-   "gr"
-  ],
-  "u": "https://niqo2027.sciencesconf.org/page/application?lang=en",
-  "unv": "Number of places and any fee waivers or grants are not stated",
   "us": false
  },
  {
@@ -12595,33 +12597,6 @@
   "us": false
  },
  {
-  "a": "Monthly salary plus discretionary work allowance of 480,000 JPY or more for postdocs (550,000 JPY research scientist, 600,000 JPY senior); postdoc contracts renewable up to 3 years",
-  "added": "2026-10-20",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Applications must arrive by Dec 18, 2026 (JST) per the RIKEN posting",
-  "e": "Several research positions, from postdoctoral researcher to senior research scientist, in theoretical physics in an interdisciplinary mathematical sciences division. No citizenship restriction stated.",
-  "f": "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS), Division of Fundamental Mathematical Science",
-  "fields": [
-   "ppt",
-   "cmt"
-  ],
-  "id": "riken-ithems-theoretical-physics-researchers-26-1583",
-  "n": "RIKEN iTHEMS: Senior Research Scientists, Research Scientists and Postdoctoral Researchers in theoretical physics (26-1583)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:32999",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32999",
-  "us": false
- },
- {
   "a": "EUR 55,399 salary plus EUR 5,000/yr research expenses; 2 years; at least 6 fellowships",
   "added": "2026-10-24",
   "c": "Fellowship",
@@ -13504,6 +13479,34 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33440",
   "unv": "Salary not stated.",
+  "us": false
+ },
+ {
+  "a": "RMB 240,000 to 400,000 per year; 2 to 4 years; housing provided or allowance",
+  "added": "2026-12-19",
+  "c": "Group postdoc",
+  "checked": "2026-12-19",
+  "d": "2027-12-31",
+  "dt": "AJO deadline Dec 31, 2027 (listing runs to Sep 9, 2027); likely filled earlier",
+  "e": "Two experimental postdocs in Fengrui Yao's group building van der Waals heterostructures and nanoscale devices for low-temperature measurements. Applicants should generally be 35 or younger and within 3 years of the PhD.",
+  "f": "Shanghai Jiao Tong University, School of Physics and Astronomy",
+  "fields": [
+   "cmx",
+   "mat",
+   "dev"
+  ],
+  "id": "sjtu-yao-low-dimensional-quantum-materials-postdocs",
+  "n": "Shanghai Jiao Tong University: Postdocs in low-dimensional quantum materials (Yao group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33711",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33711",
   "us": false
  },
  {
@@ -14654,34 +14657,6 @@
   ],
   "u": "https://midas.infoready4.com/",
   "unv": "The MIDAS site has returned 403 (bot check) and the InfoReady portal needs JavaScript on every recheck since Oct 12, 2026, including Dec 14, 2026; AAS and other listings gave Nov 23, 2026 for the 2027 cycle, not confirmed on an official page. A later deadline could not be checked.",
-  "us": false
- },
- {
-  "a": "Not stated (competitive net salary); two years, extendable",
-  "added": "2026-11-21",
-  "c": "Group postdoc",
-  "checked": "2026-12-14",
-  "d": "2026-12-18",
-  "dt": "Deadline December 18, 2026 (per INSPIRE); online expression-of-interest form plus three letters by email",
-  "e": "Several postdocs on conformal field theory, bootstrap methods, strongly coupled QFT and scattering amplitudes, with applications to high-energy and condensed matter physics; preferred start Fall 2027. Requires a PhD in physics (or near completion); no citizenship limit stated.",
-  "f": "University of Pisa, Department of Physics (Alessandro Vichi group, FIS Advanced Grant)",
-  "fields": [
-   "ppt",
-   "cmt"
-  ],
-  "id": "u-pisa-cft-qft-bootstrap-postdocs-2027",
-  "n": "University of Pisa: Postdoctoral positions in theoretical physics (CFT, QFT and bootstrap)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3231470",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3231470",
-  "unv": "Deadline taken from the INSPIRE deadline field; the ad text itself gives no date. No host ad URL.",
   "us": false
  },
  {
