@@ -1,0 +1,37 @@
+{
+ "a": "TV-L E13; fixed term 12 months",
+ "added": "2026-12-19",
+ "asub": [
+  "he",
+  "inst"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-19",
+ "d": "2027-01-18",
+ "dt": "Jan 18, 2027; start May 1, 2027",
+ "e": "Postdoc polishing 1-inch crystalline silicon optics for 1550 nm light with minimal surface contamination, and characterising them by white-light microscopy and AFM, for the Einstein Telescope's cryogenic test masses. Requires a doctorate; no citizenship limit stated.",
+ "f": "University of Hamburg, Institute for Quantum Physics",
+ "fields": [
+  "grav",
+  "inst"
+ ],
+ "id": "hamburg-et-silicon-polishing-postdoc",
+ "n": "University of Hamburg: Research Associate, Polishing processes for crystalline silicon (Einstein Telescope)",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:uhh-de105b1f5e",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=de105b1f5ec2b6b15b03cadb60467803e7783ec5",
+ "us": false
+}

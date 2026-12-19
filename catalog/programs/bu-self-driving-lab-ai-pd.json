@@ -5,9 +5,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-14",
- "d": "2026-12-18",
- "dt": "Due Dec 18, 2026 (AJO); applications reviewed on a rolling basis until the position is filled",
+ "checked": "2026-12-19",
+ "d": null,
+ "dt": "Listed deadline Dec 18, 2026 passed; applications reviewed on a rolling basis until the position is filled",
  "e": "Postdoc linking agentic AI and RL with robotic high-throughput synthesis and characterization in self-driving laboratories (polymer and systems-biology workflows).",
  "f": "Boston University, Division of Materials Science & Engineering and Division of Systems Engineering",
  "fields": [
@@ -18,7 +18,7 @@
  "n": "Boston University: Postdoc in Autonomous Science & Robotic AI Orchestration",
  "nom": false,
  "pt": "group",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32658",
  "stages": [
   "pd"

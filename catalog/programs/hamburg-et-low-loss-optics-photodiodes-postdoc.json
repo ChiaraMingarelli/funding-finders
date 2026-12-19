@@ -1,0 +1,38 @@
+{
+ "a": "TV-L E13; fixed term 24 months",
+ "added": "2026-12-19",
+ "asub": [
+  "he",
+  "inst"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-19",
+ "d": "2027-01-18",
+ "dt": "Jan 18, 2027; start Apr 1, 2027",
+ "e": "Postdoc linking nanoscale surface structure to optical loss in silicon optics and near-unity-efficiency 1550 nm photodiodes for squeezed light in the Einstein Telescope, using AFM and cw-laser measurements. Requires a doctorate; no citizenship limit stated.",
+ "f": "University of Hamburg, Institute for Quantum Physics",
+ "fields": [
+  "grav",
+  "inst",
+  "phot"
+ ],
+ "id": "hamburg-et-low-loss-optics-photodiodes-postdoc",
+ "n": "University of Hamburg: Research Associate, Low-loss silicon optics and high-efficiency photodiodes (Einstein Telescope)",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:uhh-ed1d353f15",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=ed1d353f15f2bb6d74d6df7966f5dfac656c9271",
+ "us": false
+}

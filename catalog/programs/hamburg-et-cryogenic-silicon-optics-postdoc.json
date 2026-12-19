@@ -1,0 +1,37 @@
+{
+ "a": "TV-L E13; fixed term 20 months",
+ "added": "2026-12-19",
+ "asub": [
+  "he",
+  "inst"
+ ],
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-19",
+ "d": "2027-01-18",
+ "dt": "Jan 18, 2027; start May 1, 2027",
+ "e": "Postdoc measuring 1550 nm optical absorption in silicon substrates and mirror coatings from below 1 K upward, using closed-cycle cryostats and a dilution refrigerator, for the Einstein Telescope's low-frequency detector. Requires a doctorate; no citizenship limit stated.",
+ "f": "University of Hamburg, Institute for Quantum Physics",
+ "fields": [
+  "grav",
+  "inst"
+ ],
+ "id": "hamburg-et-cryogenic-silicon-optics-postdoc",
+ "n": "University of Hamburg: Research Associate, Silicon optics at cryogenic temperature (Einstein Telescope)",
+ "nfit": "High",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "other:uhh-b403656d79",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://www.uni-hamburg.de/en/stellenangebote/ausschreibung.html?jobID=b403656d799ce7b8efc3342b2b6e7eb31c3d15f9",
+ "us": false
+}
