@@ -18133,6 +18133,29 @@
   "d": null
  },
  {
+  "id": "waterloo-iqc-superconducting-quantum-circuits-postdoc",
+  "n": "University of Waterloo IQC: Postdoctoral Researcher in Superconducting Quantum Circuits (Hauer group)",
+  "f": "University of Waterloo, Institute for Quantum Computing (Bradley Hauer)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Full consideration date Nov 30, 2026 has passed; later applications considered on a rolling basis until filled",
+  "a": "C$60,000–80,000 per year depending on experience and available funds",
+  "e": "Experimental postdoc developing micro/mm-wave superconducting quantum circuits, their fabrication and cryogenic measurement infrastructure. Open to PhD holders or near-completers in physics, electrical engineering or related fields; no citizenship limit stated.",
+  "u": "https://uwaterloo.ca/institute-for-quantum-computing/research/available-positions/postdoctoral-researcher-superconducting-group",
+  "unv": "Posted Oct 27, 2026 according to the page; salary currency assumed Canadian dollars. Initial contract 1 year, extendable.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "nfit": "Low",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "weizmann-institute-ai-ml-for-collider-experiments-postdo",
   "n": "Weizmann Institute: AI/ML for collider experiments postdoc",
   "f": "Weizmann Institute of Science; PI Eilam Gross",
