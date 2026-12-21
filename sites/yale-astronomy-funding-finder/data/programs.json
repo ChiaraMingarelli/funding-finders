@@ -6500,6 +6500,40 @@
   "us": false
  },
  {
+  "a": "Seven positions; four-year appointment renewed annually; monthly salary plus research and overseas travel funding (amount not stated)",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-20",
+  "dt": "Jan 20, 2027 (JST); applications continue to be accepted until the positions are filled",
+  "e": "Seven postdoc positions in groups on quantum black holes, early-universe cosmology, holography and quantum information, nonequilibrium quantum matter, topological phases and quantum geometry, based at Tokyo, Nagoya, Kyoto or Osaka, with long research stays abroad. PhD by the start date (April 2027 preferred); no citizenship limit stated.",
+  "f": "Yukawa Institute for Theoretical Physics, Kyoto University (JSPS project, PI Tadashi Takayanagi)",
+  "fields": [
+   "ppt",
+   "grav",
+   "astro",
+   "cmt",
+   "qp"
+  ],
+  "id": "kyoto-jsps-ngtp-quantum-theory-postdocs-2027",
+  "n": "Kyoto/Tokyo/Nagoya/Osaka: Postdocs in Next-Generation Theoretical Physics (quantum information, quantum matter, quantum cosmology)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33603",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33603",
+  "unv": "Salary amount not stated on the posting.",
+  "us": false
+ },
+ {
   "a": "JPY 320,000-370,000 per month; contract to March 31, 2030, renewed yearly",
   "added": "2026-11-03",
   "asub": [
@@ -8397,6 +8431,32 @@
   "u": "https://aas.org/jobregister/ad/5238c7ed",
   "unv": "The AAS Job Register blocks automated access (HTTP 403), so the AAS ad was not read after its Nov 1 deadline. The NTNU Physics notice (Jan 6, 2026; read Nov 16, 2026) invites applicants to contact Prof. Hernandez, gives no deadline and does not say the post is filled. AAS still blocked on Nov 23, 2026. Not rechecked on Nov 30, 2026 (AAS still blocked). aas.org blocked automated access (HTTP 403 \"Just a moment\" check) again on Dec 7, 2026, so the page was not reread. aas.org blocked automated access (HTTP 403) again on Dec 14, 2026, so the page was not reread. aas.org blocked automated access (HTTP 403) again on Dec 21, 2026, so the page was not reread.",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend, housing, tuition and fees for one credit hour, and up to $1,000 travel reimbursement",
+  "added": "2026-12-21",
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-02-01",
+  "dt": "Applications open Dec 1 and close Feb 1 for the summer 2027 program (June 1 to Aug 3, 2027); apply on NSF ETAP",
+  "e": "NSF-funded in-person summer research program in Flagstaff with mentors at NAU, the USGS Astrogeology Science Center, Lowell Observatory and the Naval Observatory Flagstaff Station; past projects covered planetary science, stellar and extragalactic astrophysics and instrumentation. US citizens, permanent residents or students from US possessions who are enrolled undergraduates and not graduating before the program.",
+  "f": "Northern Arizona University, Department of Astronomy and Planetary Science (NSF REU site)",
+  "fields": [
+   "astro"
+  ],
+  "id": "nau-astronomy-planetary-science-reu-2027",
+  "n": "NAU Astronomy and Planetary Science REU (Summer 2027)",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:nau-astro-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://in.nau.edu/astro-reu/",
+  "unv": "The page banner says the summer 2027 application closes \"February 1\" without a year or time of day; the year is taken as 2027 from the banner. The page's Program Deadlines section still shows summer 2026 dates.",
+  "us": true
  },
  {
   "a": "not listed",
@@ -11275,6 +11335,36 @@
   "us": false
  },
  {
+  "a": "Stipend (amount not stated), housing in Cambridge and support to present results at a conference",
+  "added": "2026-12-21",
+  "asub": [
+   "he"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-02-01",
+  "dt": "Apply by Feb 1, 2027 (11:59 pm); about 10 weeks, starting before Jun 7, 2027",
+  "e": "Mostly in-person summer internship at SAO on observational, computational, theoretical and engineering aspects of black hole research with the Event Horizon Telescope team. Open to students who are US citizens or permanent residents.",
+  "f": "Center for Astrophysics | Harvard & Smithsonian (Event Horizon Telescope group)",
+  "fields": [
+   "astro"
+  ],
+  "id": "sao-eht-scholars-summer-2027",
+  "n": "SAO-EHT Scholars summer internship (2027)",
+  "nfit": "High",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "ajo:33703",
+  "stages": [
+   "ug",
+   "gr"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33703",
+  "unv": "Stipend amount not stated in the ad.",
+  "us": true
+ },
+ {
   "a": "Stipend for 1 to 2 yrs of interdisciplinary postdoc",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -12594,6 +12684,36 @@
   "us": false
  },
  {
+  "a": "2 years from April or fall 2027; about JPY 4.8 million per year plus modest research and travel support",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-15",
+  "dt": "Full consideration for applications received by Jan 15, 2027; later applications may be considered until the position is filled",
+  "e": "One theory postdoc in Sendai working with Fuminobu Takahashi on dark matter, axions and axion-like particles, inflation and early-universe cosmology. PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "Tohoku University, Particle Theory and Cosmology Group",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "tohoku-takahashi-particle-cosmology-postdoc-2027",
+  "n": "Tohoku University: Postdoc in Particle Theory and Cosmology (Fuminobu Takahashi)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33725",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33725",
+  "us": false
+ },
+ {
   "a": "Competitive salary and benefits; 2 years, possible 3rd",
   "added": "2026-10-01",
   "c": "Fellowship",
@@ -13023,6 +13143,65 @@
   ],
   "u": "https://inspirehep.net/jobs/3218289",
   "unv": "No UCD-hosted ad found; applications go through a Google form (https://forms.gle/VARZsnqbz4SeGM39A). Salary not listed.",
+  "us": false
+ },
+ {
+  "a": "3 years; Research Ireland New Post-Doctoral Researcher Level 2A, Point 1 (about EUR 47k gross per year) plus research and travel funds",
+  "added": "2026-12-21",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-15",
+  "dt": "Expressions of interest by Jan 15, 2027",
+  "e": "Postdoc funded by the Research Ireland grant \"Scattered and plunging black holes\": waveform models for intermediate mass-ratio inspirals (merger and ringdown) and hyperbolic scattering, linked to post-Minkowskian results. Expertise in black hole perturbation theory or self-force preferred; no citizenship limit stated.",
+  "f": "University College Dublin, Relativity Group (Niels Warburton)",
+  "fields": [
+   "grav"
+  ],
+  "id": "ucd-warburton-self-force-gw-postdoc",
+  "n": "University College Dublin: Postdoc in gravitational self-force modelling (Warburton group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-ucd-warburton-self-force-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/21/postdoctoral-position-in-gravitational-self-force-modelling/",
+  "unv": "Posted by Niels Warburton on Hyperspace; the application is a Google Form that needs sign-in, so no separate host ad was read. Start date not stated.",
+  "us": false
+ },
+ {
+  "a": "Funded through the Research Ireland Investigator grant \"Scattered and plunging black holes\" (stipend not stated)",
+  "added": "2026-12-21",
+  "asub": [
+   "he"
+  ],
+  "c": "Graduate program",
+  "checked": "2026-12-21",
+  "d": "2027-01-23",
+  "dt": "Applications should be made before Jan 24, 2027 (expression-of-interest form)",
+  "e": "PhD in gravitational-wave source modelling of extreme and intermediate mass-ratio inspirals (LISA and ground-based detector sources) with Niels Warburton. Applicants list three referees in their CV; no citizenship limit stated.",
+  "f": "University College Dublin, Relativity Group (Niels Warburton)",
+  "fields": [
+   "grav"
+  ],
+  "id": "ucd-warburton-self-force-phd-2027",
+  "n": "University College Dublin: PhD position in gravitational self-force (Warburton group)",
+  "nfit": "High",
+  "nom": false,
+  "region": "International",
+  "s": "open",
+  "src": "other:lisa-ucd-self-force-phd-2027",
+  "stages": [
+   "gr"
+  ],
+  "u": "https://www.lisamission.org/phd-position-in-gravitational-self-force-at-university-college-dublin/",
+  "unv": "The application form (Google Forms) requires sign-in, so details come from the LISA Consortium posting; stipend, start date and degree requirements not stated.",
   "us": false
  },
  {
@@ -13753,6 +13932,37 @@
   "us": false
  },
  {
+  "a": "2 years, possible 1-year extension, starting fall 2027; salary not stated",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-01",
+  "dt": "Feb 1, 2027 (full consideration)",
+  "e": "Theory postdoc in Hefei on physics beyond the Standard Model: dark matter phenomenology, astrophysical and cosmological probes of new physics, quantum-device dark matter detection and cosmological phase transitions. PhD by August 2027; no citizenship limit stated.",
+  "f": "University of Science and Technology of China, Department of Modern Physics (Peizhi Du)",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "ustc-du-particle-theory-cosmology-postdoc-2027",
+  "n": "USTC: Postdoc in Theoretical Particle Physics and Cosmology (Peizhi Du group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33723",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33723",
+  "unv": "Salary not stated on the posting.",
+  "us": false
+ },
+ {
   "a": "150,000–250,000 CNY/yr; 2 years, renewable for 1; travel funds",
   "added": "2026-10-28",
   "asub": [
@@ -13939,6 +14149,39 @@
   "us": true
  },
  {
+  "a": "Project Researcher; about JPY 350,000 per month (example given); renewable annually up to 3 years",
+  "added": "2026-12-21",
+  "asub": [
+   "cos",
+   "inst"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-15",
+  "dt": "Full consideration for applications received by Feb 15, 2027; later applications may be considered until the positions are filled",
+  "e": "Experimental postdoc on CMB polarization (instrument development, observations and data analysis, mainly for the Simons Observatory) and/or quantum-sensing searches for axion dark matter and GHz gravitational waves. PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "University of Tokyo, Department of Physics, Kusaka Group",
+  "fields": [
+   "astro",
+   "ppx",
+   "inst",
+   "grav"
+  ],
+  "id": "utokyo-kusaka-cmb-quantum-sensing-postdoc-2027",
+  "n": "University of Tokyo: Postdoc in CMB Cosmology and Quantum Sensing (Kusaka group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33683",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.phys.s.u-tokyo.ac.jp/en/job_info/5907/",
+  "us": false
+ },
+ {
   "a": "Project Researcher: salary comparable to a JSPS postdoctoral fellow, up to 3 years; Project Assistant Professor: higher, based on experience, up to 5 years",
   "added": "2026-11-15",
   "asub": [
@@ -14120,6 +14363,37 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33637",
+  "us": false
+ },
+ {
+  "a": "Fully funded at Swiss National Science Foundation salary rates (amount not stated); typically up to 4 years",
+  "added": "2026-12-21",
+  "asub": [
+   "he",
+   "cos"
+  ],
+  "c": "Graduate program",
+  "checked": "2026-12-21",
+  "d": "2027-01-11",
+  "dt": "Application deadline Jan 11, 2027 (23:59); target start Sep 1, 2027",
+  "e": "PhD on multi-messenger cosmology: searches for electromagnetic counterparts of gravitational-wave events and cosmology combining LIGO-Virgo-KAGRA with Rubin LSST and DESI, plus instrument science and operations. Requires a master's in physics by the start; international candidates need a Swiss work and residence permit; no citizenship limit stated.",
+  "f": "University of Zurich, Department of Physics (Marcelle Soares-Santos group)",
+  "fields": [
+   "astro",
+   "grav"
+  ],
+  "id": "uzh-multimessenger-cosmology-phd-2027",
+  "n": "University of Zurich: PhD student in Multi-messenger Cosmology (Soares-Santos group)",
+  "nfit": "High",
+  "nom": false,
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33639",
+  "stages": [
+   "gr"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33639",
+  "unv": "Salary amount not stated in the ad.",
   "us": false
  },
  {

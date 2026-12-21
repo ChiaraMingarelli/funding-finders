@@ -245,6 +245,38 @@
   "us": false
  },
  {
+  "a": "Up to 8 awards of about $150,000-$500,000 per year for 2-3 years",
+  "added": "2026-12-21",
+  "c": "Federal grant",
+  "checked": "2026-12-21",
+  "d": "2027-01-26",
+  "dt": "Required white paper due 11:59 PM ET, Jan 26, 2027 (questions by Jan 15, 2027); white paper feedback by Mar 5, 2027; full proposals due through Grants.gov by 5:00 PM ET, Apr 2, 2027",
+  "e": "One-time AFOSR call for research on new qubit platforms for fault-tolerant quantum computing that show a quantifiable advantage over the current state of the art. US and foreign universities, non-profits and industrial labs may apply (PI employed full time in a regular position); FFRDC and DoD-lab researchers are not eligible; no cost share.",
+  "f": "Air Force Office of Scientific Research (DoD)",
+  "fields": [
+   "qp",
+   "cmx",
+   "amo"
+  ],
+  "id": "afosr-inqs-qubit-science-fault-tolerant-qc-fy27",
+  "n": "AFOSR Innovations in Qubit Science for Fault Tolerant Quantum Computing (INQS), FY 2027 (FA9550-27-S-0003)",
+  "nofo": [
+   {
+    "opp": "FA955027S003",
+    "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:FA955027S003",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3",
+  "us": false
+ },
+ {
   "a": "$100K–$300K/yr encouraged; most awards 3 years (≤5)",
   "added": "2026-09-28",
   "c": "Federal grant",
@@ -1517,6 +1549,38 @@
   "u": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/igniite-2026",
   "unv": "The ~$10M total and the $500,000 award figure come from grants.gov notice DE-FOA-0003624 (closed Aug 26, 2026; archived Nov 11, 2026); whether postdocs qualify and whether the program will recur are unverified. ARPA-E pages have not rendered or have timed out at every check since Oct 21, 2026 (again Dec 21, 2026); a grants.gov search on Dec 21, 2026 found no IGNIITE 2027 notice.",
   "us": true
+ },
+ {
+  "a": "About $30M total for about 9 awards (up to $6M each); projects Oct 2027-Oct 2030; cost share at least 5% for university-only teams (20% base)",
+  "added": "2026-12-21",
+  "c": "Federal grant",
+  "checked": "2026-12-21",
+  "d": "2027-01-19",
+  "dt": "Concept papers due 9:30 AM ET, Jan 19, 2027 (questions by Jan 7, 2027); full application deadline to be announced; encourage/discourage notices expected Mar 2, 2027",
+  "e": "ARPA-E program for integrated systems that generate electricity directly from solid carbon fuels (from coal, biomass or methane), including electrochemical conversion, fuel handling, thermal management and power delivery. US universities, national labs, companies and individual US citizens or permanent residents may apply.",
+  "f": "Advanced Research Projects Agency-Energy (DOE)",
+  "fields": [
+   "energy",
+   "mat"
+  ],
+  "id": "arpa-e-solidd-solid-fuel-oxidation",
+  "n": "ARPA-E Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) (DE-FOA-0003669)",
+  "nofo": [
+   {
+    "opp": "DE-FOA-0003669",
+    "u": "https://simpler.grants.gov/opportunity/1648cbd4-e264-4bd7-b57d-6e6297280d2b"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:DE-FOA-0003669",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/1648cbd4-e264-4bd7-b57d-6e6297280d2b",
+  "unv": "Full application deadline not yet set in the NOFO (TBD).",
+  "us": false
  },
  {
   "a": "Residency; limited financial support",
@@ -2845,6 +2909,36 @@
   "u": "https://cpad-dpf.org/?page_id=285",
   "unv": "The CPAD page (read Dec 21, 2026) still shows the Aug 15, 2026 deadline, lists the next application opening as \"Imminent\" and the application link as \"(To be posted)\"; no 2027 date is given. The page blocked automated access on several earlier checks (Nov 23 to Dec 14, 2026).",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend; room and board covered up to about $5,000; up to $500 travel",
+  "added": "2026-12-21",
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-02-03",
+  "dt": "Wed Feb 3, 2027, 11:59 pm ET, via NSF ETAP; program runs May 24 to July 30, 2027",
+  "e": "NSF-funded summer research program in the CU Boulder physics department and JILA, with projects in AMO and laser physics, condensed matter, biophysics, nuclear and high-energy physics, plasma physics and other areas. US citizens, nationals or permanent residents who have completed at least one year of college and have not yet graduated with a physics degree.",
+  "f": "University of Colorado Boulder, Department of Physics and JILA (NSF REU site)",
+  "fields": [
+   "amo",
+   "cmx",
+   "bio",
+   "ppx",
+   "nux"
+  ],
+  "id": "cu-boulder-physics-jila-reu-2027",
+  "n": "CU Boulder Physics/JILA REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:cu-boulder-physics-jila-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.colorado.edu/physics-jila-reu/application",
+  "unv": "The financial support page does not name a program year (details are confirmed in offer letters).",
+  "us": true
  },
  {
   "a": "Postdoctoral position; salary not stated",
@@ -6468,6 +6562,40 @@
   "unv": "Posting gives no salary, term or start date"
  },
  {
+  "a": "Seven positions; four-year appointment renewed annually; monthly salary plus research and overseas travel funding (amount not stated)",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-20",
+  "dt": "Jan 20, 2027 (JST); applications continue to be accepted until the positions are filled",
+  "e": "Seven postdoc positions in groups on quantum black holes, early-universe cosmology, holography and quantum information, nonequilibrium quantum matter, topological phases and quantum geometry, based at Tokyo, Nagoya, Kyoto or Osaka, with long research stays abroad. PhD by the start date (April 2027 preferred); no citizenship limit stated.",
+  "f": "Yukawa Institute for Theoretical Physics, Kyoto University (JSPS project, PI Tadashi Takayanagi)",
+  "fields": [
+   "ppt",
+   "grav",
+   "astro",
+   "cmt",
+   "qp"
+  ],
+  "id": "kyoto-jsps-ngtp-quantum-theory-postdocs-2027",
+  "n": "Kyoto/Tokyo/Nagoya/Osaka: Postdocs in Next-Generation Theoretical Physics (quantum information, quantum matter, quantum cosmology)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33603",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33603",
+  "unv": "Salary amount not stated on the posting.",
+  "us": false
+ },
+ {
   "a": "Up to $5,000 in Lambda GPU cloud credits",
   "added": "2026-12-14",
   "c": "Compute",
@@ -6783,6 +6911,39 @@
   "us": false
  },
  {
+  "a": "X-ray free-electron laser beam time; no charge for submitting proposals or running experiments (users pay their own travel)",
+  "added": "2026-12-21",
+  "c": "Instrumentation",
+  "checked": "2026-12-21",
+  "d": "2027-02-10",
+  "dt": "Run 28 Regular User and Data Collection & Screening proposals due Feb 10, 2027; Rapid Access and proprietary proposals are always open",
+  "e": "Call for proposals for experiments at SLAC's Linac Coherent Light Source X-ray free-electron laser during Run 28 (October 2027 to July 2028), as Regular User or short Data Collection & Screening proposals. Access is open to the international community.",
+  "f": "SLAC National Accelerator Laboratory / DOE BES",
+  "fields": [
+   "amo",
+   "cmx",
+   "mat",
+   "bio",
+   "phot",
+   "inst"
+  ],
+  "id": "lcls-run-28-user-proposals",
+  "n": "LCLS Run 28 User Proposals (Oct 2027 - Jul 2028)",
+  "nom": false,
+  "pt": "other",
+  "s": "open",
+  "src": "other:lcls-run28",
+  "stages": [
+   "tt",
+   "ten",
+   "pd",
+   "gr"
+  ],
+  "u": "https://lcls.slac.stanford.edu/proposals",
+  "unv": "The proposals page does not give a submission time of day or further eligibility rules; it recommends contacting the user office before submitting.",
+  "us": false
+ },
+ {
   "a": "£41,064–£48,822; fixed term 24 months",
   "added": "2026-10-27",
   "c": "Group postdoc",
@@ -6808,6 +6969,33 @@
   ],
   "u": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1141",
   "unv": "Visa or right-to-work conditions not checked.",
+  "us": false
+ },
+ {
+  "a": "Fees including full board expected to be 150-250 EUR (exact amount set when registration opens)",
+  "added": "2026-12-21",
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-03-15",
+  "dt": "Applications due Mar 15, 2027; acceptance Apr 16, 2027; school Sept 26-Oct 1, 2027 (pre-school in Grenoble Sept 22-24)",
+  "e": "One-week school on correlated quantum matter at Les Houches, France, with specific participation from Japan. Open worldwide to graduate students and early-career researchers; apply with a form, cover letter, CV and a reference letter (postdocs add a publication list).",
+  "f": "Les Houches School of Physics",
+  "fields": [
+   "cmt",
+   "cmx"
+  ],
+  "id": "les-houches-2027-asymmetry-quantum-matter",
+  "n": "Les Houches Asymmetry School 2027: Quantum Matter from Strong Correlations to Cross Correlations",
+  "nom": false,
+  "pt": "other",
+  "s": "open",
+  "src": "other:leshouches-asym-2027",
+  "stages": [
+   "gr",
+   "pd"
+  ],
+  "u": "https://leshouchesasym.sciencesconf.org/",
+  "unv": "The site does not say explicitly that applications are open now, and names no travel or fee grants.",
   "us": false
  },
  {
@@ -7504,6 +7692,33 @@
    "ten"
   ],
   "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/max-planck-humboldt-research-award",
+  "us": false
+ },
+ {
+  "a": "Level A, AUD 90,321–122,561 per year plus 17% superannuation; full time, 2-year fixed term",
+  "added": "2026-12-21",
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-05",
+  "dt": "Application deadline Feb 5, 2027 (job JR-021179)",
+  "e": "Theory postdoc on novel quantum codes, error correction and fault-tolerant gates (including continuous-variable and qudit encodings) with Josh Combes, co-mentored by Nicolas Menicucci (RMIT), within the QPI centre. Requires a PhD (or near completion) in physics, mathematics, computer science or related field; no citizenship limit stated.",
+  "f": "University of Melbourne, School of Physics (Josh Combes), ARC Centre of Excellence for Quantum Computer Performance and Integration",
+  "fields": [
+   "qp"
+  ],
+  "id": "melbourne-fault-tolerant-qc-research-fellow",
+  "n": "University of Melbourne: Research Fellow in New Directions in Fault-Tolerant Quantum Computing (QPI)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-melbourne-ftqc-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://unimelb.wd105.myworkdayjobs.com/en-GB/UoM_External_Career/job/Parkville-Victoria/Research-Fellow-in-New-Directions-in-Fault-Tolerant-Quantum-Computing_JR-021179",
+  "unv": "Deadline from the Quantiki listing (Feb 5, 2027); the university's job posting is listed until Feb 6, 2027. Visa or work-rights requirements not stated.",
   "us": false
  },
  {
@@ -12765,6 +12980,35 @@
   "us": true
  },
  {
+  "a": "not listed; up to 1 year, renewable at Sandia's discretion up to five more years",
+  "added": "2026-12-21",
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": null,
+  "dt": "Posted Dec 18, 2026 (req 700108); open a minimum of 3 days, no closing date stated",
+  "e": "Experimental postdoc operating and characterizing superconducting qubits of standard and novel designs at dilution-refrigerator temperatures, Albuquerque, onsite. PhD in physics, applied physics, EE or related field within 5 years of hire; requires a DOE Q clearance, so U.S. citizenship is required.",
+  "f": "Sandia National Laboratories, Quantum Phenomena Department",
+  "fields": [
+   "qp",
+   "cmx",
+   "dev"
+  ],
+  "id": "sandia-700108-superconducting-qubits-pd",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Experimental Quantum Computing (superconducting qubits), Onsite",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:sandia-700108",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-experimental-quantum-computing-onsite/92E19777E6074F56B509C449458E658D25/job/",
+  "unv": "Salary and closing date not stated. The job page loads by JavaScript; details read from the official sandia.jobs RSS feed, which listed req 700108 on Dec 21, 2026.",
+  "us": true
+ },
+ {
   "a": "Competitive salary, moving expenses and travel allowance; 2 years, possible 3rd",
   "added": "2026-10-07",
   "c": "Fellowship",
@@ -14538,6 +14782,31 @@
   "us": false
  },
  {
+  "a": "Full-time doctoral position, TV-L E13 (German public-sector scale)",
+  "added": "2026-12-21",
+  "c": "Graduate program",
+  "checked": "2026-12-21",
+  "d": "2027-01-07",
+  "dt": "Application deadline Jan 7, 2027 (by email); start as soon as possible",
+  "e": "PhD developing automated physical simulation and verification (EM simulation, parameter extraction, equivalent-circuit models) for superconducting quantum chip design, within the Munich Quantum Toolkit. Requires a master's (completed or nearly) in computer science, mathematics, physics, electrical engineering or related field; no citizenship limit stated.",
+  "f": "Technical University of Munich, Chair for Design Automation (Robert Wille)",
+  "fields": [
+   "qp",
+   "dev"
+  ],
+  "id": "tum-cda-superconducting-chip-design-phd",
+  "n": "Technical University of Munich: Doctoral Candidate in Superconducting Quantum Chip Design (Chair for Design Automation)",
+  "nom": false,
+  "s": "open",
+  "src": "other:quantiki-tum-cda-sc-chip-design-phd",
+  "stages": [
+   "gr"
+  ],
+  "u": "https://www.cda.cit.tum.de/jobs/doctoral-candidate-superconducting-quantum-chip-design/",
+  "unv": "Contract length not stated.",
+  "us": false
+ },
+ {
   "a": "TV-L E14; 2+3 year contract; funding for one PhD student plus travel",
   "added": "2026-10-02",
   "c": "Fellowship",
@@ -16076,6 +16345,33 @@
   "u": "https://academicjobsonline.org/ajo/jobs/33235",
   "unv": "Start date and citizenship rules not stated; applications go through UT's job portal (job ID 10279), which was not opened.",
   "us": false
+ },
+ {
+  "a": "$6,550 stipend, on-campus housing, food and travel allowances",
+  "added": "2026-12-21",
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-02-05",
+  "dt": "Application opened Dec 16, 2026; due Feb 5, 2027. Program runs June 21-Aug 20, 2027",
+  "e": "Nine-week summer research program in a MEM-C lab at the University of Washington, which works on nanoscale and two-dimensional quantum materials for quantum sensing, information, spin-photonic and energy uses. For undergraduates who are 18 or older and have completed about one year of college STEM coursework; US citizens, US nationals or permanent residents only.",
+  "f": "University of Washington Molecular Engineering Materials Center (NSF MRSEC)",
+  "fields": [
+   "mat",
+   "cmx",
+   "phot",
+   "qp"
+  ],
+  "id": "uw-memc-mrsec-reu-2027",
+  "n": "UW MEM-C MRSEC Summer REU (Summer 2027)",
+  "nom": false,
+  "s": "open",
+  "src": "other:uw-memc-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://mem-c.washington.edu/undergraduates/reu/",
+  "unv": "Applications go through the NSF ETAP system; the time of day for the deadline is not stated.",
+  "us": true
  },
  {
   "a": "$7,000 stipend ($700/week), housing, travel allowance up to $600 and a small meal allowance",

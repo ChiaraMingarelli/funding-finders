@@ -366,6 +366,42 @@
   "us": false
  },
  {
+  "a": "Up to 8 awards of about $150,000-$500,000 per year for 2-3 years",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Federal grant",
+  "checked": "2026-12-21",
+  "d": "2027-01-26",
+  "dt": "Required white paper due 11:59 PM ET, Jan 26, 2027 (questions by Jan 15, 2027); white paper feedback by Mar 5, 2027; full proposals due through Grants.gov by 5:00 PM ET, Apr 2, 2027",
+  "e": "One-time AFOSR call for research on new qubit platforms for fault-tolerant quantum computing that show a quantifiable advantage over the current state of the art. US and foreign universities, non-profits and industrial labs may apply (PI employed full time in a regular position); FFRDC and DoD-lab researchers are not eligible; no cost share.",
+  "f": "Air Force Office of Scientific Research (DoD)",
+  "fields": [
+   "qp",
+   "cmx",
+   "amo"
+  ],
+  "id": "afosr-inqs-qubit-science-fault-tolerant-qc-fy27",
+  "n": "AFOSR Innovations in Qubit Science for Fault Tolerant Quantum Computing (INQS), FY 2027 (FA9550-27-S-0003)",
+  "nofo": [
+   {
+    "opp": "FA955027S003",
+    "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3"
+   }
+  ],
+  "nom": false,
+  "s": "open",
+  "src": "grants:FA955027S003",
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3",
+  "us": false
+ },
+ {
   "a": "$100K–$300K/yr encouraged; most awards 3 years (≤5)",
   "added": "2026-09-28",
   "aud": [
@@ -5051,6 +5087,41 @@
   ],
   "u": "https://inspirehep.net/jobs/3138797",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend; room and board covered up to about $5,000; up to $500 travel",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-02-03",
+  "dt": "Wed Feb 3, 2027, 11:59 pm ET, via NSF ETAP; program runs May 24 to July 30, 2027",
+  "e": "NSF-funded summer research program in the CU Boulder physics department and JILA, with projects in AMO and laser physics, condensed matter, biophysics, nuclear and high-energy physics, plasma physics and other areas. US citizens, nationals or permanent residents who have completed at least one year of college and have not yet graduated with a physics degree.",
+  "f": "University of Colorado Boulder, Department of Physics and JILA (NSF REU site)",
+  "fields": [
+   "amo",
+   "cmx",
+   "bio",
+   "ppx",
+   "nux"
+  ],
+  "id": "cu-boulder-physics-jila-reu-2027",
+  "n": "CU Boulder Physics/JILA REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:cu-boulder-physics-jila-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.colorado.edu/physics-jila-reu/application",
+  "unv": "The financial support page does not name a program year (details are confirmed in offer letters).",
+  "us": true
  },
  {
   "a": "Postdoctoral position; salary not stated",
@@ -12546,6 +12617,46 @@
   "us": false
  },
  {
+  "a": "Seven positions; four-year appointment renewed annually; monthly salary plus research and overseas travel funding (amount not stated)",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ap",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-20",
+  "dt": "Jan 20, 2027 (JST); applications continue to be accepted until the positions are filled",
+  "e": "Seven postdoc positions in groups on quantum black holes, early-universe cosmology, holography and quantum information, nonequilibrium quantum matter, topological phases and quantum geometry, based at Tokyo, Nagoya, Kyoto or Osaka, with long research stays abroad. PhD by the start date (April 2027 preferred); no citizenship limit stated.",
+  "f": "Yukawa Institute for Theoretical Physics, Kyoto University (JSPS project, PI Tadashi Takayanagi)",
+  "fields": [
+   "ppt",
+   "grav",
+   "astro",
+   "cmt",
+   "qp"
+  ],
+  "id": "kyoto-jsps-ngtp-quantum-theory-postdocs-2027",
+  "n": "Kyoto/Tokyo/Nagoya/Osaka: Postdocs in Next-Generation Theoretical Physics (quantum information, quantum matter, quantum cosmology)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33603",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33603",
+  "unv": "Salary amount not stated on the posting.",
+  "us": false
+ },
+ {
   "a": "JPY 320,000-370,000 per month; contract to March 31, 2030, renewed yearly",
   "added": "2026-11-03",
   "asub": [
@@ -13189,6 +13300,43 @@
   "us": false
  },
  {
+  "a": "X-ray free-electron laser beam time; no charge for submitting proposals or running experiments (users pay their own travel)",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Instrumentation",
+  "checked": "2026-12-21",
+  "d": "2027-02-10",
+  "dt": "Run 28 Regular User and Data Collection & Screening proposals due Feb 10, 2027; Rapid Access and proprietary proposals are always open",
+  "e": "Call for proposals for experiments at SLAC's Linac Coherent Light Source X-ray free-electron laser during Run 28 (October 2027 to July 2028), as Regular User or short Data Collection & Screening proposals. Access is open to the international community.",
+  "f": "SLAC National Accelerator Laboratory / DOE BES",
+  "fields": [
+   "amo",
+   "cmx",
+   "mat",
+   "bio",
+   "phot",
+   "inst"
+  ],
+  "id": "lcls-run-28-user-proposals",
+  "n": "LCLS Run 28 User Proposals (Oct 2027 - Jul 2028)",
+  "nom": false,
+  "pt": "other",
+  "s": "open",
+  "src": "other:lcls-run28",
+  "stages": [
+   "tt",
+   "ten",
+   "pd",
+   "gr"
+  ],
+  "u": "https://lcls.slac.stanford.edu/proposals",
+  "unv": "The proposals page does not give a submission time of day or further eligibility rules; it recommends contacting the user office before submitting.",
+  "us": false
+ },
+ {
   "a": "£41,064–£48,822; fixed term 24 months",
   "added": "2026-10-27",
   "aud": [
@@ -13219,6 +13367,37 @@
   ],
   "u": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1141",
   "unv": "Visa or right-to-work conditions not checked.",
+  "us": false
+ },
+ {
+  "a": "Fees including full board expected to be 150-250 EUR (exact amount set when registration opens)",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-21",
+  "d": "2027-03-15",
+  "dt": "Applications due Mar 15, 2027; acceptance Apr 16, 2027; school Sept 26-Oct 1, 2027 (pre-school in Grenoble Sept 22-24)",
+  "e": "One-week school on correlated quantum matter at Les Houches, France, with specific participation from Japan. Open worldwide to graduate students and early-career researchers; apply with a form, cover letter, CV and a reference letter (postdocs add a publication list).",
+  "f": "Les Houches School of Physics",
+  "fields": [
+   "cmt",
+   "cmx"
+  ],
+  "id": "les-houches-2027-asymmetry-quantum-matter",
+  "n": "Les Houches Asymmetry School 2027: Quantum Matter from Strong Correlations to Cross Correlations",
+  "nom": false,
+  "pt": "other",
+  "s": "open",
+  "src": "other:leshouches-asym-2027",
+  "stages": [
+   "gr",
+   "pd"
+  ],
+  "u": "https://leshouchesasym.sciencesconf.org/",
+  "unv": "The site does not say explicitly that applications are open now, and names no travel or fee grants.",
   "us": false
  },
  {
@@ -14532,6 +14711,38 @@
    "ten"
   ],
   "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/max-planck-humboldt-research-award",
+  "us": false
+ },
+ {
+  "a": "Level A, AUD 90,321–122,561 per year plus 17% superannuation; full time, 2-year fixed term",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-05",
+  "dt": "Application deadline Feb 5, 2027 (job JR-021179)",
+  "e": "Theory postdoc on novel quantum codes, error correction and fault-tolerant gates (including continuous-variable and qudit encodings) with Josh Combes, co-mentored by Nicolas Menicucci (RMIT), within the QPI centre. Requires a PhD (or near completion) in physics, mathematics, computer science or related field; no citizenship limit stated.",
+  "f": "University of Melbourne, School of Physics (Josh Combes), ARC Centre of Excellence for Quantum Computer Performance and Integration",
+  "fields": [
+   "qp"
+  ],
+  "id": "melbourne-fault-tolerant-qc-research-fellow",
+  "n": "University of Melbourne: Research Fellow in New Directions in Fault-Tolerant Quantum Computing (QPI)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:quantiki-melbourne-ftqc-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://unimelb.wd105.myworkdayjobs.com/en-GB/UoM_External_Career/job/Parkville-Victoria/Research-Fellow-in-New-Directions-in-Fault-Tolerant-Quantum-Computing_JR-021179",
+  "unv": "Deadline from the Quantiki listing (Feb 5, 2027); the university's job posting is listed until Feb 6, 2027. Visa or work-rights requirements not stated.",
   "us": false
  },
  {
@@ -22517,6 +22728,40 @@
   "us": true
  },
  {
+  "a": "not listed; up to 1 year, renewable at Sandia's discretion up to five more years",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ng",
+   "ap"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": null,
+  "dt": "Posted Dec 18, 2026 (req 700108); open a minimum of 3 days, no closing date stated",
+  "e": "Experimental postdoc operating and characterizing superconducting qubits of standard and novel designs at dilution-refrigerator temperatures, Albuquerque, onsite. PhD in physics, applied physics, EE or related field within 5 years of hire; requires a DOE Q clearance, so U.S. citizenship is required.",
+  "f": "Sandia National Laboratories, Quantum Phenomena Department",
+  "fields": [
+   "qp",
+   "cmx",
+   "dev"
+  ],
+  "id": "sandia-700108-superconducting-qubits-pd",
+  "n": "Sandia National Laboratories: Postdoctoral Appointee, Experimental Quantum Computing (superconducting qubits), Onsite",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:sandia-700108",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://sandia.jobs/albuquerque-nm/postdoctoral-appointee-experimental-quantum-computing-onsite/92E19777E6074F56B509C449458E658D25/job/",
+  "unv": "Salary and closing date not stated. The job page loads by JavaScript; details read from the official sandia.jobs RSS feed, which listed req 700108 on Dec 21, 2026.",
+  "us": true
+ },
+ {
   "a": "Competitive salary, moving expenses and travel allowance; 2 years, possible 3rd",
   "added": "2026-10-07",
   "aud": [
@@ -25454,6 +25699,41 @@
   "us": false
  },
  {
+  "a": "2 years from April or fall 2027; about JPY 4.8 million per year plus modest research and travel support",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-15",
+  "dt": "Full consideration for applications received by Jan 15, 2027; later applications may be considered until the position is filled",
+  "e": "One theory postdoc in Sendai working with Fuminobu Takahashi on dark matter, axions and axion-like particles, inflation and early-universe cosmology. PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "Tohoku University, Particle Theory and Cosmology Group",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "tohoku-takahashi-particle-cosmology-postdoc-2027",
+  "n": "Tohoku University: Postdoc in Particle Theory and Cosmology (Fuminobu Takahashi)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33725",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33725",
+  "us": false
+ },
+ {
   "a": "From CAD 83,985 (RO/RCO-2)",
   "added": "2026-10-15",
   "aud": [
@@ -25804,6 +26084,35 @@
   ],
   "u": "https://www.cda.cit.tum.de/jobs/postdoc-quantum-computing-software/",
   "unv": "Contract length not stated; no citizenship restriction stated",
+  "us": false
+ },
+ {
+  "a": "Full-time doctoral position, TV-L E13 (German public-sector scale)",
+  "added": "2026-12-21",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Graduate program",
+  "checked": "2026-12-21",
+  "d": "2027-01-07",
+  "dt": "Application deadline Jan 7, 2027 (by email); start as soon as possible",
+  "e": "PhD developing automated physical simulation and verification (EM simulation, parameter extraction, equivalent-circuit models) for superconducting quantum chip design, within the Munich Quantum Toolkit. Requires a master's (completed or nearly) in computer science, mathematics, physics, electrical engineering or related field; no citizenship limit stated.",
+  "f": "Technical University of Munich, Chair for Design Automation (Robert Wille)",
+  "fields": [
+   "qp",
+   "dev"
+  ],
+  "id": "tum-cda-superconducting-chip-design-phd",
+  "n": "Technical University of Munich: Doctoral Candidate in Superconducting Quantum Chip Design (Chair for Design Automation)",
+  "nom": false,
+  "s": "open",
+  "src": "other:quantiki-tum-cda-sc-chip-design-phd",
+  "stages": [
+   "gr"
+  ],
+  "u": "https://www.cda.cit.tum.de/jobs/doctoral-candidate-superconducting-quantum-chip-design/",
+  "unv": "Contract length not stated.",
   "us": false
  },
  {
@@ -26836,6 +27145,42 @@
   ],
   "u": "https://inspirehep.net/jobs/3218289",
   "unv": "No UCD-hosted ad found; applications go through a Google form (https://forms.gle/VARZsnqbz4SeGM39A). Salary not listed.",
+  "us": false
+ },
+ {
+  "a": "3 years; Research Ireland New Post-Doctoral Researcher Level 2A, Point 1 (about EUR 47k gross per year) plus research and travel funds",
+  "added": "2026-12-21",
+  "asub": [
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "radar",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-01-15",
+  "dt": "Expressions of interest by Jan 15, 2027",
+  "e": "Postdoc funded by the Research Ireland grant \"Scattered and plunging black holes\": waveform models for intermediate mass-ratio inspirals (merger and ringdown) and hyperbolic scattering, linked to post-Minkowskian results. Expertise in black hole perturbation theory or self-force preferred; no citizenship limit stated.",
+  "f": "University College Dublin, Relativity Group (Niels Warburton)",
+  "fields": [
+   "grav"
+  ],
+  "id": "ucd-warburton-self-force-gw-postdoc",
+  "n": "University College Dublin: Postdoc in gravitational self-force modelling (Warburton group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:hyperspace-ucd-warburton-self-force-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://hyperspace.uni-frankfurt.de/2026/12/21/postdoctoral-position-in-gravitational-self-force-modelling/",
+  "unv": "Posted by Niels Warburton on Hyperspace; the application is a Google Form that needs sign-in, so no separate host ad was read. Start date not stated.",
   "us": false
  },
  {
@@ -29452,6 +29797,42 @@
   "us": false
  },
  {
+  "a": "2 years, possible 1-year extension, starting fall 2027; salary not stated",
+  "added": "2026-12-21",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-01",
+  "dt": "Feb 1, 2027 (full consideration)",
+  "e": "Theory postdoc in Hefei on physics beyond the Standard Model: dark matter phenomenology, astrophysical and cosmological probes of new physics, quantum-device dark matter detection and cosmological phase transitions. PhD by August 2027; no citizenship limit stated.",
+  "f": "University of Science and Technology of China, Department of Modern Physics (Peizhi Du)",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "ustc-du-particle-theory-cosmology-postdoc-2027",
+  "n": "USTC: Postdoc in Theoretical Particle Physics and Cosmology (Peizhi Du group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33723",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33723",
+  "unv": "Salary not stated on the posting.",
+  "us": false
+ },
+ {
   "a": "150,000–250,000 CNY/yr; 2 years, renewable for 1; travel funds",
   "added": "2026-10-28",
   "asub": [
@@ -29963,6 +30344,45 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33235",
   "unv": "Start date and citizenship rules not stated; applications go through UT's job portal (job ID 10279), which was not opened.",
+  "us": false
+ },
+ {
+  "a": "Project Researcher; about JPY 350,000 per month (example given); renewable annually up to 3 years",
+  "added": "2026-12-21",
+  "asub": [
+   "cos",
+   "inst"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast",
+   "radar"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-21",
+  "d": "2027-02-15",
+  "dt": "Full consideration for applications received by Feb 15, 2027; later applications may be considered until the positions are filled",
+  "e": "Experimental postdoc on CMB polarization (instrument development, observations and data analysis, mainly for the Simons Observatory) and/or quantum-sensing searches for axion dark matter and GHz gravitational waves. PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "University of Tokyo, Department of Physics, Kusaka Group",
+  "fields": [
+   "astro",
+   "ppx",
+   "inst",
+   "grav"
+  ],
+  "id": "utokyo-kusaka-cmb-quantum-sensing-postdoc-2027",
+  "n": "University of Tokyo: Postdoc in CMB Cosmology and Quantum Sensing (Kusaka group)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33683",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.phys.s.u-tokyo.ac.jp/en/job_info/5907/",
   "us": false
  },
  {
