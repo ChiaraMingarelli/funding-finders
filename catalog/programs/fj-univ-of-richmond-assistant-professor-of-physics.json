@@ -24,6 +24,6 @@
   "fj"
  ],
  "u": "https://richmond.wd5.myworkdayjobs.com/staff_faculty/job/UR-Main-Campus/Assistant-Professor-of-Physics_JR101387",
- "unv": "Job-board copies (Physics Today, Inside Higher Ed) show it closed or expired, but the university's Workday posting JR101387 was still accepting applications on Nov 30, 2026. On Dec 7 and Dec 14, 2026 the Workday page returned a security check (HTTP 429), so it was not rechecked.",
+ "unv": "Job-board copies (Physics Today, Inside Higher Ed) show it closed or expired, but the university's Workday posting JR101387 was still accepting applications on Nov 30, 2026. On Dec 7 and Dec 14, 2026 the Workday page returned a security check (HTTP 429); on Dec 21, 2026 it showed only the job title and summary and its job data returned a security check, so it was not rechecked.",
  "us": false
 }

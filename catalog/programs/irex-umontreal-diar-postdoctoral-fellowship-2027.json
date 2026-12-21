@@ -11,7 +11,7 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-16",
+ "checked": "2026-12-21",
  "d": null,
  "dt": "Full consideration for applications by Dec 15, 2026, 11:59 pm ET; open until filled; Dec 15, 2026 date passed, the posting says applications are considered until the position is filled",
  "e": "Two-year postdoc (renewable for a third), half on instrument, pipeline and data work (precision radial velocity preferred) and half on independent research in exoplanets and related astrophysics. PhD required by the start; preference for those within 3 years of the PhD; no citizenship limit is stated.",
@@ -32,6 +32,6 @@
   "pd"
  ],
  "u": "https://exoplanetes.umontreal.ca/en/job/2027-data-instrumentation-and-astrophysical-research-postdoctoral-fellowship/",
- "unv": "The host page was read on Dec 14, 2026 (after connection failures and HTTP 503 errors Nov 2 to Dec 7); curl still failed to connect. The application form is a Google form linked from the host page.",
+ "unv": "curl could not connect to the host page; it was read with a web fetch on Dec 21, 2026 (competition open, remains open until filled). The application form is a Google form linked from the host page.",
  "us": false
 }

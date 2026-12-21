@@ -5,9 +5,9 @@
   "yale"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-14",
- "d": "2026-12-20",
- "dt": "2026/12/20 23:59:59 (time zone not stated on page); review starts then and continues until positions are filled",
+ "checked": "2026-12-21",
+ "d": null,
+ "dt": "Review started Dec 20, 2026 and continues until the positions are filled (AJO)",
  "e": "Underground (dark matter, neutrinos) and accelerator-based (LHC-ATLAS, muon science, light dark matter) experiments. PhD in experimental particle physics; start Fall 2027.",
  "f": "Shanghai Jiao Tong University, Tsung-Dao Lee Institute, Particle and Nuclear Division (Jianglai Liu, Kim Siang Khaw, Haijun Yang and others)",
  "fields": [
@@ -19,7 +19,7 @@
  "n": "TDLI (SJTU): Postdoc - Experimental Particle & Nuclear Physics",
  "nom": false,
  "pt": "group",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32305",
  "stages": [
   "pd"

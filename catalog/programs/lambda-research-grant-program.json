@@ -1,5 +1,5 @@
 {
- "a": "Lambda GPU cloud credits; the amount is not stated on the program pages",
+ "a": "Up to $5,000 in Lambda GPU cloud credits",
  "added": "2026-12-14",
  "aud": [
   "yale",
@@ -9,7 +9,7 @@
   "ast"
  ],
  "c": "Compute",
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "d": null,
  "dt": "Rolling: applications are accepted on a rolling basis through the form on the program page",
  "e": "Lambda GPU cloud credits for research projects that need compute, mainly in AI and machine learning. Recipients range from university labs to independent researchers; no citizenship or country limits are stated.",
@@ -33,6 +33,6 @@
   "gr"
  ],
  "u": "https://lambda.ai/research",
- "unv": "The program pages read (lambda.ai/research and Lambda's report on grant recipients) give no award size or formal eligibility rules; the application form itself was not read.",
+ "unv": "The program page (read Dec 21, 2026) gives no formal eligibility rules and no longer states the rolling basis in its text; it shows an open application form with no deadline. The application form itself was not read.",
  "us": false
 }

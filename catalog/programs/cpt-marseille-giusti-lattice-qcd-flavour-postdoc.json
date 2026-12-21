@@ -1,14 +1,14 @@
 {
- "a": "2 years with a possible 1-year extension; salary not stated",
+ "a": "24-month contract (INSPIRE mentions a possible 1-year extension); gross monthly salary €3,131 to €4,342",
  "added": "2026-12-15",
  "aud": [
   "yale",
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "d": "2027-01-04",
- "dt": "Jan 4, 2027, through the CNRS jobs portal",
+ "dt": "Jan 4, 2027, 23:59, through the CNRS jobs portal",
  "e": "Postdoc doing lattice QCD+QED calculations of hadronic quantities for precision flavour tests of the Standard Model, within Davide Giusti's CNRS junior professorship at CPT Marseille. No citizenship limit stated.",
  "f": "Centre de Physique Théorique (CPT), Marseille, CNRS",
  "fields": [
@@ -26,6 +26,6 @@
   "pd"
  ],
  "u": "https://emploi.cnrs.fr/Offres/CDD/UMR7332-CATLEV-067/Default.aspx?lang=EN",
- "unv": "Salary and start date not checked; details from the INSPIRE record (read Dec 15, 2026); the CNRS page was not opened.",
+ "unv": "The CNRS page gives the date of hire as 01/10/2027 without stating the date format, so the start date is not given here; the 1-year extension is from the INSPIRE record only.",
  "us": false
 }

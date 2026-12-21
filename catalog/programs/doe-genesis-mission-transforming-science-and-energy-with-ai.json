@@ -7,9 +7,9 @@
   "ast"
  ],
  "c": "Federal grant",
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "d": null,
- "dt": "FY26 deadlines (May 1 and May 19, 2026) have passed; the Dec 17, 2026 date is only for FY26 Phase I awardees. DOE says it plans a second competition in FY27, not posted yet",
+ "dt": "FY26 deadlines (May 1 and May 19, 2026) have passed. Amendment 000004 (Dec 16, 2026) keeps the RFA open to Sep 30, 2027 only for FY26 Phase I awardees with a Go decision; DOE will not consider any other Phase I or Phase II applications under this RFA in FY27. No new competition is posted.",
  "e": "Research, tenure-track and tenured faculty; limited submission (one lead application per focus area per institution at peer universities). Non-US citizens can be PI if authorized to work.",
  "f": "DOE Office of Science",
  "fields": [
@@ -33,5 +33,6 @@
   "ten"
  ],
  "u": "https://science.osti.gov/grants/FOAs/Open",
+ "unv": "DOE has not said whether a new Genesis Mission competition will be issued under a new NOFO.",
  "us": false
 }

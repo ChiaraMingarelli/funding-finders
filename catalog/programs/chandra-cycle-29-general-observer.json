@@ -1,5 +1,5 @@
 {
- "a": "Observing time + funds",
+ "a": "Chandra X-ray observing time; about 200 awards totaling about $10M expected for eligible US-based investigators",
  "added": "2026-09-29",
  "asub": [
   "he"
@@ -10,10 +10,10 @@
   "ast"
  ],
  "c": "Observing time",
- "checked": "2026-12-14",
- "d": null,
- "dt": "Call for proposals usually December (Cycle 28 deadline was Mar 18, 2026)",
- "e": "Open internationally, but funding goes only to US-based investigators.",
+ "checked": "2026-12-21",
+ "d": "2027-03-17",
+ "dt": "Cycle 29 call released Dec 17, 2026; proposals due Mar 17, 2027, 6 pm EDT; peer review June 2027",
+ "e": "Annual call for Chandra X-ray observing proposals. Investigators worldwide may propose, but funding goes only to investigators at US institutions; from Cycle 29 archival and theory proposals are no longer part of this call (NASA now solicits them through ADAP and ATP).",
  "f": "NASA / Chandra X-ray Center",
  "fields": [
   "astro"
@@ -24,13 +24,12 @@
  "nom": false,
  "pt": "other",
  "region": "US",
- "s": "watch",
+ "s": "open",
  "stages": [
   "tt",
   "ten",
   "pd"
  ],
  "u": "https://cxc.harvard.edu/proposer/",
- "unv": "Cycle 29 dates not posted as of Dec 14, 2026 (the proposer page still shows Cycle 28).",
  "us": false
 }

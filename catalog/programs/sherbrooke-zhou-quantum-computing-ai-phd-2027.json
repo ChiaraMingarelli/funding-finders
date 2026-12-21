@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Graduate program",
- "checked": "2026-12-14",
- "d": "2026-12-20",
- "dt": "Applications by Dec 20, 2026 get full consideration; reviewed on a rolling basis until filled; start Fall 2027",
+ "checked": "2026-12-21",
+ "d": null,
+ "dt": "Applications received by Dec 20, 2026 got full consideration; applications are still reviewed on a rolling basis until the positions are filled; start Fall 2027",
  "e": "PhD positions on quantum algorithms, quantum error correction, quantum learning and AI for quantum computing, with links to Mila and IBM Quantum. Open to students from physics, computer science, mathematics and related fields; no citizenship limit stated.",
  "f": "Université de Sherbrooke, Institut quantique; Prof. Cunlu Zhou",
  "fields": [
@@ -17,7 +17,7 @@
  "id": "sherbrooke-zhou-quantum-computing-ai-phd-2027",
  "n": "Université de Sherbrooke: PhD positions in Quantum Computing and AI, Fall 2027 (Zhou group)",
  "nom": false,
- "s": "open",
+ "s": "rolling",
  "src": "other:sherbrooke-zhou-phd-2027",
  "stages": [
   "gr"

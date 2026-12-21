@@ -26,6 +26,6 @@
   "pd"
  ],
  "u": "https://amministrazionetrasparente.gssi.it/page/75/details/39261/call-for-postdoctoral-research-fellowships-procedura-selettiva-per-il-conferimento-di-incarichi-postdottorali_art-22-bis-l-2402010-novembre-2026.html",
- "unv": "Deadline from INSPIRE 3238181 (still open with Jan 15, 2027 on Dec 14, 2026); the GSSI call page returned a bot check (HTTP 428) on Dec 14, 2026, so the call document was not read.",
+ "unv": "Deadline from INSPIRE 3238181 (still open with Jan 15, 2027 on Dec 21, 2026). INSPIRE now gives the contract type as Incarico di Ricerca and links a different GSSI call page (details/39262, research fellowships under art. 22-ter); the GSSI site returned HTTP 403 on Dec 21, 2026, so neither call document was read.",
  "us": false
 }

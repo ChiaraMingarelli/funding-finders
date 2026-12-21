@@ -8,10 +8,10 @@
   "ast"
  ],
  "c": "Summer program",
- "checked": "2026-12-14",
- "d": null,
- "dt": "Application opened Dec 7, 2026 on NSF ETAP; the page gives the deadline as Jan 29 without a year",
- "e": "NSF-funded 10-week summer research program, May 25 to July 30, 2027, for ten students, with mentors in astronomy and astrophysics, cosmology, particle, nuclear and plasma physics, optics, condensed matter and quantum information. US citizens or permanent residents only.",
+ "checked": "2026-12-21",
+ "d": "2027-01-29",
+ "dt": "Jan 29, 2027 (the page says \"January 29th\" for the summer 2027 program); application opened Dec 7, 2026 on NSF ETAP",
+ "e": "NSF-funded 10-week summer research program, May 24 to July 30, 2027, for ten students, with mentors in astronomy and astrophysics, cosmology, particle, nuclear and plasma physics, optics, condensed matter and quantum information. US citizens or permanent residents only.",
  "f": "University of Rochester, Department of Physics and Astronomy (NSF REU site)",
  "fields": [
   "all"
@@ -26,6 +26,6 @@
   "ug"
  ],
  "u": "https://www.pas.rochester.edu/undergraduate/reu/index.html",
- "unv": "The page states the deadline as \"January 29th\" without a year, so no date is set here. Some details on the page may still be from summer 2026.",
+ "unv": "The page gives the deadline as \"January 29th\" without a year; on Dec 21, 2026 it described the summer 2027 program (May 24 to July 30, 2027) with the application open since Dec 7, 2026, so the year is taken as 2027. Some details on the page may still be from summer 2026.",
  "us": true
 }

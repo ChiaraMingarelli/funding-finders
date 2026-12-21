@@ -1,13 +1,13 @@
 {
- "a": "C$9,500 for 16 weeks (amount stated for summer 2025)",
+ "a": "C$11,000 for 16 weeks",
  "added": "2026-10-01",
  "aud": [
   "ng"
  ],
  "c": "Summer program",
- "checked": "2026-12-14",
- "d": null,
- "dt": "2026 deadline was Jan 30, 2026; 2027 date not posted",
+ "checked": "2026-12-21",
+ "d": "2027-01-22",
+ "dt": "Summer 2027 applications due Jan 22, 2027, 11:59 pm; program runs May 3 to Aug 20, 2027",
  "e": "For full-time undergraduates at a Canadian university who are eligible to work in Canada; NSERC USRA funding requires citizenship/PR. 16-week theory/computational projects at CITA, including GW and pulsar-related theory.",
  "f": "Canadian Institute for Theoretical Astrophysics",
  "fields": [
@@ -19,12 +19,11 @@
  "nfit": "Medium",
  "nom": false,
  "region": "Canada",
- "s": "watch",
+ "s": "open",
  "src": "other:cita",
  "stages": [
   "ug"
  ],
  "u": "https://www.cita.utoronto.ca/summer-undergraduate-research-fellowship-surf/",
- "unv": "The CITA SURF page still shows the summer 2025 round (deadline Jan 31, 2025) as of Nov 30, 2026; the 2027 deadline and stipend are not posted.",
  "us": false
 }

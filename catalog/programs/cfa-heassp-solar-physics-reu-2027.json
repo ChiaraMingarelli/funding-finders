@@ -9,10 +9,10 @@
   "ast"
  ],
  "c": "Summer program",
- "checked": "2026-12-14",
- "d": null,
- "dt": "Deadline not yet announced (the page says likely early February 2027); the application portal is expected to open in early December 2026",
- "e": "Summer REU in solar physics at the Center for Astrophysics in Cambridge, MA. US citizens, US nationals and permanent residents only (including those at non-US colleges).",
+ "checked": "2026-12-21",
+ "d": "2027-02-01",
+ "dt": "Application deadline Feb 1, 2027; the application portal is expected to open in mid to late December 2026 (it is being moved to a new platform)",
+ "e": "Summer REU in solar physics at the Center for Astrophysics in Cambridge, MA. US citizens, US nationals and permanent residents only (including those at non-US colleges); current or incoming Harvard students are not eligible.",
  "f": "Center for Astrophysics | Harvard & Smithsonian, High Energy Astrophysics and Solar & Stellar Physics",
  "fields": [
   "astro"
@@ -22,12 +22,12 @@
  "nfit": "Medium",
  "nom": false,
  "region": "US",
- "s": "watch",
+ "s": "open",
  "src": "other:cfa-solar-reu-2027",
  "stages": [
   "ug"
  ],
  "u": "https://www.cfa.harvard.edu/opportunities/graduate-undergraduate-programs/heassp-solar-physics-reu-program",
- "unv": "Exact 2027 deadline and application link not yet posted (Dec 14, 2026); 2027 research projects were posted Dec 9, 2026.",
+ "unv": "The page (Dec 21, 2026) calls its timeline approximate and says exact dates will be posted later; the application portal was not yet open.",
  "us": true
 }

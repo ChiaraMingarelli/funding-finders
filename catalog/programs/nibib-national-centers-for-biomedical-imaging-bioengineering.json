@@ -1,14 +1,14 @@
 {
- "a": "not listed",
+ "a": "Up to $750,000 direct costs per year, plus up to $500,000 in direct costs for special-purpose equipment over five years",
  "added": "2026-09-28",
  "aud": [
   "yale",
   "ap"
  ],
  "c": "Federal grant",
- "checked": "2026-12-14",
- "d": null,
- "dt": "Forecast; est. post Sep 26, 2026 (not yet posted as of Dec 14, 2026); est. due Jan 25, 2027",
+ "checked": "2026-12-21",
+ "d": "2027-05-25",
+ "dt": "NOFO PAR-28-096 posted Dec 15, 2026; first due date May 25, 2027, then Sep 25 / Jan 25 / May 25 each year through Sep 25, 2029 (5 pm local time); NOFO expires Sep 26, 2029",
  "e": "US organizations (foreign ineligible). National technology R&D resource centers in imaging/bioengineering.",
  "f": "NIH NIBIB",
  "fields": [
@@ -16,19 +16,18 @@
   "inst"
  ],
  "id": "nibib-national-centers-for-biomedical-imaging-bioengineering",
- "n": "NIBIB National Centers for Biomedical Imaging & Bioengineering (P41) - forecast",
+ "n": "NIBIB National Centers for Biomedical Imaging & Bioengineering (P41)",
  "nofo": [
   {
-   "opp": "PAR-27-105",
+   "opp": "PAR-28-096",
    "u": "https://simpler.grants.gov/opportunity/3e9fb0bc-ebab-45f3-aacf-906b0ebb446c"
   }
  ],
  "nom": false,
- "s": "watch",
+ "s": "open",
  "stages": [
   "ten"
  ],
  "u": "https://simpler.grants.gov/opportunity/3e9fb0bc-ebab-45f3-aacf-906b0ebb446c",
- "unv": "NOFO PAR-27-105 still listed as a forecast on Grants.gov; due date is an estimate.",
  "us": false
 }
