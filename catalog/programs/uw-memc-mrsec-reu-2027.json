@@ -1,0 +1,30 @@
+{
+ "a": "$6,550 stipend, on-campus housing, food and travel allowances",
+ "added": "2026-12-21",
+ "aud": [
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-21",
+ "d": "2027-02-05",
+ "dt": "Application opened Dec 16, 2026; due Feb 5, 2027. Program runs June 21-Aug 20, 2027",
+ "e": "Nine-week summer research program in a MEM-C lab at the University of Washington, which works on nanoscale and two-dimensional quantum materials for quantum sensing, information, spin-photonic and energy uses. For undergraduates who are 18 or older and have completed about one year of college STEM coursework; US citizens, US nationals or permanent residents only.",
+ "f": "University of Washington Molecular Engineering Materials Center (NSF MRSEC)",
+ "fields": [
+  "mat",
+  "cmx",
+  "phot",
+  "qp"
+ ],
+ "id": "uw-memc-mrsec-reu-2027",
+ "n": "UW MEM-C MRSEC Summer REU (Summer 2027)",
+ "nom": false,
+ "s": "open",
+ "src": "other:uw-memc-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://mem-c.washington.edu/undergraduates/reu/",
+ "unv": "Applications go through the NSF ETAP system; the time of day for the deadline is not stated.",
+ "us": true
+}

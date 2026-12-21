@@ -1,0 +1,35 @@
+{
+ "a": "$7,000 stipend; room and board covered up to about $5,000; up to $500 travel",
+ "added": "2026-12-21",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-21",
+ "d": "2027-02-03",
+ "dt": "Wed Feb 3, 2027, 11:59 pm ET, via NSF ETAP; program runs May 24 to July 30, 2027",
+ "e": "NSF-funded summer research program in the CU Boulder physics department and JILA, with projects in AMO and laser physics, condensed matter, biophysics, nuclear and high-energy physics, plasma physics and other areas. US citizens, nationals or permanent residents who have completed at least one year of college and have not yet graduated with a physics degree.",
+ "f": "University of Colorado Boulder, Department of Physics and JILA (NSF REU site)",
+ "fields": [
+  "amo",
+  "cmx",
+  "bio",
+  "ppx",
+  "nux"
+ ],
+ "id": "cu-boulder-physics-jila-reu-2027",
+ "n": "CU Boulder Physics/JILA REU (Summer 2027)",
+ "nfit": "Low",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:cu-boulder-physics-jila-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.colorado.edu/physics-jila-reu/application",
+ "unv": "The financial support page does not name a program year (details are confirmed in offer letters).",
+ "us": true
+}

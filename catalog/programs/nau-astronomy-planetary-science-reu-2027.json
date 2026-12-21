@@ -1,0 +1,30 @@
+{
+ "a": "$7,000 stipend, housing, tuition and fees for one credit hour, and up to $1,000 travel reimbursement",
+ "added": "2026-12-21",
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-21",
+ "d": "2027-02-01",
+ "dt": "Applications open Dec 1 and close Feb 1 for the summer 2027 program (June 1 to Aug 3, 2027); apply on NSF ETAP",
+ "e": "NSF-funded in-person summer research program in Flagstaff with mentors at NAU, the USGS Astrogeology Science Center, Lowell Observatory and the Naval Observatory Flagstaff Station; past projects covered planetary science, stellar and extragalactic astrophysics and instrumentation. US citizens, permanent residents or students from US possessions who are enrolled undergraduates and not graduating before the program.",
+ "f": "Northern Arizona University, Department of Astronomy and Planetary Science (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "nau-astronomy-planetary-science-reu-2027",
+ "n": "NAU Astronomy and Planetary Science REU (Summer 2027)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:nau-astro-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://in.nau.edu/astro-reu/",
+ "unv": "The page banner says the summer 2027 application closes \"February 1\" without a year or time of day; the year is taken as 2027 from the banner. The page's Program Deadlines section still shows summer 2026 dates.",
+ "us": true
+}

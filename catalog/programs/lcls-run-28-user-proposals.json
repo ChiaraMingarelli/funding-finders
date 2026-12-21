@@ -1,0 +1,37 @@
+{
+ "a": "X-ray free-electron laser beam time; no charge for submitting proposals or running experiments (users pay their own travel)",
+ "added": "2026-12-21",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Instrumentation",
+ "checked": "2026-12-21",
+ "d": "2027-02-10",
+ "dt": "Run 28 Regular User and Data Collection & Screening proposals due Feb 10, 2027; Rapid Access and proprietary proposals are always open",
+ "e": "Call for proposals for experiments at SLAC's Linac Coherent Light Source X-ray free-electron laser during Run 28 (October 2027 to July 2028), as Regular User or short Data Collection & Screening proposals. Access is open to the international community.",
+ "f": "SLAC National Accelerator Laboratory / DOE BES",
+ "fields": [
+  "amo",
+  "cmx",
+  "mat",
+  "bio",
+  "phot",
+  "inst"
+ ],
+ "id": "lcls-run-28-user-proposals",
+ "n": "LCLS Run 28 User Proposals (Oct 2027 - Jul 2028)",
+ "nom": false,
+ "pt": "other",
+ "s": "open",
+ "src": "other:lcls-run28",
+ "stages": [
+  "tt",
+  "ten",
+  "pd",
+  "gr"
+ ],
+ "u": "https://lcls.slac.stanford.edu/proposals",
+ "unv": "The proposals page does not give a submission time of day or further eligibility rules; it recommends contacting the user office before submitting.",
+ "us": false
+}

@@ -1,0 +1,36 @@
+{
+ "a": "Up to 8 awards of about $150,000-$500,000 per year for 2-3 years",
+ "added": "2026-12-21",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Federal grant",
+ "checked": "2026-12-21",
+ "d": "2027-01-26",
+ "dt": "Required white paper due 11:59 PM ET, Jan 26, 2027 (questions by Jan 15, 2027); white paper feedback by Mar 5, 2027; full proposals due through Grants.gov by 5:00 PM ET, Apr 2, 2027",
+ "e": "One-time AFOSR call for research on new qubit platforms for fault-tolerant quantum computing that show a quantifiable advantage over the current state of the art. US and foreign universities, non-profits and industrial labs may apply (PI employed full time in a regular position); FFRDC and DoD-lab researchers are not eligible; no cost share.",
+ "f": "Air Force Office of Scientific Research (DoD)",
+ "fields": [
+  "qp",
+  "cmx",
+  "amo"
+ ],
+ "id": "afosr-inqs-qubit-science-fault-tolerant-qc-fy27",
+ "n": "AFOSR Innovations in Qubit Science for Fault Tolerant Quantum Computing (INQS), FY 2027 (FA9550-27-S-0003)",
+ "nofo": [
+  {
+   "opp": "FA955027S003",
+   "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3"
+  }
+ ],
+ "nom": false,
+ "s": "open",
+ "src": "grants:FA955027S003",
+ "stages": [
+  "tt",
+  "ten"
+ ],
+ "u": "https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3",
+ "us": false
+}
