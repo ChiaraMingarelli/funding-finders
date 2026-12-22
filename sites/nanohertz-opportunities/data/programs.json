@@ -68,29 +68,6 @@
   ]
  },
  {
-  "id": "aanl-yerevan-postdocs-quantum-solitons",
-  "n": "A. I. Alikhanyan National Science Laboratory (Yerevan): Postdocs in quantum solitons",
-  "f": "A. I. Alikhanyan National Science Laboratory, Yerevan",
-  "c": "Group postdoc",
-  "s": "rolling",
-  "d": "2026-12-21",
-  "dt": "Rolling review; INSPIRE deadline Dec 21, 2026; start December 2026 to October 2027",
-  "a": "300,000 AMD per month at start, generally rising to 400,000-800,000 AMD in the first year",
-  "e": "One or two postdocs or long-term visitors on solitons, oscillons and Q-balls in quantum field theory, with applications to cosmology, monopole searches and QCD. No citizenship limit is stated.",
-  "u": "https://qs.aanl.am/",
-  "unv": "The Dec 21 date appears only on INSPIRE (still open on Dec 21, 2026); the group page (reached Dec 21, 2026) says postdoc applications are reviewed on a rolling basis.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-21",
-  "added": "2026-10-31",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "aas-chretien-international-research-grants",
   "n": "AAS Chrétien International Research Grants",
   "f": "American Astronomical Society (AAS)",
@@ -1089,6 +1066,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "bjut-dark-matter-astroparticle-postdoc-2027",
+  "n": "Beijing University of Technology: Postdoc in Dark Matter and Astroparticle Phenomenology",
+  "f": "Beijing University of Technology, Theoretical Physics Group (Houston and Wang)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Due Jan 15, 2027 (by email)",
+  "a": "2 years, possible third year; research funds, housing subsidy and travel",
+  "e": "Postdoc with Nick Houston and Wenyu Wang on dark matter and astroparticle physics; candidates in dark matter, neutrino, astroparticle, particle cosmology or gravitational-wave physics are welcome. No citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3245989",
+  "unv": "No host ad found; applications go by email to the PI. Salary amount not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "bnl-het-qis-colliders-postdoc",
@@ -2457,6 +2457,28 @@
   ]
  },
  {
+  "id": "ctp-pas-warsaw-gw-lensing-postdoc-2027",
+  "n": "Center for Theoretical Physics PAS, Warsaw: Postdoc in Gravitational Lensing and Gravitational Waves (Korzyński)",
+  "f": "Center for Theoretical Physics, Polish Academy of Sciences (Korzyński group)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Due Jan 31, 2027 (ref. MK/35/2026); results by end of Feb 2027",
+  "a": "About PLN 10,470 gross a month; 12 months, renewable up to Oct 2029; start Mar 1, 2027 at the earliest",
+  "e": "Postdoc on the Weave-UNISONO project on lensing of electromagnetic and gravitational waves, including wave propagation beyond geometric optics, with Mikołaj Korzyński and collaborators in Vienna. Needs a PhD from 2020 or later in astronomy, theoretical physics or a related field; no citizenship limit stated.",
+  "u": "https://www.cft.edu.pl/en/praca/open-call-for-a-adjunct-postdoc-position-f-m-x-in-dr-hab-mikolaj-korzynskis-project-mk-33-2026/",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "cu-boulder-physics-jila-reu-2027",
   "n": "CU Boulder Physics/JILA REU (Summer 2027)",
   "f": "University of Colorado Boulder, Department of Physics and JILA (NSF REU site)",
@@ -3035,6 +3057,29 @@
   "added": "2026-12-14",
   "stages": [
    "ug"
+  ]
+ },
+ {
+  "id": "eth-hpcp-lattice-gauge-theory-postdocs-2027",
+  "n": "ETH Zurich: Postdoctoral Positions in Lattice Gauge Theory (HPCP group)",
+  "f": "ETH Zurich, Institute for Theoretical Physics (Marinkovic group)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-11",
+  "dt": "Review starts Jan 11, 2027 and continues until filled",
+  "a": "2 years, possible 1-year extension; start autumn 2027 or earlier",
+  "e": "Postdocs in lattice gauge theory within the NCCR Precision, including precision lattice QCD(+QED) and links to quantum simulation and machine learning. Needs a PhD in theoretical physics, computer science or a related field by the start; no citizenship limit stated.",
+  "u": "https://jobs.itp.phys.ethz.ch/postdoc/",
+  "unv": "Details from the INSPIRE posting (Dec 21, 2026); salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
   ]
  },
  {
@@ -4071,6 +4116,28 @@
   ]
  },
  {
+  "id": "fj-ifs-zagreb-cold-atom-permanent-research-associate",
+  "n": "Institute of Physics, Zagreb: Permanent Research Position in Experimental Cold Atom Physics",
+  "f": "Institute of Physics (IFS), Zagreb, Quantum Technology Group (Ban)",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-04-01",
+  "dt": "Due Apr 1, 2027",
+  "a": "Permanent Research Associate (equivalent to assistant professor); possible promotion after 3 years",
+  "e": "Permanent research post in experimental cold-atom physics (Sr optical clock, cavity QED, quantum memories, photonic lattices) with the expectation of building an independent programme. No citizenship limit stated.",
+  "u": "https://quantiki.org/position/permanent-research-position-experimental-cold-atom-physics-zagreb-croatia",
+  "unv": "No separate host ad found; salary not stated.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
   "id": "fj-ihep-theory-tt-research-assoc-prof",
   "n": "IHEP Beijing: Tenure-Track Research Associate Professor, Theoretical Physics Division",
   "f": "Institute of High Energy Physics, Chinese Academy of Sciences",
@@ -4502,6 +4569,28 @@
    "fj"
   ],
   "d": null
+ },
+ {
+  "id": "fj-nanjing-samuel-ting-institute-faculty-2027",
+  "n": "Nanjing University Samuel Ting Institute: Faculty Positions (all ranks)",
+  "f": "Nanjing University, Samuel Ting Institute and School of Physics",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Due Jan 15, 2027 (INSPIRE listing)",
+  "a": "Assistant, Associate or Full Professor; salary by qualifications",
+  "e": "Faculty at all ranks in theoretical and experimental particle physics, particle astrophysics, detector instrumentation and electronics, and accelerator physics. Needs a PhD in physics or a related field; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3245576",
+  "unv": "No host ad link found; the deadline is the INSPIRE listing's deadline field, not stated in the ad text.",
+  "us": false,
+  "nom": false,
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "fj"
+  ]
  },
  {
   "id": "fj-nantes-subatech-mcf-nuclear-instrumentation",
@@ -7289,29 +7378,6 @@
   ]
  },
  {
-  "id": "henan-soliton-physics-postdoc",
-  "n": "Henan University: Postdoc in Soliton Physics (Gudnason group)",
-  "f": "Henan University, Institute of Contemporary Mathematics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-21",
-  "dt": "Due Dec 21, 2026 via AJO",
-  "a": "1+1 years from Oct 1, 2027; about 150,000 RMB/year before tax",
-  "e": "Postdoc with Sven Bjarke Gudnason on solitons in mathematical physics in 2+1 and 4 dimensions. Requires PhD diploma in hand by the start date; no citizenship restriction stated.",
-  "u": "https://academicjobsonline.org/ajo/HeDa/Math",
-  "unv": "INSPIRE record (3228575) still says open with deadline Dec 21, 2026 (checked Dec 21, 2026); the AJO page for Henan University, Institute of Contemporary Mathematics lists no open position (only an eDelivery link), so applications may go by eDelivery.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-21",
-  "added": "2026-11-17",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "hhu-hannover-ehpas-antimatter-postdoc",
   "n": "HHU Düsseldorf and Leibniz Univ. Hannover: Postdocs in Antimatter Physics (ERC Synergy EHPAS)",
   "f": "Heinrich-Heine-Universität Düsseldorf and Leibniz Universität Hannover (ERC Synergy EHPAS)",
@@ -7330,6 +7396,29 @@
   "nfit": "Low",
   "checked": "2026-12-21",
   "added": "2026-12-09",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "him-mainz-lattice-gauge-theory-postdoc-2027",
+  "n": "Helmholtz Institute Mainz: Postdoctoral Researcher in Lattice Gauge Theory",
+  "f": "Helmholtz Institute Mainz (GSI and Johannes Gutenberg University Mainz)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-12",
+  "dt": "Due Jan 12, 2027 (posting ID 26.175-4310)",
+  "a": "3 years, TVöD-Bund pay; start Oct 1, 2027 or later",
+  "e": "Postdoc in the lattice group (Wittig, von Hippel) on hadron spectroscopy and structure and precision observables in lattice QCD. Needs a PhD in theoretical particle physics focused on lattice QCD; no citizenship limit stated.",
+  "u": "https://www.gsi.de/en/jobscareer/job_offers/online_application",
+  "unv": "Details from the INSPIRE posting (Dec 21, 2026).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
   "stages": [
    "pd"
   ]
@@ -8394,6 +8483,29 @@
   ]
  },
  {
+  "id": "imsc-chennai-hep-postdocs-2027",
+  "n": "Institute of Mathematical Sciences, Chennai: Postdoctoral Positions in High Energy Physics",
+  "f": "Institute of Mathematical Sciences (IMSc), Chennai",
+  "c": "Fellowship",
+  "s": "open",
+  "d": "2027-01-20",
+  "dt": "Applications due Jan 20, 2027; letters due Jan 31, 2027",
+  "a": "1 year, extendable by up to 1 year",
+  "e": "Several institute postdoctoral fellowships in astrophysics and cosmology, particle phenomenology, lattice and non-perturbative QFT, and string theory; fellows pursue independent research. Needs a PhD in physics or a closely related field; no citizenship limit stated.",
+  "u": "https://www.imsc.res.in/heppdf/",
+  "unv": "Salary not stated in the posting.",
+  "us": false,
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "indiana-gao-computational-quantum-materials-postdoc",
   "n": "Indiana University Bloomington: Postdoctoral Fellow in Computational Quantum Materials (Gao group)",
   "f": "Indiana University Bloomington, Intelligent Systems Engineering",
@@ -8641,6 +8753,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "irb-zagreb-flavour-physics-postdoc-2027",
+  "n": "Ruđer Bošković Institute: Postdoc in Theoretical Flavour Physics (Melić group)",
+  "f": "Ruđer Bošković Institute, Theoretical Physics Division, Zagreb",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-17",
+  "dt": "Review starts after Jan 17, 2027; open until filled",
+  "a": "2 years; Croatian Science Foundation project",
+  "e": "Postdoc on nonperturbative QCD in heavy-flavour physics (D mixing, rare D decays, CKM extraction) with Blaženka Melić. Needs a PhD in theoretical particle physics; no citizenship limit stated.",
+  "u": "http://thphys.irb.hr/?show=groups&id=ppc",
+  "unv": "Salary not stated; details from the INSPIRE posting (Dec 21, 2026).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "irex-umontreal-diar-postdoctoral-fellowship-2027",
@@ -10372,6 +10507,29 @@
   "nfit": "Low",
   "checked": "2026-12-01",
   "added": "2026-12-01",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "mainz-for5327-lattice-chiral-eft-postdoc",
+  "n": "Johannes Gutenberg University Mainz: Postdoc in Lattice QCD / Chiral EFT / Particle Phenomenology",
+  "f": "Johannes Gutenberg University Mainz, Institute for Nuclear Physics (Theory Group)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Due Jan 31, 2027, or until filled",
+  "a": "TV-L E13; 2 years, possible 1-year extension; start by Sep 2027",
+  "e": "Postdoc in the DFG Research Unit FOR 5327 on photon-photon interactions, working with the lattice QCD groups in Mainz and at CERN. Needs a PhD in theoretical particle, nuclear or hadron physics by the start; no citizenship limit stated.",
+  "u": "https://for5327.uni-mainz.de/projects/lbl/",
+  "unv": "Applications go by email to the group secretary; details from the INSPIRE posting (Dec 21, 2026).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
   "stages": [
    "pd"
   ]
@@ -12649,6 +12807,29 @@
   "d": null
  },
  {
+  "id": "oslo-dark-energy-modified-gravity-postdoc-2027",
+  "n": "University of Oslo: Postdoctoral Research Fellow in Cosmology",
+  "f": "University of Oslo, Institute of Theoretical Astrophysics",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Due Jan 15, 2027",
+  "a": "3 years, full time",
+  "e": "Postdoc on dark energy and modified gravity in non-linear structure formation using relativistic N-body simulations and mock catalogues for Euclid and Rubin LSST, with Farbod Hassani and David Mota. Open to PhDs in the field; no citizenship limit stated.",
+  "u": "https://www.jobbnorge.no/en/available-jobs/job/313389/postdoctoral-research-fellow-in-cosmology",
+  "unv": "Salary not checked on the Jobbnorge ad.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "ospool-open-science-pool",
   "n": "OSPool (Open Science Pool) high-throughput computing",
   "f": "OSG Consortium / PATh (NSF)",
@@ -12915,52 +13096,6 @@
   "added": "2026-10-01",
   "stages": [
    "gr"
-  ]
- },
- {
-  "id": "pisa-gualtieri-et-star-gw-theory-postdoc",
-  "n": "University of Pisa: Postdoc in gravitational-wave theory and phenomenology (ET-STAR, Gualtieri group)",
-  "f": "University of Pisa, Department of Physics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-21",
-  "dt": "Expressions of interest due Dec 21, 2026; formal selection follows university rules",
-  "a": "Two-year postdoc starting by Nov 1, 2027 (as early as Mar 2027); salary described as competitive with international standards",
-  "e": "Postdoc in Leonardo Gualtieri's group on the PRIN project ET-STAR (Einstein Telescope): strong-field tests of gravity with GW signals from binary black holes, fundamental physics and astrophysics. Send CV, research statement and referees through the online form; no citizenship limit stated.",
-  "u": "https://hyperspace.uni-frankfurt.de/2026/12/01/expression-of-interest-postdoctoral-position-in-gravitational-wave-theory-and-phenomenology-at-the-university-of-pisa/",
-  "unv": "Expression-of-interest call; salary amount not stated in the post.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "High",
-  "checked": "2026-12-21",
-  "added": "2026-12-03",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "pisa-ricciardone-et-star-gw-cosmology-postdoc",
-  "n": "University of Pisa: Postdoc in cosmology, gravitational waves and data analysis (ET-STAR, Ricciardone group)",
-  "f": "University of Pisa, Department of Physics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-21",
-  "dt": "Expressions of interest due Dec 21, 2026; formal selection follows university rules",
-  "a": "Two-year postdoc starting by Nov 1, 2027 (as early as Mar 2027); salary described as internationally competitive",
-  "e": "Postdoc in Angelo Ricciardone's group on the PRIN project ET-STAR (Einstein Telescope): early-universe cosmology, stochastic GW backgrounds, GW data analysis and GW-LSS cross-correlation. Send CV, research statement and two referees through the online form; no citizenship limit stated.",
-  "u": "https://forms.gle/NujhZnitKw7GTp98A",
-  "unv": "Expression-of-interest call; exact salary not stated. On Dec 7, Dec 14 and Dec 21, 2026 the Google form asked for sign-in (HTTP 401) and could not be read; INSPIRE still lists it open with the Dec 21, 2026 deadline (Dec 21, 2026).",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "High",
-  "checked": "2026-12-03",
-  "added": "2026-12-03",
-  "stages": [
-   "pd"
   ]
  },
  {
@@ -13505,6 +13640,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "roma-tre-racco-early-universe-postdoc-2027",
+  "n": "Roma Tre University: Postdoc in Early-Universe Cosmology and Particle Phenomenology (Racco)",
+  "f": "Roma Tre University, Theoretical Physics Group",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-10",
+  "dt": "Due Jan 10, 2027 including letters; considered until filled",
+  "a": "2 years, possible extension; FIS Starting Grant; start fall 2027",
+  "e": "Postdoc on Davide Racco's FIS Starting Grant, with priority for early-universe cosmology and particle phenomenology. Needs a PhD in theoretical physics (or near completion); no citizenship limit stated.",
+  "u": "https://forms.gle/zncKrbncgbhF3Z269",
+  "unv": "Posted as a call for expressions of interest; salary amount not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "royal-holloway-t2k-dune-neutrino-research-associate",
@@ -14211,6 +14369,29 @@
   ]
  },
  {
+  "id": "southampton-lattice-flavour-research-fellow-2027",
+  "n": "University of Southampton: Research Fellow in Lattice Field Theory",
+  "f": "University of Southampton, High Energy Physics Group",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-14",
+  "dt": "Due Jan 14, 2027, 23:59 UK time",
+  "a": "2 years, STFC-funded; start Oct 1, 2027 or soon after",
+  "e": "Postdoc in lattice QCD and related strongly interacting theories with a focus on flavour physics, including quantum and hybrid simulation algorithms. Open to PhDs in the field; no citizenship limit stated.",
+  "u": "https://jobs.soton.ac.uk/Vacancy.aspx?ref=3573226WF",
+  "unv": "Salary not checked on the university ad.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "southampton-string-holography-postdocs-2027",
   "n": "University of Southampton: Two Postdoctoral Fellowships in String Theory & Holography",
   "f": "University of Southampton",
@@ -14884,6 +15065,29 @@
   "d": null
  },
  {
+  "id": "tdli-sorbonne-joint-postdoc-fellowship-2027",
+  "n": "TDLI–Sorbonne University: Joint Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology",
+  "f": "Tsung-Dao Lee Institute (Shanghai) with Sorbonne University (IAP and LPTHE, Paris)",
+  "c": "Fellowship",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Full consideration for applications completed by Jan 15, 2027; accepted after that until filled",
+  "a": "2 years, possible third year; salary paid by TDLI",
+  "e": "Joint fellowship based at TDLI in Shanghai with about three months a year in Paris, covering dark matter, black holes, gravitational waves and pulsar timing arrays, neutrinos, cosmology and axions; the fellow is encouraged to develop an independent programme. Needs a PhD by the start; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/32303",
+  "unv": "Applications go through the TDLI theory postdoc posting on AJO (32303), whose own deadline was Dec 20, 2026; the INSPIRE ad says applicants there are considered automatically and applications stay open until filled.",
+  "us": false,
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "tdli-trident-fpga-ai-neutrino-astronomy-postdoc",
   "n": "Tsung-Dao Lee Institute (SJTU): Postdoc in FPGA-based AI for Neutrino Astronomy (TRIDENT)",
   "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
@@ -15228,9 +15432,8 @@
   "n": "TU Berlin / HHU Düsseldorf: Postdoctoral Researchers (up to 4) in the Theory of Satellite-Based Quantum Communication (QUBE)",
   "f": "TU Berlin and Heinrich Heine University Düsseldorf",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-21",
-  "dt": "Apply by Dec 21, 2026; later applications may be considered until filled",
+  "s": "rolling",
+  "dt": "First deadline was Dec 21, 2026; later applications may be considered until the positions are filled",
   "a": "TV-L E13 (100%), 2 years, extendable by 2 years",
   "e": "Up to four theory postdocs on quantum key distribution security proofs and satellite QKD modelling in the QUBE consortium, hosted by Anna Pappa's group (TU Berlin) and Dagmar Bruß's group (HHU Düsseldorf). Open to PhDs (or near completion) in physics, computer science, mathematics or related fields; citizens of countries listed under Section 13(1) No. 17 of the German Security Clearance Act cannot be considered.",
   "u": "https://quantiki.org/position/postdoctoral-researchers-4-positions-theory-satellite-based-quantum-communication",
@@ -15240,11 +15443,12 @@
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "added": "2026-12-02",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "tu-dortmund-erc-prometheus-pqcd-postdoc",
@@ -16176,6 +16380,29 @@
   "d": null
  },
  {
+  "id": "ucl-euclid-dark-energy-research-fellow-2027",
+  "n": "University College London: Research Fellow in Dark Energy Cosmology",
+  "f": "University College London, Astrophysics Group",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-11",
+  "dt": "Due Jan 11, 2027 (ref. B04-08243); letters by the same date",
+  "a": "3 years; start between Apr 1 and Oct 1, 2027",
+  "e": "Postdoc on the STFC project Testing the Nature of Dark Energy with Euclid, with Johannes Noller, Benjamin Joachimi and Scott Melville, including Euclid Consortium membership. Needs a PhD in physics, astrophysics or cosmology by the start; no citizenship limit stated.",
+  "u": "https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50980",
+  "unv": "Salary not checked on the UCL ad.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "ucl-standard-model-phenomenology-postdoc",
   "n": "UCL: Postdoctoral Position in Standard Model Phenomenology",
   "f": "University College London, Department of Physics and Astronomy (HEP group)",
@@ -16806,6 +17033,29 @@
   "stages": [
    "pd"
   ]
+ },
+ {
+  "id": "unimelb-neutrino-phenomenology-research-fellow",
+  "n": "University of Melbourne: Research Fellow in Neutrino Phenomenology",
+  "f": "University of Melbourne, School of Physics (Bell and Dolan, with Beacom at Ohio State)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Open until filled; review of expressions of interest starts Jan 15, 2027",
+  "a": "Level A6, AUD 114,181 a year plus 17% superannuation; 2 years, likely 3",
+  "e": "Postdoc on an ARC grant on low-energy atmospheric neutrinos and leptonic CP violation with Nicole Bell and Matthew Dolan, with visits to Ohio State (John Beacom). Needs a PhD in theoretical particle or astroparticle physics; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33724",
+  "unv": "Expressions of interest go through AJO; shortlisted candidates then apply on the University of Melbourne careers site in January 2027.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-22",
+  "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ],
+  "d": null
  },
  {
   "id": "university-of-arizona-arizona-cosmology-lab-fellowship",
