@@ -1,0 +1,33 @@
+{
+ "a": "Two-year research position (Incarico di Ricerca)",
+ "added": "2026-12-23",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Group postdoc",
+ "checked": "2026-12-23",
+ "d": "2027-01-06",
+ "dt": "Jan 6, 2027 (INFN call, Incarico di ricerca)",
+ "e": "Two-year INFN research position developing and testing quantum algorithms (Qiskit, PyQuil) on real quantum hardware for LHCb data analysis. Eligibility and degree requirements are set in the INFN call; no citizenship limit stated in the summary.",
+ "f": "INFN, Sezione di Firenze",
+ "fields": [
+  "ppx",
+  "qp",
+  "ds"
+ ],
+ "id": "infn-florence-lhcb-quantum-algorithms-research-position",
+ "n": "INFN Florence: Research position in quantum algorithms for LHCb data analysis",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3246524",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://jobs.dsi.infn.it/dettagli_job.php?id=4794",
+ "unv": "Salary and exact eligibility (INSPIRE lists postdoc and master's level) are in the call PDF, which was not read.",
+ "us": false
+}
