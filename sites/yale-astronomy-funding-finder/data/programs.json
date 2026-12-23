@@ -1382,35 +1382,6 @@
   "us": true
  },
  {
-  "a": "£38,448–£46,970; Grade 7 (RA) or Grade 8 (SRA); fixed term 3 years",
-  "added": "2026-11-18",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-21",
-  "d": "2026-12-22",
-  "dt": "Dec 22, 2026 (ref. LE51639); references by Dec 29",
-  "e": "ERC-funded cosmology postdoc in Blake Sherwin's group (CMB lensing, kSZ, large-scale structure), starting Oct 1, 2027. Open to those with or about to receive a PhD; no nationality limit stated.",
-  "f": "University of Cambridge, DAMTP",
-  "fields": [
-   "astro"
-  ],
-  "id": "cambridge-damtp-erc-research-associate-cosmology",
-  "n": "University of Cambridge DAMTP: ERC-funded Research Associate in Cosmology",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33450",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.jobs.cam.ac.uk/job/57715",
-  "us": false
- },
- {
   "a": "$70,000/yr for 24 months",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -3261,6 +3232,36 @@
   ],
   "u": "https://www.eso.org/sci/observing/phase1.html",
   "unv": "Next deadline not posted. Non-member-state proposals are accepted and ranked on merit (P118 CfP sec. 5.3.2), with preference to member-state proposals rated equally; student PI rules not checked.",
+  "us": false
+ },
+ {
+  "a": "Two years, possible one-year extension",
+  "added": "2026-12-23",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": "2027-01-18",
+  "dt": "Review starts Jan 18, 2027 and continues until filled; start autumn 2027",
+  "e": "Postdoctoral positions with Leonardo Senatore on theoretical cosmology, from de Sitter space and inflation to large-scale structure and its connection to data. Three recommendation letters required; no citizenship limit stated.",
+  "f": "ETH Zürich, Institute for Theoretical Physics",
+  "fields": [
+   "astro"
+  ],
+  "id": "eth-zurich-senatore-theoretical-cosmology-postdocs-2027",
+  "n": "ETH Zürich: Postdocs in Theoretical Cosmology (Senatore group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3246528",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.itp.phys.ethz.ch/postdoc/",
+  "unv": "Salary not stated.",
   "us": false
  },
  {
@@ -5147,6 +5148,37 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33198",
   "unv": "Salary amount not stated",
+  "us": false
+ },
+ {
+  "a": "Three-year contracts plus at least €30,000 a year for research costs (provisional)",
+  "added": "2026-12-23",
+  "asub": [
+   "cos"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-23",
+  "d": null,
+  "dt": "Call not yet published; host faculty ask candidates to get in touch now to prepare a joint proposal",
+  "e": "Forthcoming Amable Liñán fellowships for postdocs hosted by IFT/UAM faculty in collider phenomenology, BSM Higgs physics, EFTs, neutrinos, astroparticles, axions, dark matter, gravitational waves and early-universe cosmology. PhD within five years of the call and at least one year of paid postdoctoral affiliation abroad; no citizenship limit stated.",
+  "f": "Instituto de Física Teórica (IFT UAM-CSIC) and Universidad Autónoma de Madrid",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "ift-madrid-amable-linan-postdocs-particle-cosmology-2027",
+  "n": "IFT/UAM Madrid: Amable Liñán postdoctoral fellowships in particle physics, astroparticles and cosmology",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "s": "watch",
+  "src": "inspire:3246564",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3246564",
+  "unv": "Official call not yet published; details on the INSPIRE notice are provisional. INSPIRE lists Jan 9, 2027 as its deadline field, which the notice does not explain.",
   "us": false
  },
  {
@@ -9093,6 +9125,36 @@
    "pd"
   ],
   "u": "https://jobs.nottingham.ac.uk/Vacancy.aspx?id=56814&forced=2",
+  "us": false
+ },
+ {
+  "a": "£32,722–£48,337 a year; 24 months, possible 12-month extension",
+  "added": "2026-12-23",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": "2027-01-25",
+  "dt": "Closes Jan 25, 2027 (ref. SCI808026); start Oct 1, 2027",
+  "e": "STFC-funded postdoc with Thomas Sotiriou and Laura Sberna on perturbative waveform modelling of extreme mass ratio inspirals for LISA, including accretion disks, dark matter and physics beyond GR and the Standard Model. PhD (or near completion) in physics, astronomy, mathematics, computer science or statistics; no citizenship limit stated.",
+  "f": "University of Nottingham, School of Mathematical Sciences (Nottingham Centre of Gravity)",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "nottingham-sotiriou-emri-lisa-waveform-research-fellow",
+  "n": "University of Nottingham: Research Associate/Fellow in EMRI waveform modelling for LISA",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:nottingham-SCI808026",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.nottingham.ac.uk/vacancy.aspx?ref=SCI808026",
   "us": false
  },
  {
@@ -13482,6 +13544,37 @@
   ],
   "u": "https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50980",
   "unv": "Salary not checked on the UCL ad.",
+  "us": false
+ },
+ {
+  "a": "2+1-year postdoctoral position",
+  "added": "2026-12-23",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": "2027-01-11",
+  "dt": "Preference to applications received before Jan 11, 2027; start fall 2027",
+  "e": "Postdoc in early-universe theory (inflation, reheating, leptogenesis, dark matter production, thermal and nonequilibrium QFT) with Marco Drewes in Louvain-la-Neuve, Belgium. PhD no more than six years before the start; no citizenship limit stated.",
+  "f": "Université catholique de Louvain, Centre for Cosmology, Particle Physics and Phenomenology (CP3)",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "uclouvain-cp3-early-universe-theory-postdoc-2027",
+  "n": "UCLouvain CP3: Postdoc in theoretical physics of the early universe",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3246530",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://cp3.irmp.ucl.ac.be/job/124",
+  "unv": "Salary not stated.",
   "us": false
  },
  {

@@ -1205,6 +1205,29 @@
   ]
  },
  {
+  "id": "boston-college-flebus-theoretical-cm-postdocs",
+  "n": "Boston College: Two postdocs in theoretical condensed matter physics (Flebus group)",
+  "f": "Boston College, Department of Physics",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "No deadline stated; apply by email; positions may start as early as February 2027",
+  "a": "$66,000–$67,400 a year; up to three years, with travel support",
+  "e": "Two Keck Foundation-funded postdocs with B. Flebus on theory of detecting magnetic correlations in quantum materials with diamond quantum sensors, in collaboration with Chunhui Du's group at Georgia Tech. Background in theoretical condensed matter or open quantum systems; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33731",
+  "unv": "No application deadline given; AJO lists the ad until Jun 21, 2027.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "breakthrough-listen-summer-internship",
   "n": "Breakthrough Listen Summer Internship",
   "f": "Berkeley SETI Research Center",
@@ -1426,28 +1449,6 @@
   "added": "2026-10-26",
   "stages": [
    "ug"
-  ]
- },
- {
-  "id": "cambridge-damtp-erc-research-associate-cosmology",
-  "n": "University of Cambridge DAMTP: ERC-funded Research Associate in Cosmology",
-  "f": "University of Cambridge, DAMTP",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-22",
-  "dt": "Dec 22, 2026 (ref. LE51639); references by Dec 29",
-  "a": "£38,448–£46,970; Grade 7 (RA) or Grade 8 (SRA); fixed term 3 years",
-  "e": "ERC-funded cosmology postdoc in Blake Sherwin's group (CMB lensing, kSZ, large-scale structure), starting Oct 1, 2027. Open to those with or about to receive a PhD; no nationality limit stated.",
-  "u": "https://www.jobs.cam.ac.uk/job/57715",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-21",
-  "added": "2026-11-18",
-  "stages": [
-   "pd"
   ]
  },
  {
@@ -2367,6 +2368,28 @@
   "d": null
  },
  {
+  "id": "cornell-aep-superconducting-qubit-materials-postdocs",
+  "n": "Cornell AEP: Postdocs in new materials and nanofabrication for superconducting qubits",
+  "f": "Cornell University, School of Applied and Engineering Physics",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Open until filled (posted Dec 21, 2026)",
+  "a": "$63,480–$68,480 a year; one-year appointment, renewable",
+  "e": "Postdocs with Valla Fatemi and/or Gregory Fuchs developing thin films, heterostructures and Josephson-junction nanofabrication for superconducting qubits, using CNF and CCMR facilities. PhD in materials science, physics, applied physics, EE, chemistry or related field with nanofabrication and cryogenic experience; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33729",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "cornell-astronomy-reu",
   "n": "Cornell Astronomy REU",
   "f": "Cornell University (NSF REU)",
@@ -3078,6 +3101,29 @@
   "nfit": "Low",
   "checked": "2026-12-22",
   "added": "2026-12-22",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "eth-zurich-senatore-theoretical-cosmology-postdocs-2027",
+  "n": "ETH Zürich: Postdocs in Theoretical Cosmology (Senatore group)",
+  "f": "ETH Zürich, Institute for Theoretical Physics",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-18",
+  "dt": "Review starts Jan 18, 2027 and continues until filled; start autumn 2027",
+  "a": "Two years, possible one-year extension",
+  "e": "Postdoctoral positions with Leonardo Senatore on theoretical cosmology, from de Sitter space and inflation to large-scale structure and its connection to data. Three recommendation letters required; no citizenship limit stated.",
+  "u": "https://jobs.itp.phys.ethz.ch/postdoc/",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
   "stages": [
    "pd"
   ]
@@ -4720,6 +4766,28 @@
   "nfit": "Low",
   "checked": "2026-12-21",
   "added": "2026-10-07",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
+  "id": "fj-niu-asst-prof-experimental-quantum-physics",
+  "n": "Northern Illinois University: Assistant Professor of Physics in Experimental Quantum Physics",
+  "f": "Northern Illinois University, Department of Physics (with Fermilab)",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-01-30",
+  "dt": "Full consideration Jan 30, 2027",
+  "a": "Tenure-track assistant professor; possible joint Associate Scientist appointment at Fermilab",
+  "e": "Tenure-track experimental position in quantum science and technology (superconducting qubits and devices, quantum materials, quantum sensing, quantum optics and photonics), with a preferred close collaboration with Fermilab. PhD in physics or related field; no citizenship limit stated.",
+  "u": "https://employment.niu.edu/hr/postings/99403",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
   "stages": [
    "fj"
   ]
@@ -6408,6 +6476,28 @@
   "d": null
  },
  {
+  "id": "fj-washu-ai-quantum-matter-theory-open-rank",
+  "n": "Washington University in St. Louis: Faculty position in AI for Quantum Matter Theory (open rank)",
+  "f": "Washington University in St. Louis, Department of Physics",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-01-18",
+  "dt": "Jan 18, 2027 (AJO); start as early as Jul 1, 2027",
+  "a": "Open-rank tenure-track or tenured (assistant, associate or full)",
+  "e": "Open-rank position for a theorist or computational scientist whose research centres on AI methods to discover and understand quantum matter, from quantum materials and defects to cold atoms and qubit architectures; part of WashU's AI+ hiring initiative. No citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33737",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "region": "US",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
   "id": "fj-waterloo-amath-tt-mathematical-theoretical-physics",
   "n": "University of Waterloo: Tenure-Track Faculty Position in Mathematical and Theoretical Physics (Applied Mathematics)",
   "f": "University of Waterloo, Department of Applied Mathematics",
@@ -6692,6 +6782,29 @@
   "nfit": "Low",
   "checked": "2026-12-21",
   "added": "2026-11-29",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "fudan-theoretical-particle-physics-postdoc-2027",
+  "n": "Fudan University: Postdoc in theoretical particle physics",
+  "f": "Fudan University, Department of Physics",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-05-01",
+  "dt": "Review begins January 2027 and continues until filled; AJO deadline May 1, 2027; start fall 2027",
+  "a": "Two years, possible one-year extension",
+  "e": "One or more postdocs in the theoretical particle physics group in Shanghai; preference for collider phenomenology, ML in HEP, EFTs, positivity bounds, QFT entanglement and amplitudes applied to classical gravitational systems. PhD by the start of employment; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33739",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
   "stages": [
    "pd"
   ]
@@ -7856,6 +7969,29 @@
   ]
  },
  {
+  "id": "ifae-barcelona-atlas-higgs-ml-postdoc-2027",
+  "n": "IFAE Barcelona: Postdoc in Higgs physics and machine learning with ATLAS",
+  "f": "Institut de Física d'Altes Energies (IFAE), Barcelona",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "Review begins Jan 15, 2027 and continues until filled (ref. IFAE2026/52_ATLAS_1)",
+  "a": "Two-year research associate position (Europa Excelencia 2026 TRIP project)",
+  "e": "Postdoc in the IFAE ATLAS group developing machine-learning methods for multi-Higgs searches, jet flavour tagging and event reconstruction. PhD in experimental particle physics with machine-learning experience; preference for under three years of postdoc experience; no citizenship limit stated.",
+  "u": "https://www.ifae.es/careers/jobs/2026/12/postdoctoral-research-position-in-higgs-physics-and-machine-learning-in-the-atlas-group-at-ifae/",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "ifae-barcelona-atlas-postdoc-2026",
   "n": "IFAE Barcelona: Postdoctoral Position in Hadron Collider Physics with ATLAS",
   "f": "Institut de Física d'Altes Energies (IFAE), ATLAS group (Imma Riu, Tamara Vázquez Schröder)",
@@ -7944,6 +8080,29 @@
   "stages": [
    "pd"
   ]
+ },
+ {
+  "id": "ift-madrid-amable-linan-postdocs-particle-cosmology-2027",
+  "n": "IFT/UAM Madrid: Amable Liñán postdoctoral fellowships in particle physics, astroparticles and cosmology",
+  "f": "Instituto de Física Teórica (IFT UAM-CSIC) and Universidad Autónoma de Madrid",
+  "c": "Fellowship",
+  "s": "watch",
+  "dt": "Call not yet published; host faculty ask candidates to get in touch now to prepare a joint proposal",
+  "a": "Three-year contracts plus at least €30,000 a year for research costs (provisional)",
+  "e": "Forthcoming Amable Liñán fellowships for postdocs hosted by IFT/UAM faculty in collider phenomenology, BSM Higgs physics, EFTs, neutrinos, astroparticles, axions, dark matter, gravitational waves and early-universe cosmology. PhD within five years of the call and at least one year of paid postdoctoral affiliation abroad; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3246564",
+  "unv": "Official call not yet published; details on the INSPIRE notice are provisional. INSPIRE lists Jan 9, 2027 as its deadline field, which the notice does not explain.",
+  "us": false,
+  "nom": false,
+  "pt": "prize",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ],
+  "d": null
  },
  {
   "id": "ift-madrid-glow-gw-wave-optics-lensing-postdoc",
@@ -8571,6 +8730,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "infn-florence-lhcb-quantum-algorithms-research-position",
+  "n": "INFN Florence: Research position in quantum algorithms for LHCb data analysis",
+  "f": "INFN, Sezione di Firenze",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-06",
+  "dt": "Jan 6, 2027 (INFN call, Incarico di ricerca)",
+  "a": "Two-year research position (Incarico di Ricerca)",
+  "e": "Two-year INFN research position developing and testing quantum algorithms (Qiskit, PyQuil) on real quantum hardware for LHCb data analysis. Eligibility and degree requirements are set in the INFN call; no citizenship limit stated in the summary.",
+  "u": "https://jobs.dsi.infn.it/dettagli_job.php?id=4794",
+  "unv": "Salary and exact eligibility (INSPIRE lists postdoc and master's level) are in the call PDF, which was not read.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "infn-roma-et-star-gw-postdoc-2027",
@@ -11604,9 +11786,8 @@
   "n": "NCBJ Warsaw: Postdoc in QCD Theory",
   "f": "National Centre for Nuclear Research (NCBJ), Theoretical Physics Division",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-22",
-  "dt": "Full consideration by Dec 22, 2026; later applications considered until filled",
+  "s": "rolling",
+  "dt": "Full consideration date Dec 22, 2026 has passed; later applications considered until the position is filled",
   "a": "2 years from Sep/Oct 2027; travel budget",
   "e": "Two-year postdoc in high-energy QCD with Tolga Altinoluk and Guillaume Beuf. Requires a PhD in theoretical high-energy or nuclear physics with QCD research experience.",
   "u": "https://inspirehep.net/jobs/3214626",
@@ -11615,11 +11796,12 @@
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-21",
+  "checked": "2026-12-23",
   "added": "2026-10-15",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "ncbj-warsaw-qgp-attractors-theory-postdoc",
@@ -11955,6 +12137,28 @@
   "nfit": "Medium",
   "checked": "2026-12-21",
   "added": "2026-12-02",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
+  "id": "nottingham-sotiriou-emri-lisa-waveform-research-fellow",
+  "n": "University of Nottingham: Research Associate/Fellow in EMRI waveform modelling for LISA",
+  "f": "University of Nottingham, School of Mathematical Sciences (Nottingham Centre of Gravity)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-25",
+  "dt": "Closes Jan 25, 2027 (ref. SCI808026); start Oct 1, 2027",
+  "a": "£32,722–£48,337 a year; 24 months, possible 12-month extension",
+  "e": "STFC-funded postdoc with Thomas Sotiriou and Laura Sberna on perturbative waveform modelling of extreme mass ratio inspirals for LISA, including accretion disks, dark matter and physics beyond GR and the Standard Model. PhD (or near completion) in physics, astronomy, mathematics, computer science or statistics; no citizenship limit stated.",
+  "u": "https://jobs.nottingham.ac.uk/vacancy.aspx?ref=SCI808026",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "High",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
   "stages": [
    "pd"
   ]
@@ -16468,6 +16672,29 @@
   "d": null
  },
  {
+  "id": "uclouvain-cp3-early-universe-theory-postdoc-2027",
+  "n": "UCLouvain CP3: Postdoc in theoretical physics of the early universe",
+  "f": "Université catholique de Louvain, Centre for Cosmology, Particle Physics and Phenomenology (CP3)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-11",
+  "dt": "Preference to applications received before Jan 11, 2027; start fall 2027",
+  "a": "2+1-year postdoctoral position",
+  "e": "Postdoc in early-universe theory (inflation, reheating, leptogenesis, dark matter production, thermal and nonequilibrium QFT) with Marco Drewes in Louvain-la-Neuve, Belgium. PhD no more than six years before the start; no citizenship limit stated.",
+  "u": "https://cp3.irmp.ucl.ac.be/job/124",
+  "unv": "Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "uclouvain-cp3-particle-theory-postdocs-2027",
   "n": "UCLouvain CP3: Three postdoctoral positions in particle theory",
   "f": "Université catholique de Louvain, Centre for Cosmology, Particle Physics and Phenomenology (CP3)",
@@ -17214,6 +17441,29 @@
   "d": null
  },
  {
+  "id": "uppsala-cevns-ess-bsm-postdoc-2027",
+  "n": "Uppsala University: Postdoc in BSM physics with CEvNS at the ESS",
+  "f": "Uppsala University, Department of Physics and Astronomy (Theoretical High Energy Physics)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-02-13",
+  "dt": "Feb 13, 2027 (AJO); start Sep 1, 2027 or as agreed",
+  "a": "Two years, funded by a Carl Trygger Foundation scholarship (visiting postdoc fellow, not employment)",
+  "e": "Two-year postdoc in particle phenomenology with Stefano Moretti on new physics with coherent elastic neutrino-nucleus scattering at the European Spallation Source, within the CENSE collaboration with Lund. PhD in physics or related field by the employment decision; no citizenship limit stated.",
+  "u": "https://academicjobsonline.org/ajo/jobs/33734",
+  "unv": "Scholarship amount not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "uppsala-hyps-experimental-hadron-physics-postdoc",
   "n": "Uppsala University: Postdoc in experimental hadron physics (HYPS at SPring-8)",
   "f": "Uppsala University, Department of Physics and Astronomy, Nuclear Physics Division (Karin Schonning)",
@@ -17258,6 +17508,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "uq-romero-photonic-quantum-computing-postdoc",
+  "n": "University of Queensland: Postdoctoral Research Fellow in photonic quantum computing (Romero group)",
+  "f": "University of Queensland, School of Mathematics and Physics (ARC Centre of Excellence for Quantum Computer Performance and Integration)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-28",
+  "dt": "Jan 28, 2027, 11pm AEST (ref. R-71653)",
+  "a": "Academic Level A, A$85,373–A$113,660 plus 17% superannuation; fixed term up to 3 years",
+  "e": "Experimental postdoc with Jacqui Romero (Qudits@UQ) on photonic resource-state generation, qudit and hybrid encodings, entanglement protocols and quantum error correction. PhD (or near completion) in physics, computer science or related field; no citizenship limit stated, right to work in Australia required (UQ may support sponsorship).",
+  "u": "https://uq.wd3.myworkdayjobs.com/en-US/uqcareers/job/St-Lucia-Campus/Postdoctoral-Research-Fellow---Quantum-Computing_R-71653-1",
+  "unv": "Details read through jobRxiv; the UQ Workday page itself was not opened.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "ura-honorary-tollestrup-award-for-postdoctoral-research",
@@ -17642,6 +17915,29 @@
   "stages": [
    "pd"
   ]
+ },
+ {
+  "id": "utoronto-cqm-kim-quantum-cm-theory-postdoc",
+  "n": "University of Toronto: Postdoc in quantum condensed matter theory (Yong Baek Kim group)",
+  "f": "University of Toronto, Centre for Quantum Materials",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Review began Dec 4, 2026 and continues until filled; nominal start Sep 1, 2027",
+  "a": "not stated",
+  "e": "Postdoctoral fellow in quantum condensed matter theory with Yong Baek Kim. Apply by emailing a single PDF (CV, publications, research statement) and arranging three letters; eligibility and citizenship limits not stated.",
+  "u": "https://cqm.physics.utoronto.ca/research-positions/",
+  "unv": "Posting date, salary and term not shown on the page.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "nfit": "Low",
+  "checked": "2026-12-23",
+  "added": "2026-12-23",
+  "stages": [
+   "pd"
+  ],
+  "d": null
  },
  {
   "id": "utrgv-reu-space-gw",

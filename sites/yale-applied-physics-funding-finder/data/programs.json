@@ -2024,6 +2024,34 @@
   "us": false
  },
  {
+  "a": "$66,000–$67,400 a year; up to three years, with travel support",
+  "added": "2026-12-23",
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": null,
+  "dt": "No deadline stated; apply by email; positions may start as early as February 2027",
+  "e": "Two Keck Foundation-funded postdocs with B. Flebus on theory of detecting magnetic correlations in quantum materials with diamond quantum sensors, in collaboration with Chunhui Du's group at Georgia Tech. Background in theoretical condensed matter or open quantum systems; no citizenship limit stated.",
+  "f": "Boston College, Department of Physics",
+  "fields": [
+   "cmt",
+   "qp"
+  ],
+  "id": "boston-college-flebus-theoretical-cm-postdocs",
+  "n": "Boston College: Two postdocs in theoretical condensed matter physics (Flebus group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "ajo:33731",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33731",
+  "unv": "No application deadline given; AJO lists the ad until Jun 21, 2027.",
+  "us": false
+ },
+ {
   "a": "Free dormitory housing and weekday meals; travel support up to $500 for students and postdocs at US universities; $400 registration fee",
   "added": "2026-10-03",
   "c": "Summer program",
@@ -2808,6 +2836,34 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33695",
   "unv": "Salary range not captured.",
+  "us": false
+ },
+ {
+  "a": "$63,480–$68,480 a year; one-year appointment, renewable",
+  "added": "2026-12-23",
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": null,
+  "dt": "Open until filled (posted Dec 21, 2026)",
+  "e": "Postdocs with Valla Fatemi and/or Gregory Fuchs developing thin films, heterostructures and Josephson-junction nanofabrication for superconducting qubits, using CNF and CCMR facilities. PhD in materials science, physics, applied physics, EE, chemistry or related field with nanofabrication and cryogenic experience; no citizenship limit stated.",
+  "f": "Cornell University, School of Applied and Engineering Physics",
+  "fields": [
+   "qp",
+   "mat",
+   "dev"
+  ],
+  "id": "cornell-aep-superconducting-qubit-materials-postdocs",
+  "n": "Cornell AEP: Postdocs in new materials and nanofabrication for superconducting qubits",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "ajo:33729",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33729",
   "us": false
  },
  {
@@ -3641,9 +3697,9 @@
   "a": "not listed",
   "added": "2026-10-03",
   "c": "Federal grant",
-  "checked": "2026-12-21",
-  "d": "2026-12-22",
-  "dt": "Pre-application required by Dec 22, 2026; encouraged applications due Mar 16, 2027",
+  "checked": "2026-12-23",
+  "d": "2027-03-16",
+  "dt": "Pre-application was required by Dec 22, 2026; full applications from encouraged applicants due Mar 16, 2027",
   "e": "Funds new optical and quantum-enabled imaging and sensing methods for plant and microbial systems, such as better resolution, speed and sensitivity, and quantum probes that beat classical limits. U.S. universities may apply.",
   "f": "DOE Office of Science (BER)",
   "fields": [
@@ -16074,6 +16130,35 @@
   "us": false
  },
  {
+  "a": "Academic Level A, A$85,373–A$113,660 plus 17% superannuation; fixed term up to 3 years",
+  "added": "2026-12-23",
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": "2027-01-28",
+  "dt": "Jan 28, 2027, 11pm AEST (ref. R-71653)",
+  "e": "Experimental postdoc with Jacqui Romero (Qudits@UQ) on photonic resource-state generation, qudit and hybrid encodings, entanglement protocols and quantum error correction. PhD (or near completion) in physics, computer science or related field; no citizenship limit stated, right to work in Australia required (UQ may support sponsorship).",
+  "f": "University of Queensland, School of Mathematics and Physics (ARC Centre of Excellence for Quantum Computer Performance and Integration)",
+  "fields": [
+   "qp",
+   "phot",
+   "amo"
+  ],
+  "id": "uq-romero-photonic-quantum-computing-postdoc",
+  "n": "University of Queensland: Postdoctoral Research Fellow in photonic quantum computing (Romero group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:uq-R-71653",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://uq.wd3.myworkdayjobs.com/en-US/uqcareers/job/St-Lucia-Campus/Postdoctoral-Research-Fellow---Quantum-Computing_R-71653-1",
+  "unv": "Details read through jobRxiv; the UQ Workday page itself was not opened.",
+  "us": false
+ },
+ {
   "a": "2 years, possible renewal for a third; start August 2027; salary not stated",
   "added": "2026-10-23",
   "c": "Group postdoc",
@@ -16344,6 +16429,34 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33235",
   "unv": "Start date and citizenship rules not stated; applications go through UT's job portal (job ID 10279), which was not opened.",
+  "us": false
+ },
+ {
+  "a": "not stated",
+  "added": "2026-12-23",
+  "c": "Group postdoc",
+  "checked": "2026-12-23",
+  "d": null,
+  "dt": "Review began Dec 4, 2026 and continues until filled; nominal start Sep 1, 2027",
+  "e": "Postdoctoral fellow in quantum condensed matter theory with Yong Baek Kim. Apply by emailing a single PDF (CV, publications, research statement) and arranging three letters; eligibility and citizenship limits not stated.",
+  "f": "University of Toronto, Centre for Quantum Materials",
+  "fields": [
+   "cmt",
+   "qp"
+  ],
+  "id": "utoronto-cqm-kim-quantum-cm-theory-postdoc",
+  "n": "University of Toronto: Postdoc in quantum condensed matter theory (Yong Baek Kim group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "Canada",
+  "s": "rolling",
+  "src": "other:utoronto-cqm-kim-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://cqm.physics.utoronto.ca/research-positions/",
+  "unv": "Posting date, salary and term not shown on the page.",
   "us": false
  },
  {
