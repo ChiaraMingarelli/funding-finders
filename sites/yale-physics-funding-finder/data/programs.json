@@ -1800,6 +1800,41 @@
   "us": false
  },
  {
+  "a": "Competitive stipend; 2 years, extension possible subject to funding and performance",
+  "added": "2026-12-24",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-24",
+  "d": "2027-03-31",
+  "dt": "Review begins Feb 15, 2027; full consideration for applications by Mar 31, 2027; open until filled",
+  "e": "Postdoc in theoretical and phenomenological cosmology with Tal Abadi on dark energy, dark matter and dark-sector physics beyond ΛCDM (Hubble tension, growth of structure); start July 2027, no teaching. Requires a PhD within five years of the start date; no citizenship limit stated.",
+  "f": "Ariel University, Department of Physics",
+  "fields": [
+   "astro"
+  ],
+  "id": "ariel-abadi-dark-sector-cosmology-postdoc",
+  "n": "Ariel University: Postdoc in cosmology, the dark sector beyond ΛCDM (Abadi group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33741",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33741",
+  "unv": "Salary amount not stated in the ad.",
+  "us": false
+ },
+ {
   "a": "2 years, possible 3rd; salary per university matrix",
   "added": "2026-09-30",
   "asub": [
@@ -2604,6 +2639,40 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33355",
   "unv": "",
+  "us": false
+ },
+ {
+  "a": "UC postdoc scale, current minimum $71,491-$79,727; 2 years, renewable for a third",
+  "added": "2026-12-24",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-24",
+  "d": "2027-01-14",
+  "dt": "Next review date Dec 28, 2026 for full consideration; final date Jan 14, 2027, 11:59 pm Pacific",
+  "e": "Postdoc in Adrian Lee's CMB group on data analysis, calibration and operations for the Simons Observatory Large and Small Aperture Telescopes; start spring 2027. No citizenship limit stated.",
+  "f": "University of California, Berkeley, Department of Physics",
+  "fields": [
+   "astro"
+  ],
+  "id": "berkeley-lee-cmb-simons-observatory-postdoc",
+  "n": "UC Berkeley Physics: Postdoc in CMB research, Simons Observatory (Adrian Lee group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "inspire:3247475",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://aprecruit.berkeley.edu/JPF05652",
   "us": false
  },
  {
@@ -4780,6 +4849,37 @@
   ],
   "u": "https://inspirehep.net/jobs/3217922",
   "unv": "No Columbia-hosted ad found; salary and term not listed.",
+  "us": false
+ },
+ {
+  "a": "Not stated",
+  "added": "2026-12-24",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-24",
+  "d": "2027-01-18",
+  "dt": "Full consideration for applications before Jan 18, 2027; reviewed until filled",
+  "e": "Postdoc on MicroBooNE and SBN neutrino analyses and searches for new physics, plus LArTPC readout and data-acquisition R&D (pixelated readout, real-time AI), with work at Nevis and Fermilab. PhD in physics or astrophysics; apply by email; no citizenship limit stated.",
+  "f": "Columbia University, Nevis Laboratories",
+  "fields": [
+   "ppx"
+  ],
+  "id": "columbia-nevis-neutrino-rare-events-postdoc",
+  "n": "Columbia University (Nevis Labs): Postdoctoral Research Associate, Neutrino and Rare Events Group",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "inspire:3246592",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3246592",
+  "unv": "Salary and term not stated; no separate Columbia ad found.",
   "us": false
  },
  {
@@ -9407,6 +9507,43 @@
   "us": false
  },
  {
+  "a": "Initial 2 years, extendable once (normally one year)",
+  "added": "2026-12-24",
+  "asub": [
+   "cos"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-24",
+  "d": "2027-01-18",
+  "dt": "Applications and reference letters due Jan 18, 2027, 23:59 KST",
+  "e": "Postdoctoral (Senior Researcher) positions in particle theory, QFT, cosmology, astroparticle physics and gravitation, including AI and quantum-information methods for high-energy physics; latest start Dec 16, 2027. PhD by the start date; no citizenship limit stated.",
+  "f": "Institute for Basic Science (IBS), CTPU-PTC, Daejeon",
+  "fields": [
+   "ppt",
+   "astro",
+   "qp"
+  ],
+  "id": "ibs-ctpu-ptc-senior-researcher-2027-1",
+  "n": "IBS Center for Theoretical Physics of the Universe: Senior Researcher (postdoc) positions, Particle Theory and Cosmology Group (2027-1)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33694",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33694",
+  "unv": "Salary not stated on AJO (see the full IBS announcement).",
+  "us": false
+ },
+ {
   "a": "€40,000–45,000 gross per year, 2 years (possible 1-year extension)",
   "added": "2026-11-11",
   "asub": [
@@ -9675,48 +9812,6 @@
    "pd"
   ],
   "u": "https://www.ictp-saifr.org/postdoctoral/",
-  "us": false
- },
- {
-  "a": "Two-year appointment, third year possible after review; pay per funding-agency norms; housing or HRA and medical benefits. Start Sep 1, 2027 (negotiable). CALIBRE fellows: up to Rs 1,25,000 a month plus up to Rs 3,00,000 a year research/travel support",
-  "added": "2026-12-14",
-  "asub": [
-   "he",
-   "cos"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "radar",
-   "ap",
-   "ast"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-21",
-  "d": "2026-12-23",
-  "dt": "AJO deadline 2026/12/24 00:30 (enforced); reference letters by 2026/12/27 00:30",
-  "e": "In-house postdoctoral positions in theoretical sciences at ICTS: statistical, condensed-matter and biological physics, string theory and QFT, astrophysical relativity (ICTS groups are in the LIGO Scientific Collaboration), cosmology, mathematics and fluid dynamics; applicants send a two-page research proposal. This cycle also offers one Simons cosmic-magnetism postdoc, the Vaish prize fellowship, CALIBRE (AI in biology) and a Monsoon Mission post; no citizenship limit is stated for these, but the N-PDF endorsement route is for Indian citizens only.",
-  "f": "International Centre for Theoretical Sciences, Tata Institute of Fundamental Research (ICTS-TIFR)",
-  "fields": [
-   "cmt",
-   "bio",
-   "ppt",
-   "grav",
-   "astro"
-  ],
-  "id": "icts-tifr-postdoctoral-program-2027-fall",
-  "n": "ICTS-TIFR (Bengaluru): Postdoctoral Program 2027, Fall Cycle",
-  "nfit": "High",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33081",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33081",
-  "unv": "Regular stipend amount not stated (per funding-agency norms); selection depends on available funding. The AJO time zone for the 00:30 Dec 24 deadline is not stated, so d is set to Dec 23.",
   "us": false
  },
  {
@@ -10976,43 +11071,6 @@
   ],
   "u": "https://jobs.dsi.infn.it/dettagli_job.php?id=4794",
   "unv": "Salary and exact eligibility (INSPIRE lists postdoc and master's level) are in the call PDF, which was not read.",
-  "us": false
- },
- {
-  "a": "2 years; start between Apr and Nov 1, 2027",
-  "added": "2026-12-09",
-  "asub": [
-   "he"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "radar",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-21",
-  "d": "2026-12-23",
-  "dt": "Expressions of interest due Dec 23, 2026 (Google form linked from the post)",
-  "e": "Two-year postdoc on gravitational-wave physics, fundamental physics and data analysis for the Einstein Telescope, with priority to waveform modelling, parameter estimation, tests of fundamental physics and machine learning. No citizenship limits stated.",
-  "f": "INFN Roma and Sapienza University of Rome (PRIN ET-STAR)",
-  "fields": [
-   "grav",
-   "astro"
-  ],
-  "id": "infn-roma-et-star-gw-postdoc-2027",
-  "n": "INFN Roma / Sapienza: Postdoc in Gravitational-Wave Physics (PRIN ET-STAR)",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:hyperspace-infn-roma-pacilio-et-star",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://hyperspace.uni-frankfurt.de/2026/12/09/postdoctoral-position-in-gravitational-wave-physics-at-infn/",
-  "unv": "Only the Hyperspace post was found, no INFN ad; salary not stated; a formal INFN call may follow the expressions of interest.",
   "us": false
  },
  {
@@ -12993,41 +13051,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33603",
   "unv": "Salary amount not stated on the posting.",
-  "us": false
- },
- {
-  "a": "JPY 320,000-370,000 per month; contract to March 31, 2030, renewed yearly",
-  "added": "2026-11-03",
-  "asub": [
-   "he"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "radar",
-   "ast"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-21",
-  "d": "2026-12-23",
-  "dt": "Dec 23, 2026, 11:59 pm JST",
-  "e": "One program-specific researcher position on the KAKENHI project on black hole envelopes and high-energy astrophysics, related to multi-messenger astronomy, star and galaxy formation and cosmology. Applicants need a doctorate by the start date (after April 1, 2027); no citizenship limit is stated.",
-  "f": "Yukawa Institute for Theoretical Physics, Kyoto University (JSPS KAKENHI, PI Kunihito Ioka)",
-  "fields": [
-   "astro"
-  ],
-  "id": "kyoto-yitp-black-hole-envelopes-postdoc",
-  "n": "Kyoto University (YITP): Postdoc on black hole envelopes and high-energy astrophysics",
-  "nfit": "High",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3221095",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://www.yukawa.kyoto-u.ac.jp/news/n470?lang=en-GB",
   "us": false
  },
  {
@@ -15319,9 +15342,9 @@
    "ast"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-21",
-  "d": "2026-12-23",
-  "dt": "Full consideration for applications by 2026-12-23",
+  "checked": "2026-12-24",
+  "d": null,
+  "dt": "Full consideration for applications received by Dec 23, 2026; AJO still accepts applications (listed until Apr 21, 2027)",
   "e": "Postdoc with Erin Kara on AGN variability and SMBH transients (TDEs, QPEs, changing-look AGN) using Rubin/LSST, ULTRASAT and X-ray follow-up; 2 years plus a third contingent on performance, start summer-fall 2027. Requires PhD and high-energy astrophysics background.",
   "f": "MIT Kavli Institute for Astrophysics and Space Research",
   "fields": [
@@ -15333,7 +15356,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33185",
   "stages": [
    "pd"
@@ -22241,6 +22264,38 @@
   "us": false
  },
  {
+  "a": "2 years full-time with competitive stipend and benefits, plus a $10,000 travel and relocation grant",
+  "added": "2026-12-24",
+  "aud": [
+   "yale",
+   "ap"
+  ],
+  "c": "Fellowship",
+  "checked": "2026-12-24",
+  "d": "2027-06-01",
+  "dt": "Candidate applications due Jun 1, 2027; approved faculty projects posted Mar 5, 2027",
+  "e": "Two-year fellowship for quantum-focused research (metrology, quantum materials, devices, simulation, quantum information) co-mentored by a Purdue and a Technion PI, with half the time at each. Applicants propose their own project or build on posted faculty topics; letters of support from both PIs are required.",
+  "f": "Purdue University and Technion – Israel Institute of Technology",
+  "fields": [
+   "qp",
+   "cmx",
+   "amo",
+   "dev"
+  ],
+  "id": "purdue-technion-quantum-postdoctoral-fellowship",
+  "n": "Purdue-Technion Quantum Postdoctoral Fellowship",
+  "nom": false,
+  "pt": "prize",
+  "s": "open",
+  "src": "other:purdue-technion-quantum-postdoc",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://engineering.purdue.edu/Engr/Academics/Graduate/Purdue-TechnionFellowships",
+  "unv": "Citizenship limits not stated.",
+  "us": false
+ },
+ {
   "a": "min 260k CNY (first postdoc), 280k CNY (second postdoc)",
   "added": "2026-09-30",
   "asub": [
@@ -24109,43 +24164,6 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33511",
   "unv": "Salary not stated in the ad.",
-  "us": false
- },
- {
-  "a": "2 years; salary not stated",
-  "added": "2026-11-11",
-  "asub": [
-   "cos",
-   "he"
-  ],
-  "aud": [
-   "yale",
-   "ng",
-   "ast"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-21",
-  "d": "2026-12-23",
-  "dt": "Completed applications by Dec 23, 2026 (AJO and posting text agree); start Fall 2027",
-  "e": "Two-year IFPU postdoc in Trieste tied to SISSA's Astroparticle and Gravitational Physics group (astroparticle, dark matter/energy, LSS, early Universe, GW astrophysics, gravity); preference for neutral-hydrogen cosmology expertise. No nationality limits stated.",
-  "f": "SISSA Physics Area / IFPU",
-  "fields": [
-   "astro",
-   "grav",
-   "ppt"
-  ],
-  "id": "sissa-ifpu-postdoctoral-fellowship-2027",
-  "n": "SISSA / IFPU Trieste: Postdoctoral IFPU Fellowship",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "prize",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33399",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33399",
   "us": false
  },
  {
@@ -32019,6 +32037,37 @@
   ],
   "u": "https://physics.wsu.edu/reu/",
   "unv": "The page does not state citizenship rules (NSF REU sites usually require US citizenship or permanent residency) or the exact 2027 program dates.",
+  "us": false
+ },
+ {
+  "a": "TV-L E13; 2 years from fall 2027, third year subject to funding",
+  "added": "2026-12-24",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-24",
+  "d": "2027-01-10",
+  "dt": "Full consideration for applications by Jan 10, 2027; later applications may be considered until filled",
+  "e": "Postdoc in A. Huss's group (Chair of Theoretical Physics II) on precision collider phenomenology, higher-order QCD and electroweak calculations, scattering amplitudes and computational methods. PhD in theoretical particle physics by the start; apply by email; no citizenship limit stated.",
+  "f": "University of Würzburg, Institute for Theoretical Physics and Astrophysics",
+  "fields": [
+   "ppt"
+  ],
+  "id": "wurzburg-huss-collider-phenomenology-postdoc-2027",
+  "n": "University of Würzburg: Postdoc in theoretical particle physics (collider phenomenology, Huss group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3247470",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3247470",
+  "unv": "No separate university ad found; details from the INSPIRE posting.",
   "us": false
  },
  {
