@@ -9548,6 +9548,29 @@
   ]
  },
  {
+  "id": "kek-neutrino-hyper-k-iwcd-researcher",
+  "n": "KEK IPNS: Researcher (postdoc) in the Neutrino Group, Hyper-Kamiokande IWCD",
+  "f": "High Energy Accelerator Research Organization (KEK), Institute of Particle and Nuclear Studies, Neutrino Group",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-29",
+  "dt": "Closing date Jan 29, 2027, 12:00 JST; apply through Academic Jobs Online",
+  "a": "Contract renewed each fiscal year until March 31, 2030; salary not stated",
+  "e": "Postdoc-level researcher in experimental neutrino physics with the J-PARC neutrino beam, building the Intermediate Water Cherenkov Detector (IWCD) for Hyper-Kamiokande and taking part in data taking and analysis. A PhD is required by the start date; no citizenship restriction stated.",
+  "u": "https://www.kek.jp/en/career/researcher26-9",
+  "unv": "Salary and start date not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-25",
+  "added": "2026-12-25",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "kek-nojiri-ai-particle-astro-postdoc",
   "n": "KEK Theory Center: Postdoc in AI for particle physics and astrophysics (Nojiri group, JST ARiSE)",
   "f": "KEK, Theory Center, Institute of Particle and Nuclear Studies",
@@ -15181,6 +15204,29 @@
   ]
  },
  {
+  "id": "tau-atlas-llp-calorimeter-trigger-postdoc",
+  "n": "Tel Aviv University: Postdoc on ATLAS Level-1 calorimeter triggers for long-lived particles",
+  "f": "Tel Aviv University, ATLAS group (Yan Benhammou)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Review of applications starts Dec 25, 2026 and continues until the position is filled; apply by email to Yan Benhammou",
+  "a": "Two years; salary on Tel Aviv University scales; travel funds for CERN stays and conferences",
+  "e": "Two-year experimental postdoc developing ATLAS Level-1 calorimeter trigger selections for neutral long-lived particles, combining trigger emulation, machine learning and FPGA-ready algorithms, with work on an LLP physics analysis. No citizenship restriction stated.",
+  "u": "https://inspirehep.net/jobs/3247873",
+  "unv": "No separate host ad found; details from the INSPIRE listing, whose deadline field shows May 31, 2027 while the text says review continues until filled.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-25",
+  "added": "2026-12-25",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "tdli-juno-trident-neutrino-postdoc-morton-blake",
   "n": "Tsung-Dao Lee Institute: Postdoc in experimental neutrino physics (JUNO and TRIDENT, Morton-Blake group)",
   "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
@@ -17831,23 +17877,23 @@
   "n": "University of Tennessee, Knoxville: Postdoc in theoretical particle physics and phenomenology (Bigaran group)",
   "f": "University of Tennessee, Knoxville, Department of Physics and Astronomy",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-24",
-  "dt": "For best consideration apply by Dec 24, 2026",
+  "s": "rolling",
+  "dt": "Best-consideration date Dec 24, 2026 has passed; the employer ad was still posted on Dec 25, 2026",
   "a": "Salary not stated; initially 2 years, with an anticipated renewal for a third year; research travel support",
   "e": "Postdoc with Innes Bigaran on neutrino and charged-lepton phenomenology, physics beyond the Standard Model, effective field theory and future colliders (incl. muon colliders). No citizenship restriction stated.",
   "u": "https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10659",
-  "unv": "Salary not stated on the employer ad.",
+  "unv": "Salary not stated on the employer ad. INSPIRE closed its listing at the Dec 24, 2026 best-consideration date; the UT Knoxville ad stayed live with no end date.",
   "us": false,
   "nom": false,
   "pt": "group",
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-21",
+  "checked": "2026-12-25",
   "added": "2026-11-07",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "utk-camm-mrsec-quantum-materials-mbe-postdoc",
