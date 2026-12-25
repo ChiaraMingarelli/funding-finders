@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-21",
- "d": "2026-12-24",
- "dt": "For best consideration apply by Dec 24, 2026",
+ "checked": "2026-12-25",
+ "d": null,
+ "dt": "Best-consideration date Dec 24, 2026 has passed; the employer ad was still posted on Dec 25, 2026",
  "e": "Postdoc with Innes Bigaran on neutrino and charged-lepton phenomenology, physics beyond the Standard Model, effective field theory and future colliders (incl. muon colliders). No citizenship restriction stated.",
  "f": "University of Tennessee, Knoxville, Department of Physics and Astronomy",
  "fields": [
@@ -21,12 +21,12 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "inspire:3225439",
  "stages": [
   "pd"
  ],
  "u": "https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10659",
- "unv": "Salary not stated on the employer ad.",
+ "unv": "Salary not stated on the employer ad. INSPIRE closed its listing at the Dec 24, 2026 best-consideration date; the UT Knoxville ad stayed live with no end date.",
  "us": false
 }
