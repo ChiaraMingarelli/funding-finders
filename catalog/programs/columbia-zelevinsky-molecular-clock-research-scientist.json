@@ -8,8 +8,8 @@
  ],
  "c": "Group postdoc",
  "checked": "2026-12-21",
- "d": "2026-12-25",
- "dt": "Dec 25, 2026 (AJO); review is under way and continues until the position is filled",
+ "d": null,
+ "dt": "AJO listing deadline was Dec 25, 2026; the ad says review continues until the position is filled",
  "e": "Research position in Tanya Zelevinsky's lab on molecular-clock precision measurements, starting Jan 1, 2027. Requires a PhD in physics or a related field and at least 3 years of research experience; apply through Columbia's ASR system.",
  "f": "Columbia University, Department of Physics",
  "fields": [
@@ -21,7 +21,7 @@
  "nom": false,
  "pt": "group",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33695",
  "stages": [
   "pd"

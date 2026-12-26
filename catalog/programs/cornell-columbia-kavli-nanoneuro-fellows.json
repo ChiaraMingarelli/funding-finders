@@ -1,0 +1,31 @@
+{
+ "a": "Independent postdoctoral funding; about two fellowships a year (one based at Cornell, one at Columbia)",
+ "added": "2026-12-26",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Fellowship",
+ "checked": "2026-12-26",
+ "d": null,
+ "dt": "Applications accepted on a rolling basis",
+ "e": "Postdoctoral fellowship for research that develops nanoscale tools to measure, image or manipulate neural circuits, bridging at least one Cornell lab and one Columbia lab. Applicants need two faculty sponsors (one at each university) and pre-approval from an executive committee member; no citizenship limit is stated.",
+ "f": "Cornell Kavli Institute at Cornell for Nanoscale Science and Columbia Kavli Institute for Brain Science",
+ "fields": [
+  "bio",
+  "mat"
+ ],
+ "id": "cornell-columbia-kavli-nanoneuro-fellows",
+ "n": "Cornell/Columbia: Kavli NanoNeuro Postdoctoral Fellowship",
+ "nom": false,
+ "pt": "prize",
+ "region": "US",
+ "s": "rolling",
+ "src": "other:kavli-nanoneuro",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://kavlinanoneuro.engineering.cornell.edu/",
+ "unv": "Award amount and appointment length are not stated.",
+ "us": false
+}
