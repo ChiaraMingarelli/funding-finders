@@ -2395,9 +2395,8 @@
   "n": "Columbia University: Associate Research Scientist in molecular-clock precision measurement (AMO)",
   "f": "Columbia University, Department of Physics",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-25",
-  "dt": "Dec 25, 2026 (AJO); review is under way and continues until the position is filled",
+  "s": "rolling",
+  "dt": "AJO listing deadline was Dec 25, 2026; the ad says review continues until the position is filled",
   "a": "Associate Research Scientist; 1 year, renewable",
   "e": "Research position in Tanya Zelevinsky's lab on molecular-clock precision measurements, starting Jan 1, 2027. Requires a PhD in physics or a related field and at least 3 years of research experience; apply through Columbia's ASR system.",
   "u": "https://academicjobsonline.org/ajo/jobs/33695",
@@ -2411,7 +2410,8 @@
   "added": "2026-12-19",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "copenhagen-nbia-postdoc-in-theoretical-gw-astrophysics",
@@ -13574,28 +13574,6 @@
    "ug"
   ],
   "d": null
- },
- {
-  "id": "purple-mountain-observatory-dark-matter-computational-as",
-  "n": "Purple Mountain Observatory: Dark matter & computational astrophysics postdoc",
-  "f": "Purple Mountain Observatory; PI Daneng Yang",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-25",
-  "dt": "Dec 25, 2026",
-  "a": "min 260k CNY (first postdoc), 280k CNY (second postdoc)",
-  "e": "Dark matter physics, computational astrophysics and galaxy formation. Requires a PhD.",
-  "u": "https://inspirehep.net/jobs/3171411",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-21",
-  "added": "2026-09-30",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "qmul-postdoc-worldline-qft-gravitational-waves",
