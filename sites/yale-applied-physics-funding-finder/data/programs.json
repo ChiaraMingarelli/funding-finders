@@ -16424,6 +16424,31 @@
   "us": true
  },
  {
+  "a": "Two years, possible third year; salary plus research and travel funds (amount not stated)",
+  "added": "2026-12-27",
+  "c": "Group postdoc",
+  "checked": "2026-12-27",
+  "d": "2027-01-22",
+  "dt": "Full consideration by Jan 22, 2027; open until filled; start Aug 2027",
+  "e": "Theory postdoc on strongly correlated electrons: quantum-geometric metals, non-Fermi liquids and strange metals, partly supported by the Targeted Simons Research Group on Strange Metals. PhD in physics or a related field by the start date; no citizenship limit stated.",
+  "f": "University of Utah, Department of Physics and Astronomy (Mengxing Ye)",
+  "fields": [
+   "cmt"
+  ],
+  "id": "utah-ye-correlated-electrons-cmt-postdoc",
+  "n": "University of Utah: Postdoc Scholar in Condensed Matter Theory (Mengxing Ye group)",
+  "nom": false,
+  "pt": "group",
+  "s": "open",
+  "src": "ajo:33747",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33747",
+  "unv": "Salary amount not stated.",
+  "us": false
+ },
+ {
   "a": "$65,000–$70,000 anticipated hiring range",
   "added": "2026-10-27",
   "c": "Group postdoc",
@@ -16699,6 +16724,32 @@
   ],
   "u": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Edwin-Thompson-Jaynes-Postdoctoral-Fellow-in-Physics_JR96997",
   "unv": "The Workday posting (checked Nov 23, 2026) still gives the Nov 15, 2026 deadline and no later date. Workday blocked automated access on Dec 7, 2026 (HTTP 429 security check); not rechecked. Workday blocked again on Dec 14, 2026 (HTTP 429 security check); not rechecked. Workday blocked again on Dec 21, 2026 (HTTP 429 security check); not rechecked.",
+  "us": false
+ },
+ {
+  "a": "Salary not stated; up to 1 year, renewable for up to 2 more years",
+  "added": "2026-12-27",
+  "c": "Group postdoc",
+  "checked": "2026-12-27",
+  "d": "2027-02-28",
+  "dt": "Feb 28, 2027 (AJO listing deadline); apply through WashU's Workday site, not AJO",
+  "e": "Postdoc in first-principles and many-body computational studies of magnetism, ferroelectricity and magnetoelectric coupling in 2D van der Waals materials and heterostructures, with options in machine-learning-assisted materials discovery. Needs a background in condensed-matter theory or computational materials science (DFT experience desirable); no citizenship limit stated.",
+  "f": "Washington University in St. Louis, Department of Physics (Li Yang)",
+  "fields": [
+   "cmt",
+   "mat"
+  ],
+  "id": "washu-yang-2d-magnetoelectric-cmt-postdoc",
+  "n": "Washington University in St. Louis: Postdoctoral Research Associate in Computational Condensed-Matter Theory (Li Yang group)",
+  "nom": false,
+  "pt": "group",
+  "s": "open",
+  "src": "ajo:33744",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Postdoctoral-Research-Associate---Physics_JR99411",
+  "unv": "Salary not stated; the AJO deadline field (Feb 28, 2027) may be a listing date rather than a firm closing date.",
   "us": false
  },
  {
