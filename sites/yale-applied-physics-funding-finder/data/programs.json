@@ -8888,6 +8888,36 @@
   "us": false
  },
  {
+  "a": "Up to 5 years in two phases: 1-2 years of mentored support, then up to 3 years of independent research support; amounts not stated in the forecast.",
+  "added": "2026-12-28",
+  "c": "Federal grant",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Forecast only: grants.gov estimates the notice will be posted about Jul 13, 2027, with applications due about Oct 12, 2027.",
+  "e": "Planned NIH two-phase award that moves postdocs from mentored positions to independent tenure-track (or equivalent) faculty posts; the second phase requires an approved faculty position. Non-U.S. organizations may not apply.",
+  "f": "NIH",
+  "fields": [
+   "bio"
+  ],
+  "id": "nih-kt1-r00-mentored-career-transition-forecast",
+  "n": "NIH Mentored Career Transition Award (KT1/R00) (PA-28-048) - forecast",
+  "nofo": [
+   {
+    "opp": "PA-28-048",
+    "u": "https://simpler.grants.gov/opportunity/3f2bc75d-08f2-4a94-98f0-e836b049d3ac"
+   }
+  ],
+  "nom": false,
+  "pt": "other",
+  "s": "watch",
+  "src": "grants:PA-28-048",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://simpler.grants.gov/opportunity/3f2bc75d-08f2-4a94-98f0-e836b049d3ac",
+  "unv": "Forecast: dates are estimates; award amounts, citizenship rules, postdoc-experience limits and participating institutes are not posted yet, and the forecast does not say whether it replaces the K99/R00."
+ },
+ {
   "a": "Salary and research development support set by each participating NIH institute; up to 5 years",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -11734,6 +11764,36 @@
   "us": false
  },
  {
+  "a": "$1,000 in Oracle Cloud Infrastructure credits",
+  "added": "2026-12-28",
+  "c": "Compute",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Rolling; apply anytime through the online form",
+  "e": "Cloud credits for small or short-scale computational work; applicants sign up with an institutional email address. Not available in China or Russia.",
+  "f": "Oracle for Research",
+  "fields": [
+   "ds",
+   "all"
+  ],
+  "id": "oracle-research-cloud-starter-award",
+  "n": "Oracle for Research: Research Cloud Starter Award",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:oracle-research-starter",
+  "stages": [
+   "tt",
+   "ten",
+   "pd"
+  ],
+  "u": "https://go.oracle.com/research-cloud-starter-award",
+  "unv": "The page does not state which career stages qualify, how long the credits last or whether the form is currently being reviewed; no deadline is given.",
+  "us": false
+ },
+ {
   "a": "Not stated",
   "added": "2026-11-21",
   "c": "Group postdoc",
@@ -14314,6 +14374,35 @@
   "us": false
  },
  {
+  "a": "$5,400 stipend, free campus housing, travel to and from TCU, and travel to present results at a conference; May 30 - July 30, 2027 (tentative)",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-02-20",
+  "dt": "Applications through NSF ETAP due Feb 20, 2027; initial appointments in mid-March",
+  "e": "Nine-week research program in Fort Worth in biophysics, chemical physics, observational astronomy, planetary science, modeling and simulation, and materials science, for physical-science or engineering majors with at least one year of physics. US citizens or permanent residents only.",
+  "f": "Texas Christian University, Department of Physics and Astronomy (NSF REU site)",
+  "fields": [
+   "astro",
+   "bio",
+   "cmx",
+   "mat"
+  ],
+  "id": "tcu-physics-astronomy-reu-2027",
+  "n": "TCU Physics and Astronomy REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:tcu-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://cse.tcu.edu/physics-astronomy/research/reu.php",
+  "unv": "Program dates are marked tentative on the page.",
+  "us": true
+ },
+ {
   "a": "RMB 312,000/yr + RMB 50,000/yr research grant (or CNY 450,000 as Siyuan fellow); 3 years",
   "added": "2026-09-30",
   "c": "Fellowship",
@@ -15091,6 +15180,33 @@
   "us": false
  },
  {
+  "a": "$7,000 stipend, housing and meals, modest travel allowance",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-02-15",
+  "dt": "Online application due Feb 15, 2027; candidates contacted by mid-March; virtual info session Jan 14, 2027",
+  "e": "Ten-week, full-time summer research program in molecular engineering labs at the University of Chicago; example projects include quantum materials for information and sensing, energy storage and harvesting, polymers for nanomanufacturing and immune engineering. Open to US citizens and permanent residents enrolled in (not yet graduated from) an accredited undergraduate STEM degree program.",
+  "f": "University of Chicago, Pritzker School of Molecular Engineering",
+  "fields": [
+   "mat",
+   "qp",
+   "energy",
+   "bio"
+  ],
+  "id": "uchicago-pme-molecular-engineering-reu-2027",
+  "n": "UChicago Pritzker School of Molecular Engineering REU (Summer 2027)",
+  "nom": false,
+  "s": "open",
+  "src": "other:uchicago-pme-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://pme.uchicago.edu/academics/stem-education-community-outreach/summer-research-experiences-programs/research",
+  "unv": "The page gives no program start/end dates for 2027 and does not say whether the REU is NSF-funded. It replaces the former UChicago MRSEC REU, which the MRSEC page says is no longer operating.",
+  "us": true
+ },
+ {
   "a": "not listed; 1-year term, renewable up to 3 years",
   "added": "2026-10-24",
   "c": "Group postdoc",
@@ -15584,6 +15700,32 @@
   "u": "https://hr.myu.umn.edu/jobs/ext/377281",
   "unv": "Official page could not be read: on Nov 30, Dec 7, Dec 14, Dec 21 and Dec 28, 2026 job 377281 redirected to the general UMN job search instead of the posting (UMN job 376894 opened normally on Dec 28), so whether it is still open was not confirmed; details and posting date from the Chronicle listing (jobs.chronicle.com/job/38071245), which on Dec 7, 2026 was marked expired by the job board while its ad text still says the position remains open until filled.",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend for 10 weeks, on-campus housing, travel up to $700",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-01-31",
+  "dt": "Applications close Jan 31; letters due Feb 7. Program June 7 - Aug 13, 2027 (tentative)",
+  "e": "Ten-week summer research in the School of Physics and Astronomy (astrophysics, biological physics, condensed matter, high energy, nuclear theory, space physics and more). Undergraduates without a degree by the start date who are US citizens, nationals or permanent residents; UMN Twin Cities students are encouraged to apply elsewhere.",
+  "f": "University of Minnesota School of Physics and Astronomy (NSF REU)",
+  "fields": [
+   "all"
+  ],
+  "id": "umn-physics-astronomy-reu-2027",
+  "n": "University of Minnesota Physics and Astronomy REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:umn-physics-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://cse.umn.edu/physics/reu-application",
+  "unv": "The page gives 'January 31' and 'February 7' without a year; they belong to the Summer 2027 cycle.",
+  "us": true
  },
  {
   "a": "Approximately €30,000 per year net (after tax), depending on experience",

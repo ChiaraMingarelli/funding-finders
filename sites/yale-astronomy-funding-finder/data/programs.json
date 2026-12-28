@@ -142,6 +142,37 @@
   "us": false
  },
  {
+  "a": "Junior and senior postdoc appointments of 2 to 5 years; TVöD Bund salary, normally pay grade E13",
+  "added": "2026-12-28",
+  "asub": [
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Deadline for full consideration was Nov 23, 2026 (incl. reference letters); applications are considered until all positions are filled",
+  "e": "Several postdoctoral appointments in gravitational-wave science (analytical and numerical relativity, LIGO-Virgo-KAGRA, ET, CE and LISA data analysis, compact-object astrophysics, GW cosmology, tests of gravity), including positions in the ERC Synergy grant on the unexpected GW sky, the Simons Collaboration on Black Holes and Strong Gravity, and a shared AEI/Niels Bohr Institute position. Open to PhD holders; no citizenship limit stated.",
+  "f": "Max Planck Institute for Gravitational Physics (Albert Einstein Institute), Astrophysical and Cosmological Relativity department",
+  "fields": [
+   "grav",
+   "astro"
+  ],
+  "id": "aei-potsdam-acr-gw-science-postdocs-2027",
+  "n": "Max Planck Institute for Gravitational Physics (AEI Potsdam): Postdoctoral Positions in Gravitational-Wave Science (ACR department)",
+  "nfit": "High",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:aei-acr-gw-postdocs-2027",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.aei.mpg.de/1513474/acr-postdoc-2027",
+  "unv": "The ad gives no final closing date; start date is fall 2027. Found via the LIGO LAAC job page.",
+  "us": false
+ },
+ {
   "a": "Up to two fully funded PhD positions, no tuition fees; 3–4 years",
   "added": "2026-11-23",
   "asub": [
@@ -1231,6 +1262,35 @@
   "u": "https://inspirehep.net/jobs/3229578",
   "unv": "The date comes from INSPIRE's deadline field; the ad text gives no date. Salary not stated.",
   "us": false
+ },
+ {
+  "a": null,
+  "added": "2026-12-28",
+  "asub": [
+   "star"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-01-24",
+  "dt": "Applications through NSF ETAP due Sun Jan 24, 2027, 11:59 pm ET",
+  "e": "Paid ten-week summer research program in solar and space physics in Boulder, starting with a week-long summer school, with projects from instrument hardware to data analysis and modeling of the Sun, the Sun-Earth system and the heliosphere. US citizens, nationals or permanent residents enrolled as undergraduates (bachelor's or associate's) in Fall 2027.",
+  "f": "LASP, University of Colorado Boulder, with NSO, HAO, NOAA SWPC and other Boulder institutes (NSF REU site)",
+  "fields": [
+   "astro"
+  ],
+  "id": "boulder-solar-alliance-reu-2027",
+  "n": "Boulder Solar Alliance REU (Summer 2027)",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:lasp-bsa-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://lasp.colorado.edu/reu/",
+  "unv": "The page says the program is paid but gives no stipend amount, housing or travel details, and no 2027 program dates.",
+  "us": true
  },
  {
   "a": "US site 2027: $13,309 stipend plus travel; Ireland/Italy sites 700 EUR per week plus travel",
@@ -4449,6 +4509,32 @@
   "u": "https://socfell.fas.harvard.edu/nomination-procedure",
   "unv": "Official page blocks automated access (HTTP 403), still on Dec 28, 2026; dates from a search summary of the official site.",
   "us": false
+ },
+ {
+  "a": "$700 weekly stipend, travel to and from Hawaii, housing and two meals a day; June 5 - Aug 14, 2027",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Applications through NSF ETAP; the official pages give no deadline; final selections in March 2027",
+  "e": "Ten-week astronomy research program at the Institute for Astronomy in Manoa, Oahu, with projects in cosmology, exoplanets, galaxies, ISM and star formation, the solar system, stars, the Sun, surveys and instrument development, plus a trip to Hilo and Maunakea. Undergraduates who will not have graduated by the summer; US citizens or permanent residents only.",
+  "f": "University of Hawaii Institute for Astronomy (NSF REU site)",
+  "fields": [
+   "astro"
+  ],
+  "id": "hawaii-ifa-astronomy-reu-2027",
+  "n": "University of Hawaii Institute for Astronomy REU (Summer 2027)",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:ifa-hawaii-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://student.ifa.hawaii.edu/reu/",
+  "unv": "The IfA REU page and FAQ give no application deadline (a third-party site says Jan 31, 2027, not confirmed), and the NSF ETAP opportunity page could not be read.",
+  "us": true
  },
  {
   "a": "Two years, extension to three possible; start fall 2027",
@@ -8091,6 +8177,36 @@
   "us": false
  },
  {
+  "a": "Computing time on NAS (Pleiades, Electra, Aitken) and NCCS (Discover) systems",
+  "added": "2026-12-28",
+  "c": "Compute",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Always open; SMD decides quarterly, with allocations announced by Jan 1, Apr 1, Jul 1 and Oct 1",
+  "e": "Researchers who hold NASA Science Mission Directorate funding can request computing time on NASA supercomputers through SMD's Always Open Call; requests are renewed each year for each system.",
+  "f": "NASA Science Mission Directorate (NAS and NCCS)",
+  "fields": [
+   "astro",
+   "ds"
+  ],
+  "id": "nasa-hec-computing-allocations",
+  "n": "NASA High-End Computing (HEC) allocations for SMD-funded research",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "other",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:nasa-hec",
+  "stages": [
+   "tt",
+   "ten",
+   "pd"
+  ],
+  "u": "https://science.nasa.gov/researchers/sara/grant-solicitations/hec-request",
+  "unv": "The page does not list submission cut-off dates for each quarter.",
+  "us": false
+ },
+ {
   "a": "Prize-fellowship salary, up to 3 yr",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -10426,6 +10542,36 @@
   "us": false
  },
  {
+  "a": "$1,000 in Oracle Cloud Infrastructure credits",
+  "added": "2026-12-28",
+  "c": "Compute",
+  "checked": "2026-12-28",
+  "d": null,
+  "dt": "Rolling; apply anytime through the online form",
+  "e": "Cloud credits for small or short-scale computational work; applicants sign up with an institutional email address. Not available in China or Russia.",
+  "f": "Oracle for Research",
+  "fields": [
+   "ds",
+   "all"
+  ],
+  "id": "oracle-research-cloud-starter-award",
+  "n": "Oracle for Research: Research Cloud Starter Award",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "other",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:oracle-research-starter",
+  "stages": [
+   "tt",
+   "ten",
+   "pd"
+  ],
+  "u": "https://go.oracle.com/research-cloud-starter-award",
+  "unv": "The page does not state which career stages qualify, how long the credits last or whether the form is currently being reviewed; no deadline is given.",
+  "us": false
+ },
+ {
   "a": "$3,800/month stipend plus $1,000 housing allowance",
   "added": "2026-10-03",
   "c": "Training",
@@ -11305,6 +11451,33 @@
   ],
   "u": "https://forms.gle/zncKrbncgbhF3Z269",
   "unv": "Posted as a call for expressions of interest; salary amount not stated. Dec 28, 2026: the Google Form (u) requires sign-in (HTTP 401); the INSPIRE listing still shows deadline Jan 10, 2027.",
+  "us": false
+ },
+ {
+  "a": null,
+  "added": "2026-12-28",
+  "c": "Telescope theory & archival",
+  "checked": "2026-12-28",
+  "d": "2027-02-24",
+  "dt": "Proposals due 5:00 pm PST, Feb 24, 2027, through the Roman Telescope Proposal System (call opened Nov 18, 2026); selections expected June 2027",
+  "e": "Funding and compute support for analysis of Roman Wide Field Instrument data (including the community-defined surveys and Cycle 1 General Astrophysics Surveys), theoretical and laboratory astrophysics, and analysis of public ancillary data relevant to Roman. Cycle 2 does not take proposals for new observations. No career-level limit for PIs; a PI at a non-U.S. institution must name a U.S.-based Co-PI.",
+  "f": "NASA Roman Space Telescope (Science Support Center at Caltech/IPAC)",
+  "fields": [
+   "astro"
+  ],
+  "id": "roman-cycle-2-general-investigator-program",
+  "n": "Nancy Grace Roman Space Telescope Cycle 2 General Investigator Program (data analysis, theory and laboratory astrophysics)",
+  "nom": false,
+  "pt": "other",
+  "s": "open",
+  "src": "other:roman-cycle2-gi",
+  "stages": [
+   "tt",
+   "ten",
+   "pd"
+  ],
+  "u": "https://roman.ipac.caltech.edu/page/call-for-proposals",
+  "unv": "Award amounts are given in the Call PDF's funding section, which was not read; only the Small/Medium/Large award split rules were seen.",
   "us": false
  },
  {
@@ -12439,6 +12612,35 @@
   "us": false
  },
  {
+  "a": "$5,400 stipend, free campus housing, travel to and from TCU, and travel to present results at a conference; May 30 - July 30, 2027 (tentative)",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-02-20",
+  "dt": "Applications through NSF ETAP due Feb 20, 2027; initial appointments in mid-March",
+  "e": "Nine-week research program in Fort Worth in biophysics, chemical physics, observational astronomy, planetary science, modeling and simulation, and materials science, for physical-science or engineering majors with at least one year of physics. US citizens or permanent residents only.",
+  "f": "Texas Christian University, Department of Physics and Astronomy (NSF REU site)",
+  "fields": [
+   "astro",
+   "bio",
+   "cmx",
+   "mat"
+  ],
+  "id": "tcu-physics-astronomy-reu-2027",
+  "n": "TCU Physics and Astronomy REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:tcu-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://cse.tcu.edu/physics-astronomy/research/reu.php",
+  "unv": "Program dates are marked tentative on the page.",
+  "us": true
+ },
+ {
   "a": "Not stated",
   "added": "2026-12-01",
   "asub": [
@@ -13022,6 +13224,35 @@
   "u": "https://web.uri.edu/gravity/phd-openings/",
   "unv": "Stipend amount not stated; Feb 1, 2027 is a priority date for funding, not a stated final deadline.",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend, travel allowance and shared campus housing, plus up to $1,500 toward attending the AGU fall meeting; May 24 - July 30, 2027 (tentative)",
+  "added": "2026-12-28",
+  "asub": [
+   "star"
+  ],
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-03-08",
+  "dt": "Applications through NSF ETAP open Jan 1, 2027 and close Mar 8, 2027, 11:59 pm ET",
+  "e": "Ten-week heliophysics research program in Huntsville with UAH and NASA Marshall researchers, from the solar interior to the heliopause (theory, modeling, simulation, data analysis and instrument design). Full-time STEM undergraduates with GPA 2.75 or better, at least 18; US citizens, nationals or permanent residents only.",
+  "f": "University of Alabama in Huntsville, CSPAR, with NASA Marshall Space Flight Center (NSF REU site)",
+  "fields": [
+   "astro"
+  ],
+  "id": "uah-msfc-heliophysics-reu-2027",
+  "n": "UAH / NASA Marshall Heliophysics REU (Summer 2027)",
+  "nfit": "Medium",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:uah-cspar-reu-2027",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://www.uah.edu/cspar/reu",
+  "unv": "Program dates are marked tentative on the page.",
+  "us": true
  },
  {
   "a": "3 years; competitive salary + research/travel funds",
@@ -13772,6 +14003,32 @@
   "u": "https://hr.myu.umn.edu/jobs/ext/376894",
   "unv": "The UMN ad (read Dec 14, 2026) says the position remains open until filled but does not state the early-January review date, which comes from the earlier listing.",
   "us": false
+ },
+ {
+  "a": "$7,000 stipend for 10 weeks, on-campus housing, travel up to $700",
+  "added": "2026-12-28",
+  "c": "Summer program",
+  "checked": "2026-12-28",
+  "d": "2027-01-31",
+  "dt": "Applications close Jan 31; letters due Feb 7. Program June 7 - Aug 13, 2027 (tentative)",
+  "e": "Ten-week summer research in the School of Physics and Astronomy (astrophysics, biological physics, condensed matter, high energy, nuclear theory, space physics and more). Undergraduates without a degree by the start date who are US citizens, nationals or permanent residents; UMN Twin Cities students are encouraged to apply elsewhere.",
+  "f": "University of Minnesota School of Physics and Astronomy (NSF REU)",
+  "fields": [
+   "all"
+  ],
+  "id": "umn-physics-astronomy-reu-2027",
+  "n": "University of Minnesota Physics and Astronomy REU (Summer 2027)",
+  "nfit": "Low",
+  "nom": false,
+  "region": "US",
+  "s": "open",
+  "src": "other:umn-physics-reu",
+  "stages": [
+   "ug"
+  ],
+  "u": "https://cse.umn.edu/physics/reu-application",
+  "unv": "The page gives 'January 31' and 'February 7' without a year; they belong to the Summer 2027 cycle.",
+  "us": true
  },
  {
   "a": "Three positions: a 3-year UNC postdoc and two 2+2 joint positions (two years at UNC, then two at Harvard or the University of Chicago); start Fall 2027; salary not stated",
