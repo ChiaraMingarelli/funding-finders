@@ -6,9 +6,9 @@
   "ast"
  ],
  "c": "Observing time",
- "checked": "2026-12-21",
- "d": null,
- "dt": "In the 2026 cycle, letters of intent were due Feb 16, 2026 (5 pm HST) and proposals Mar 31, 2026 (11:59 pm HST). Gemini says the letter-of-intent call is issued in December, letters are typically due in early February, and proposals around April 1.",
+ "checked": "2026-12-28",
+ "d": "2027-02-12",
+ "dt": "Letters of intent due Feb 12, 2027, 5 pm HST (the 2027 call page gives Feb 13); full proposals due Mar 31, 2027, 11:59 pm HST via the PIT. The 2027 cycle covers semesters 2027B to 2030A.",
  "e": "An annual call for large or multi-semester Gemini programs. It requires a letter of intent, a management plan and a data-release plan. The PI must be based at an institution in a participating partner country (currently the US and Canada); co-Is are unrestricted.",
  "f": "NSF NOIRLab / International Gemini Observatory",
  "fields": [
@@ -19,7 +19,7 @@
  "nom": false,
  "pt": "other",
  "region": "US",
- "s": "watch",
+ "s": "open",
  "src": "other:gemini-llp-cfp",
  "stages": [
   "tt",
@@ -27,6 +27,6 @@
   "pd"
  ],
  "u": "https://www.gemini.edu/observing/phase-i/llp",
- "unv": "The 2027 LLP call has not been issued, so the 2027 dates are unconfirmed. The page does not say whether postdocs or graduate students may be PI. The row lists tt, ten and pd because the only PI rule given is about the institution (PIs must be based in a participating partner country, currently the US and Canada).",
+ "unv": "The LLP overview page gives Feb 12, 2027 for letters of intent and the 2027 call page gives Feb 13, 2027; the earlier date is used. Neither page says whether postdocs or graduate students may be PI; PIs come from the participating partners (currently the US and Canada).",
  "us": false
 }

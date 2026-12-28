@@ -11,9 +11,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "d": null,
- "dt": "Expressions of interest were suggested by Dec 15, 2026, before the 9th FCT CEEC Individual call opens; the FCT call deadline is not posted yet",
+ "dt": "Expressions of interest were suggested by Dec 15, 2026; FCT says CEEC Individual is being replaced by a new scientific employment instrument, with a call planned to open Feb 1, 2027 and close Feb 26, 2027 (not yet posted)",
  "e": "The Gr@v group at the University of Aveiro (black holes, exotic compact objects, lensing, GRMHD, numerical relativity) seeks researchers to support as applicants to the 9th FCT CEEC Individual call, which funds research contracts of up to three years in Portugal. Interested researchers send a CV, publication list and brief research statement to Carlos Herdeiro; no citizenship restriction stated.",
  "f": "University of Aveiro (Gr@v group, CIDMA)",
  "fields": [
@@ -32,6 +32,6 @@
   "pd"
  ],
  "u": "https://gravitation.web.ua.pt/node/5748",
- "unv": "Salary not stated (set by FCT CEEC rules); 9th CEEC call dates and eligibility not found on FCT's site on Dec 21, 2026 (the Gr@v page says the call is announced to open Dec 15, 2026); Dec 15 date is a preferred EOI date, not a formal deadline.",
+ "unv": "Salary not stated. The Gr@v page (last updated Sep 14, 2026) still refers to a 9th CEEC Individual call; an FCT news item read Dec 28, 2026 says CEEC Individual will be replaced by a new instrument, with AI² planning a call from Feb 1 to Feb 26, 2027. Those dates are plans, not a posted call, so d is left empty; eligibility of the new instrument is not yet known.",
  "us": false
 }

@@ -1,5 +1,5 @@
 {
- "a": "~$875,000 over 5 yrs (university PIs)",
+ "a": "About $875,000 over 5 years for academic institutions (about $2.75M for DOE labs and user facilities); up to $92.5M total for about 100 awards",
  "added": "2026-09-28",
  "aud": [
   "yale",
@@ -7,9 +7,9 @@
   "ast"
  ],
  "c": "Federal grant",
- "checked": "2026-12-21",
- "d": null,
- "dt": "FY2026: pre-app Mar 24, 2026, 5 pm ET; full app Jun 2, 2026; FY2027 not posted",
+ "checked": "2026-12-28",
+ "d": "2027-01-28",
+ "dt": "FY2027 (DE-FOA-0003666): mandatory pre-application by Jan 28, 2027, 5 pm ET, submitted by an authorized institutional representative; full applications (only if encouraged) due Apr 1, 2027, 11:59 pm ET; webinar Jan 14, 2027, 3 pm ET",
  "e": "Untenured tenure-track assistant or associate professor at a US academic institution, within the eligibility window since PhD (about 10 yrs). Covers HEP, NP, BES, FES, ASCR and other SC offices.",
  "f": "DOE Office of Science",
  "fields": [
@@ -17,12 +17,18 @@
  ],
  "id": "doe-office-of-science-early-career-research-program",
  "n": "DOE Office of Science Early Career Research Program",
+ "nofo": [
+  {
+   "opp": "DE-FOA-0003666",
+   "u": "https://www.grants.gov/search-results-detail/364471"
+  }
+ ],
  "nom": false,
- "s": "watch",
+ "s": "open",
  "stages": [
   "tt"
  ],
  "u": "https://science.osti.gov/early-career",
- "unv": "FY2027 NOFO not posted; subject to FY27 appropriations",
+ "unv": "Citizenship rules and the per-institution limit, if any, were not checked in the NOFO.",
  "us": false
 }

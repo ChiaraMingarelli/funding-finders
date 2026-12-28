@@ -33,6 +33,6 @@
   "pd"
  ],
  "u": "https://apply.interfolio.com/193062",
- "unv": "Read on Dec 21, 2026 from the data the Interfolio page loads (its posting record); still open (posting end date Aug 31, 2027), and applications are accepted until all positions are filled.",
+ "unv": "Last read on Dec 21, 2026 from the data the Interfolio page loads (posting end date Aug 31, 2027; applications accepted until all positions are filled). On Dec 28, 2026 the Interfolio page's data could not be loaded without a login and the AAS listing returned HTTP 403, so it was not re-read.",
  "us": false
 }

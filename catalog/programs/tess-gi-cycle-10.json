@@ -9,9 +9,9 @@
   "ast"
  ],
  "c": "Observing time",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "d": "2027-01-28",
- "dt": "Phase-1 proposals due Jan 28, 2027 via ARK/RPS (ROSES-25 Amendment 80, posted Oct 20, 2026); Cycle 10 starts with Sector 122",
+ "dt": "Phase-1 proposals due Jan 28, 2027, 4:30 PM EST, via ARK/RPS (ROSES-25 Amendment 80, posted Oct 20, 2026); Cycle 10 starts with Sector 122",
  "e": "NASA's call to put targets on TESS and fund related science. Open to all; NASA funding goes only to US investigators.",
  "f": "NASA TESS",
  "fields": [
@@ -30,6 +30,6 @@
   "pd"
  ],
  "u": "https://heasarc.gsfc.nasa.gov/docs/tess/proposing.html",
- "unv": "The TESS proposing page (reached Dec 21, 2026) says only that proposals are solicited once a year and points to NSPIRES; the HEASARC deadlines page (Dec 21, 2026) lists the Cycle 10 deadline as Jan 28, 2027 (ROSES-25 Amendment 80); the time of day was not checked on NSPIRES.",
+ "unv": "The TESS proposing page says only that proposals are solicited once a year and points to NSPIRES; the deadline and time (Jan 28, 2027, 4:30 PM EST) are from the TESS mission home page news item of Nov 17, 2026 (read Dec 28, 2026), not checked on NSPIRES.",
  "us": false
 }

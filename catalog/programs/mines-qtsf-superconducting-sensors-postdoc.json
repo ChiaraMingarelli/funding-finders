@@ -6,7 +6,7 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-11-30",
+ "checked": "2026-12-28",
  "d": null,
  "dt": "Applications reviewed on a rolling basis until the position is filled (INSPIRE lists Jan 7, 2027); start January 2027",
  "e": "Postdoc characterizing superconducting tunnel junctions and transition-edge sensors and developing microwave SQUID multiplexed readout for BeEST, RICOCHET, Project 8 and dark matter demonstrators, working with NIST Boulder. No citizenship limit is stated in the listing.",
@@ -27,6 +27,6 @@
   "pd"
  ],
  "u": "https://mines.wd1.myworkdayjobs.com/en-US/Mines_Careers/job/Post-Doctoral-Researcher---Quantum-Sensing-for-Fundamental-Physics_JR110223",
- "unv": "Work-authorization terms not stated in the Mines ad. The Workday ad returned HTTP 429 on Dec 7, Dec 14 and Dec 21, 2026; INSPIRE still lists it open (Jan 7, 2027) as of Dec 21, 2026.",
+ "unv": "Work-authorization terms not stated in the Mines ad (read Dec 28, 2026 through the Workday job API); INSPIRE lists Jan 7, 2027 as its deadline field.",
  "us": false
 }

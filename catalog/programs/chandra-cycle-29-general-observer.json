@@ -10,7 +10,7 @@
   "ast"
  ],
  "c": "Observing time",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "d": "2027-03-17",
  "dt": "Cycle 29 call released Dec 17, 2026; proposals due Mar 17, 2027, 6 pm EDT; peer review June 2027",
  "e": "Annual call for Chandra X-ray observing proposals. Investigators worldwide may propose, but funding goes only to investigators at US institutions; from Cycle 29 archival and theory proposals are no longer part of this call (NASA now solicits them through ADAP and ATP).",
@@ -31,5 +31,6 @@
   "pd"
  ],
  "u": "https://cxc.harvard.edu/proposer/",
+ "unv": "The Cycle 29 CfP (Sec. 7.8) says archival research and theory/modeling proposals are no longer solicited through the Chandra call (NASA now solicits them through ADAP and ATP), so there is no separate Chandra theory and archival row.",
  "us": false
 }

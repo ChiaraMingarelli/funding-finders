@@ -1,13 +1,14 @@
 {
- "a": "",
+ "a": "not stated (hiring range dependent on qualifications); two-year appointment",
  "added": "2026-10-07",
  "aud": [
-  "yale"
+  "yale",
+  "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "d": "2027-03-23",
- "dt": "Most consideration by Dec 6, 2026; the UNC job portal (PDS004978) lists an application deadline of Mar 23, 2027; start Aug–Sep 2027",
+ "dt": "Most consideration by Dec 6, 2026; the UNC posting (PDS004978) lists an application deadline of Mar 23, 2027; proposed start Aug 16, 2027",
  "e": "Lattice QCD calculations of observables for nuclear double beta decay within the NSF Focused Research Hub on double beta decay theory. Requires a PhD in theoretical nuclear or particle physics.",
  "f": "University of North Carolina at Chapel Hill (NSF @NDB theory hub); supervisor Amy Nicholson",
  "fields": [
@@ -16,6 +17,7 @@
  ],
  "id": "unc-ndb-hub-postdoc",
  "n": "UNC Chapel Hill: @NDB Hub Postdoctoral Research Fellow",
+ "nfit": "Low",
  "nom": false,
  "pt": "group",
  "region": "US",
@@ -24,6 +26,6 @@
  "stages": [
   "pd"
  ],
- "u": "https://inspirehep.net/jobs/3211335",
+ "u": "https://unc.peopleadmin.com/postings/326028",
  "us": false
 }

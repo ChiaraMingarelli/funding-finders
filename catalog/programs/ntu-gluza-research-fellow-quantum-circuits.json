@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-13",
+ "checked": "2026-12-28",
  "d": null,
- "dt": "Last listed deadline Dec 12, 2026 (Quantiki); the NTU posting showed no closing date",
+ "dt": "No closing date on the NTU posting (posted May 11, 2026; still listed Dec 28, 2026); the Quantiki listing gave Dec 12, 2026",
  "e": "Postdoc in a new group designing and deploying geometrically motivated quantum circuits (e.g. double-bracket algorithms) for preparing low-energy many-body states on commercial hardware. PhD required; no citizenship limits stated.",
  "f": "Nanyang Technological University, Singapore (Marek Gluza)",
  "fields": [
@@ -20,12 +20,12 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "watch",
+ "s": "rolling",
  "src": "other:quantiki-ntu-gluza",
  "stages": [
   "pd"
  ],
  "u": "https://ntu.wd3.myworkdayjobs.com/Careers/job/NTU-Main-Campus-Singapore/Research-Fellow--Quantum-Circuits-_R00024438",
- "unv": "Deadline came from the Quantiki listing; NTU's Workday posting gave no end date. On Dec 13, Dec 14 and Dec 21, 2026 Workday returned HTTP 429 and the posting could not be checked; the post no longer appears on Quantiki's first listing page (Dec 21, 2026).",
+ "unv": "The NTU Workday posting loaded on Dec 28, 2026 (still listed, posted May 11, 2026) with no closing date; the post no longer appears on Quantiki's listing page. Salary not stated.",
  "us": false
 }

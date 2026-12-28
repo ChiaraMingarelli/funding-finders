@@ -1,5 +1,5 @@
 {
- "a": "$875,000 over 5 yrs",
+ "a": "$1,017,502 over 5 years",
  "added": "2026-09-30",
  "aud": [
   "yale",
@@ -7,10 +7,10 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-21",
- "d": null,
- "dt": "Invitation-only; ~50 invited universities nominate internally (Yale internal deadline typically spring)",
- "e": "Early-career faculty at one of ~50 invited institutions, nominated by the university president; 20 fellows per year.",
+ "checked": "2026-12-28",
+ "d": "2027-03-15",
+ "dt": "Invitation-only: university presidents' nominations due Mar 15, 2027; nominee materials due Apr 20, 2027 (Yale's internal deadline comes earlier)",
+ "e": "Early-career faculty in the natural and physical sciences or engineering at one of 50 invited universities, nominated by the university president (up to two per university); the first faculty appointment must have begun between May 31, 2024 and May 31, 2027. 20 fellows per year; no citizenship limit.",
  "f": "David and Lucile Packard Foundation",
  "fields": [
   "all"
@@ -18,12 +18,12 @@
  "id": "packard-fellowships-for-science-and-engineering",
  "n": "Packard Fellowships for Science and Engineering",
  "nom": true,
- "s": "watch",
+ "s": "open",
  "stages": [
   "tt"
  ],
  "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
- "unv": "The Packard page (reached Dec 21, 2026) gives the award and says 50 institutions are invited each year, but not the 2027 nomination timing or the years-in-position window.",
+ "unv": "Award, eligibility window and 2027 dates are from the 2027 Guidelines PDF linked from the Packard page (read Dec 28, 2026).",
  "us": false,
  "yale": {
   "d": null,

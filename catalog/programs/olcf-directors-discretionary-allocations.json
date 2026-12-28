@@ -29,5 +29,5 @@
   "ten"
  ],
  "u": "https://www.olcf.ornl.gov/for-users/getting-started/",
- "unv": "On Dec 21, 2026 the OLCF getting-started page gave no award size (small allocations, up to 12 months, applications any time); PI eligibility rules not stated on the page"
+ "unv": "The OLCF getting-started page (read Dec 21, 2026) gave no award size (small allocations, up to 12 months, applications any time) and no PI eligibility rules. On Dec 28, 2026 olcf.ornl.gov returned HTTP 403 to automated access, so it was not reread."
 }

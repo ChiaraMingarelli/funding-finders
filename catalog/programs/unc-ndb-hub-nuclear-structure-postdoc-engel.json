@@ -6,7 +6,7 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "d": "2027-02-01",
  "dt": "Full consideration by Dec 15, 2026; the UNC posting closes Feb 1, 2027",
  "e": "Postdoc in the NSF @NDB theory hub supervised by Jonathan Engel, computing nuclear matrix elements for neutrinoless double-beta decay with controlled uncertainties, starting September 2027; requires a PhD in physics or related area with nuclear-structure theory experience. No citizenship limit stated.",
@@ -26,6 +26,6 @@
   "pd"
  ],
  "u": "https://unc.peopleadmin.com/postings/326319",
- "unv": "INSPIRE text says 'by Dec 15, 2023' (apparent typo); INSPIRE deadline field gives 2026-12-15 and the UNC posting lists application deadline 02/01/2027. Distinct from the existing Nicholson-supervised @NDB row (inspire:3211335).",
+ "unv": "INSPIRE text says 'by Dec 15, 2023' (apparent typo); INSPIRE closed its listing at its Dec 15, 2026 deadline field, but the UNC posting (read Dec 28, 2026) lists application deadline 02/01/2027. Distinct from the existing Nicholson-supervised @NDB row (inspire:3211335).",
  "us": false
 }
