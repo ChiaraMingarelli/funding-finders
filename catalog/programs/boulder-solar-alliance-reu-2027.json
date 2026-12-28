@@ -1,0 +1,33 @@
+{
+ "a": null,
+ "added": "2026-12-28",
+ "asub": [
+  "star"
+ ],
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": "2027-01-24",
+ "dt": "Applications through NSF ETAP due Sun Jan 24, 2027, 11:59 pm ET",
+ "e": "Paid ten-week summer research program in solar and space physics in Boulder, starting with a week-long summer school, with projects from instrument hardware to data analysis and modeling of the Sun, the Sun-Earth system and the heliosphere. US citizens, nationals or permanent residents enrolled as undergraduates (bachelor's or associate's) in Fall 2027.",
+ "f": "LASP, University of Colorado Boulder, with NSO, HAO, NOAA SWPC and other Boulder institutes (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "boulder-solar-alliance-reu-2027",
+ "n": "Boulder Solar Alliance REU (Summer 2027)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:lasp-bsa-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://lasp.colorado.edu/reu/",
+ "unv": "The page says the program is paid but gives no stipend amount, housing or travel details, and no 2027 program dates.",
+ "us": true
+}

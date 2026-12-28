@@ -1,0 +1,35 @@
+{
+ "a": "$5,400 stipend, free campus housing, travel to and from TCU, and travel to present results at a conference; May 30 - July 30, 2027 (tentative)",
+ "added": "2026-12-28",
+ "aud": [
+  "yale",
+  "ng",
+  "ap",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": "2027-02-20",
+ "dt": "Applications through NSF ETAP due Feb 20, 2027; initial appointments in mid-March",
+ "e": "Nine-week research program in Fort Worth in biophysics, chemical physics, observational astronomy, planetary science, modeling and simulation, and materials science, for physical-science or engineering majors with at least one year of physics. US citizens or permanent residents only.",
+ "f": "Texas Christian University, Department of Physics and Astronomy (NSF REU site)",
+ "fields": [
+  "astro",
+  "bio",
+  "cmx",
+  "mat"
+ ],
+ "id": "tcu-physics-astronomy-reu-2027",
+ "n": "TCU Physics and Astronomy REU (Summer 2027)",
+ "nfit": "Low",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:tcu-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://cse.tcu.edu/physics-astronomy/research/reu.php",
+ "unv": "Program dates are marked tentative on the page.",
+ "us": true
+}

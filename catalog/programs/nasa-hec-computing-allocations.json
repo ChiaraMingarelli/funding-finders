@@ -1,0 +1,36 @@
+{
+ "a": "Computing time on NAS (Pleiades, Electra, Aitken) and NCCS (Discover) systems",
+ "added": "2026-12-28",
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ast"
+ ],
+ "c": "Compute",
+ "checked": "2026-12-28",
+ "d": null,
+ "dt": "Always open; SMD decides quarterly, with allocations announced by Jan 1, Apr 1, Jul 1 and Oct 1",
+ "e": "Researchers who hold NASA Science Mission Directorate funding can request computing time on NASA supercomputers through SMD's Always Open Call; requests are renewed each year for each system.",
+ "f": "NASA Science Mission Directorate (NAS and NCCS)",
+ "fields": [
+  "astro",
+  "ds"
+ ],
+ "id": "nasa-hec-computing-allocations",
+ "n": "NASA High-End Computing (HEC) allocations for SMD-funded research",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "other",
+ "region": "US",
+ "s": "rolling",
+ "src": "other:nasa-hec",
+ "stages": [
+  "tt",
+  "ten",
+  "pd"
+ ],
+ "u": "https://science.nasa.gov/researchers/sara/grant-solicitations/hec-request",
+ "unv": "The page does not list submission cut-off dates for each quarter.",
+ "us": false
+}

@@ -1,0 +1,30 @@
+{
+ "a": "$7,000 stipend, housing and meals, modest travel allowance",
+ "added": "2026-12-28",
+ "aud": [
+  "ap"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": "2027-02-15",
+ "dt": "Online application due Feb 15, 2027; candidates contacted by mid-March; virtual info session Jan 14, 2027",
+ "e": "Ten-week, full-time summer research program in molecular engineering labs at the University of Chicago; example projects include quantum materials for information and sensing, energy storage and harvesting, polymers for nanomanufacturing and immune engineering. Open to US citizens and permanent residents enrolled in (not yet graduated from) an accredited undergraduate STEM degree program.",
+ "f": "University of Chicago, Pritzker School of Molecular Engineering",
+ "fields": [
+  "mat",
+  "qp",
+  "energy",
+  "bio"
+ ],
+ "id": "uchicago-pme-molecular-engineering-reu-2027",
+ "n": "UChicago Pritzker School of Molecular Engineering REU (Summer 2027)",
+ "nom": false,
+ "s": "open",
+ "src": "other:uchicago-pme-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://pme.uchicago.edu/academics/stem-education-community-outreach/summer-research-experiences-programs/research",
+ "unv": "The page gives no program start/end dates for 2027 and does not say whether the REU is NSF-funded. It replaces the former UChicago MRSEC REU, which the MRSEC page says is no longer operating.",
+ "us": true
+}

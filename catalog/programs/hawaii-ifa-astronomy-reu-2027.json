@@ -1,0 +1,30 @@
+{
+ "a": "$700 weekly stipend, travel to and from Hawaii, housing and two meals a day; June 5 - Aug 14, 2027",
+ "added": "2026-12-28",
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": null,
+ "dt": "Applications through NSF ETAP; the official pages give no deadline; final selections in March 2027",
+ "e": "Ten-week astronomy research program at the Institute for Astronomy in Manoa, Oahu, with projects in cosmology, exoplanets, galaxies, ISM and star formation, the solar system, stars, the Sun, surveys and instrument development, plus a trip to Hilo and Maunakea. Undergraduates who will not have graduated by the summer; US citizens or permanent residents only.",
+ "f": "University of Hawaii Institute for Astronomy (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "hawaii-ifa-astronomy-reu-2027",
+ "n": "University of Hawaii Institute for Astronomy REU (Summer 2027)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:ifa-hawaii-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://student.ifa.hawaii.edu/reu/",
+ "unv": "The IfA REU page and FAQ give no application deadline (a third-party site says Jan 31, 2027, not confirmed), and the NSF ETAP opportunity page could not be read.",
+ "us": true
+}

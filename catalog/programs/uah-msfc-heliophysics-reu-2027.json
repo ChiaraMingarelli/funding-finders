@@ -1,0 +1,33 @@
+{
+ "a": "$7,000 stipend, travel allowance and shared campus housing, plus up to $1,500 toward attending the AGU fall meeting; May 24 - July 30, 2027 (tentative)",
+ "added": "2026-12-28",
+ "asub": [
+  "star"
+ ],
+ "aud": [
+  "ng",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": "2027-03-08",
+ "dt": "Applications through NSF ETAP open Jan 1, 2027 and close Mar 8, 2027, 11:59 pm ET",
+ "e": "Ten-week heliophysics research program in Huntsville with UAH and NASA Marshall researchers, from the solar interior to the heliopause (theory, modeling, simulation, data analysis and instrument design). Full-time STEM undergraduates with GPA 2.75 or better, at least 18; US citizens, nationals or permanent residents only.",
+ "f": "University of Alabama in Huntsville, CSPAR, with NASA Marshall Space Flight Center (NSF REU site)",
+ "fields": [
+  "astro"
+ ],
+ "id": "uah-msfc-heliophysics-reu-2027",
+ "n": "UAH / NASA Marshall Heliophysics REU (Summer 2027)",
+ "nfit": "Medium",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:uah-cspar-reu-2027",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://www.uah.edu/cspar/reu",
+ "unv": "Program dates are marked tentative on the page.",
+ "us": true
+}

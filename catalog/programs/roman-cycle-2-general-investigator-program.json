@@ -1,0 +1,31 @@
+{
+ "a": null,
+ "added": "2026-12-28",
+ "aud": [
+  "yale",
+  "ast"
+ ],
+ "c": "Telescope theory & archival",
+ "checked": "2026-12-28",
+ "d": "2027-02-24",
+ "dt": "Proposals due 5:00 pm PST, Feb 24, 2027, through the Roman Telescope Proposal System (call opened Nov 18, 2026); selections expected June 2027",
+ "e": "Funding and compute support for analysis of Roman Wide Field Instrument data (including the community-defined surveys and Cycle 1 General Astrophysics Surveys), theoretical and laboratory astrophysics, and analysis of public ancillary data relevant to Roman. Cycle 2 does not take proposals for new observations. No career-level limit for PIs; a PI at a non-U.S. institution must name a U.S.-based Co-PI.",
+ "f": "NASA Roman Space Telescope (Science Support Center at Caltech/IPAC)",
+ "fields": [
+  "astro"
+ ],
+ "id": "roman-cycle-2-general-investigator-program",
+ "n": "Nancy Grace Roman Space Telescope Cycle 2 General Investigator Program (data analysis, theory and laboratory astrophysics)",
+ "nom": false,
+ "pt": "other",
+ "s": "open",
+ "src": "other:roman-cycle2-gi",
+ "stages": [
+  "tt",
+  "ten",
+  "pd"
+ ],
+ "u": "https://roman.ipac.caltech.edu/page/call-for-proposals",
+ "unv": "Award amounts are given in the Call PDF's funding section, which was not read; only the Small/Medium/Large award split rules were seen.",
+ "us": false
+}

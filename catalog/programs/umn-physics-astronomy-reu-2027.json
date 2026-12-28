@@ -1,0 +1,32 @@
+{
+ "a": "$7,000 stipend for 10 weeks, on-campus housing, travel up to $700",
+ "added": "2026-12-28",
+ "aud": [
+  "yale",
+  "ng",
+  "ap",
+  "ast"
+ ],
+ "c": "Summer program",
+ "checked": "2026-12-28",
+ "d": "2027-01-31",
+ "dt": "Applications close Jan 31; letters due Feb 7. Program June 7 - Aug 13, 2027 (tentative)",
+ "e": "Ten-week summer research in the School of Physics and Astronomy (astrophysics, biological physics, condensed matter, high energy, nuclear theory, space physics and more). Undergraduates without a degree by the start date who are US citizens, nationals or permanent residents; UMN Twin Cities students are encouraged to apply elsewhere.",
+ "f": "University of Minnesota School of Physics and Astronomy (NSF REU)",
+ "fields": [
+  "all"
+ ],
+ "id": "umn-physics-astronomy-reu-2027",
+ "n": "University of Minnesota Physics and Astronomy REU (Summer 2027)",
+ "nfit": "Low",
+ "nom": false,
+ "region": "US",
+ "s": "open",
+ "src": "other:umn-physics-reu",
+ "stages": [
+  "ug"
+ ],
+ "u": "https://cse.umn.edu/physics/reu-application",
+ "unv": "The page gives 'January 31' and 'February 7' without a year; they belong to the Summer 2027 cycle.",
+ "us": true
+}

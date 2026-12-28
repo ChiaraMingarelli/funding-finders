@@ -1,0 +1,37 @@
+{
+ "a": "$1,000 in Oracle Cloud Infrastructure credits",
+ "added": "2026-12-28",
+ "aud": [
+  "yale",
+  "ng",
+  "radar",
+  "ap",
+  "ast"
+ ],
+ "c": "Compute",
+ "checked": "2026-12-28",
+ "d": null,
+ "dt": "Rolling; apply anytime through the online form",
+ "e": "Cloud credits for small or short-scale computational work; applicants sign up with an institutional email address. Not available in China or Russia.",
+ "f": "Oracle for Research",
+ "fields": [
+  "ds",
+  "all"
+ ],
+ "id": "oracle-research-cloud-starter-award",
+ "n": "Oracle for Research: Research Cloud Starter Award",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "other",
+ "region": "International",
+ "s": "rolling",
+ "src": "other:oracle-research-starter",
+ "stages": [
+  "tt",
+  "ten",
+  "pd"
+ ],
+ "u": "https://go.oracle.com/research-cloud-starter-award",
+ "unv": "The page does not state which career stages qualify, how long the credits last or whether the form is currently being reviewed; no deadline is given.",
+ "us": false
+}
