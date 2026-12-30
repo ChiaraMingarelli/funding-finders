@@ -12904,36 +12904,6 @@
   "us": false
  },
  {
-  "a": "Salary and term not stated",
-  "added": "2026-11-23",
-  "aud": [
-   "yale",
-   "ng",
-   "ap"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-29",
-  "dt": "Deadline Dec 29, 2026 (AJO)",
-  "e": "Anticipated postdoc openings in condensed matter theory in Egor Babaev's group; applicants with backgrounds in ultracold atoms or mathematical physics are also considered. No citizenship limit stated.",
-  "f": "KTH Royal Institute of Technology, Theoretical Physics (Egor Babaev)",
-  "fields": [
-   "cmt"
-  ],
-  "id": "kth-babaev-cmt-postdoc",
-  "n": "KTH Stockholm: Postdoctoral Researcher in Condensed Matter Theory (Babaev group)",
-  "nfit": "Low",
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33504",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33504",
-  "unv": "Posting gives no salary, term or start date"
- },
- {
   "a": "$58,656-$65,000; anticipated start Jan 15, 2027",
   "added": "2026-11-05",
   "aud": [
@@ -16693,38 +16663,6 @@
    "pd"
   ],
   "u": "https://inspirehep.net/jobs/3214626",
-  "us": false
- },
- {
-  "a": "2 years, funded by National Science Centre (NCN), Poland",
-  "added": "2026-11-20",
-  "aud": [
-   "yale",
-   "ng"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-29",
-  "dt": "Deadline 29 Dec 2026 (INSPIRE)",
-  "e": "Two-year postdoc (PI Michał Spaliński) on out-of-equilibrium dynamics of quark-gluon plasma, including attractors, using QFT, kinetic theory or AdS/CFT. Applicants need a PhD before signing; no citizenship restriction is stated.",
-  "f": "National Centre for Nuclear Research (NCBJ), Warsaw",
-  "fields": [
-   "nut",
-   "ppt"
-  ],
-  "id": "ncbj-warsaw-qgp-attractors-theory-postdoc",
-  "n": "NCBJ Warsaw: Postdoctoral Research Associate in theoretical physics (quark-gluon plasma dynamics)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3230926",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3230926",
-  "unv": "No host ad URL; deadline and details from INSPIRE only. Salary not stated.",
   "us": false
  },
  {
@@ -25340,6 +25278,43 @@
   "us": false
  },
  {
+  "a": "Two years; salary not stated",
+  "added": "2026-12-30",
+  "asub": [
+   "cos",
+   "he"
+  ],
+  "aud": [
+   "yale",
+   "ng",
+   "ast"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-30",
+  "d": null,
+  "dt": "Priority to applications received by Feb 21, 2027; accepted until filled; apply by email to Gang Li",
+  "e": "Two-year theory postdoc with Gang Li on high-energy and supernova neutrinos, neutrino cosmology, leptogenesis and multimessenger probes of new physics. Requires a PhD in physics, astronomy or a related field; no citizenship limit stated.",
+  "f": "Sun Yat-sen University, School of Physics and Astronomy (Gang Li)",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "sysu-zhuhai-li-neutrino-astrophysics-cosmology-postdoc",
+  "n": "Sun Yat-sen University (Zhuhai): Postdoc in neutrino astrophysics, particle cosmology and new physics",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "inspire:3248230",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3248230",
+  "unv": "No host ad found; details from the INSPIRE listing. Salary not stated.",
+  "us": false
+ },
+ {
   "a": "Two-year postdoc, extendable by up to one year; salary not stated",
   "added": "2026-10-26",
   "asub": [
@@ -28678,6 +28653,38 @@
   "us": false
  },
  {
+  "a": "Research associate (postdoctoral); pay under the public-sector wage agreement, grade not stated in the listing",
+  "added": "2026-12-30",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-30",
+  "d": "2027-01-07",
+  "dt": "Apply by Jan 7, 2027 (INSPIRE deadline)",
+  "e": "Postdoc taking a leading role in assembly and quality control of pixel modules for the CMS Inner Tracker upgrade for the HL-LHC, plus test-beam work on LGAD sensors. Requires a doctorate in physics; no citizenship limit stated, but the hire is subject to a Hamburg state background check.",
+  "f": "Universität Hamburg, Institute of Experimental Physics (Erika Garutti)",
+  "fields": [
+   "ppx",
+   "inst"
+  ],
+  "id": "uhh-cms-inner-tracker-pixel-detector-postdoc",
+  "n": "Universität Hamburg: Research Associate in detector development for the CMS experiment",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3248292",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.uni-hamburg.de/stellenangebote/ausschreibung.html?jobID=2a84c996a0f877f65d2c53197f13a63bb1b88084",
+  "unv": "Details from the INSPIRE listing; the university job page was not opened. Salary grade and contract length not stated.",
+  "us": false
+ },
+ {
   "a": "$64,104; 1 year from Aug 2027, extendable to 2nd and 3rd year",
   "added": "2026-10-24",
   "aud": [
@@ -29268,6 +29275,39 @@
   "u": "https://cse.umn.edu/physics/reu-application",
   "unv": "The page gives 'January 31' and 'February 7' without a year; they belong to the Summer 2027 cycle.",
   "us": true
+ },
+ {
+  "a": "1+1 year postdoc; salary not stated",
+  "added": "2026-12-30",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-30",
+  "d": "2027-02-12",
+  "dt": "All materials, including three letters, due Feb 12, 2027; start September 2027",
+  "e": "One- plus one-year postdoc in theoretical or experimental particle physics in the ICN high-energy department (topics include astroparticle and neutrino physics, black holes, gauge/gravity duality, ALICE, Auger and HAWC). PhD within five years of the start date; no citizenship limit stated.",
+  "f": "Universidad Nacional Autónoma de México, Instituto de Ciencias Nucleares, High Energy Physics Department",
+  "fields": [
+   "ppt",
+   "ppx",
+   "nut"
+  ],
+  "id": "unam-icn-hep-postdoc-2027",
+  "n": "UNAM Institute of Nuclear Sciences: Postdoctoral position in high-energy physics (2027)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3248260",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://secretaria.nucleares.unam.mx/convocatorias/posdoc/altasenergias2027I",
+  "unv": "Salary not stated; selection passes department, institute and university reviews, with a final decision around mid-June 2027.",
+  "us": false
  },
  {
   "a": "Three positions: a 3-year UNC postdoc and two 2+2 joint positions (two years at UNC, then two at Harvard or the University of Chicago); start Fall 2027; salary not stated",
@@ -30914,6 +30954,38 @@
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/33235",
   "unv": "Start date and citizenship rules not stated; applications go through UT's job portal (job ID 10279), which was not opened.",
+  "us": false
+ },
+ {
+  "a": "Project Researcher; about JPY 500,000 a month; renewable yearly to March 2029",
+  "added": "2026-12-30",
+  "aud": [
+   "yale",
+   "ng"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-30",
+  "d": "2027-02-26",
+  "dt": "Documents due Feb 26, 2027; request submission instructions by email by Feb 19, 2027",
+  "e": "Fixed-term experimental postdoc on Belle II physics analyses with work on SuperKEKB accelerator R&D, trigger upgrades or AI-based detector and accelerator operation. Requires a PhD by the start date; no citizenship limit stated.",
+  "f": "University of Tokyo, Department of Physics (Taichiro Koga)",
+  "fields": [
+   "ppx",
+   "inst"
+  ],
+  "id": "utokyo-belle-ii-project-researcher-koga",
+  "n": "University of Tokyo: Project Researcher in Belle II and SuperKEKB research",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3248222",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3248222",
+  "unv": "No host ad URL on INSPIRE (which lists the host as Tokyo U. of Science, while the text names the University of Tokyo Department of Physics); details from the INSPIRE text.",
   "us": false
  },
  {

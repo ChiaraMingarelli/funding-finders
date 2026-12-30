@@ -5877,6 +5877,28 @@
   ]
  },
  {
+  "id": "fj-umontreal-asst-prof-theoretical-particle-physics",
+  "n": "Université de Montréal: Assistant Professor of Theoretical Particle Physics (tenure-track)",
+  "f": "Université de Montréal, Department of Physics",
+  "c": "Faculty job",
+  "s": "open",
+  "d": "2027-03-01",
+  "dt": "Posting open Dec 22, 2026 to Mar 1, 2027; start July 1, 2027",
+  "a": "Tenure-track assistant professor with a Canada Impact+ Emerging Leaders chair ($100,000 a year for six years); salary not stated",
+  "e": "Tenure-track post in theoretical particle physics linked to the Eddie Goldenberg Research Chair, for research tying fundamental theory to quantum, digital or AI technologies. Only applicants working and living outside Canada on Oct 19, 2026 are eligible; French proficiency or a commitment to learn it is expected.",
+  "u": "https://rh-carriere-dmz-eng.synchro.umontreal.ca/psc/rhprpr9_car_eng/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=3&JobOpeningId=533372&PostingSeq=1&",
+  "unv": "Details from the INSPIRE copy of the ad; the UdeM recruitment portal was not opened.",
+  "us": false,
+  "nom": false,
+  "region": "Canada",
+  "nfit": "Low",
+  "checked": "2026-12-30",
+  "added": "2026-12-30",
+  "stages": [
+   "fj"
+  ]
+ },
+ {
   "id": "fj-univ-of-kentucky-asst-prof-computational-astrophysics",
   "n": "Univ. of Kentucky: Asst Prof, Computational Astrophysics",
   "f": "Dept. of Physics & Astronomy, University of Kentucky",
@@ -9909,27 +9931,6 @@
   "d": null
  },
  {
-  "id": "kth-babaev-cmt-postdoc",
-  "n": "KTH Stockholm: Postdoctoral Researcher in Condensed Matter Theory (Babaev group)",
-  "f": "KTH Royal Institute of Technology, Theoretical Physics (Egor Babaev)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-29",
-  "dt": "Deadline Dec 29, 2026 (AJO)",
-  "a": "Salary and term not stated",
-  "e": "Anticipated postdoc openings in condensed matter theory in Egor Babaev's group; applicants with backgrounds in ultracold atoms or mathematical physics are also considered. No citizenship limit stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33504",
-  "unv": "Posting gives no salary, term or start date",
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-11-23",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "ku-neutrino-postdoc-fermilab-sbn-dune",
   "n": "University of Kansas: Postdoctoral Researcher in Experimental Neutrino Physics (based at Fermilab)",
   "f": "University of Kansas",
@@ -11939,29 +11940,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "ncbj-warsaw-qgp-attractors-theory-postdoc",
-  "n": "NCBJ Warsaw: Postdoctoral Research Associate in theoretical physics (quark-gluon plasma dynamics)",
-  "f": "National Centre for Nuclear Research (NCBJ), Warsaw",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-29",
-  "dt": "Deadline 29 Dec 2026 (INSPIRE)",
-  "a": "2 years, funded by National Science Centre (NCN), Poland",
-  "e": "Two-year postdoc (PI Michał Spaliński) on out-of-equilibrium dynamics of quark-gluon plasma, including attractors, using QFT, kinetic theory or AdS/CFT. Applicants need a PhD before signing; no citizenship restriction is stated.",
-  "u": "https://inspirehep.net/jobs/3230926",
-  "unv": "No host ad URL; deadline and details from INSPIRE only. Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-11-20",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "ncts-taiwan-postdoc-scholars-hep-theory-phenomenology-as",
@@ -15136,6 +15114,29 @@
   "d": null
  },
  {
+  "id": "sysu-zhuhai-li-neutrino-astrophysics-cosmology-postdoc",
+  "n": "Sun Yat-sen University (Zhuhai): Postdoc in neutrino astrophysics, particle cosmology and new physics",
+  "f": "Sun Yat-sen University, School of Physics and Astronomy (Gang Li)",
+  "c": "Group postdoc",
+  "s": "rolling",
+  "dt": "Priority to applications received by Feb 21, 2027; accepted until filled; apply by email to Gang Li",
+  "a": "Two years; salary not stated",
+  "e": "Two-year theory postdoc with Gang Li on high-energy and supernova neutrinos, neutrino cosmology, leptogenesis and multimessenger probes of new physics. Requires a PhD in physics, astronomy or a related field; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3248230",
+  "unv": "No host ad found; details from the INSPIRE listing. Salary not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-30",
+  "added": "2026-12-30",
+  "stages": [
+   "pd"
+  ],
+  "d": null
+ },
+ {
   "id": "sysu-zhuhai-neutrino-compact-stars-postdoc",
   "n": "Sun Yat-sen University (Zhuhai): Postdoc in neutrino physics of compact stars and multi-messenger astrophysics",
   "f": "Sun Yat-sen University, Sino-French Institute of Nuclear Engineering and Technology (Zidu Lin)",
@@ -17011,6 +17012,29 @@
   "d": null
  },
  {
+  "id": "uhh-cms-inner-tracker-pixel-detector-postdoc",
+  "n": "Universität Hamburg: Research Associate in detector development for the CMS experiment",
+  "f": "Universität Hamburg, Institute of Experimental Physics (Erika Garutti)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-07",
+  "dt": "Apply by Jan 7, 2027 (INSPIRE deadline)",
+  "a": "Research associate (postdoctoral); pay under the public-sector wage agreement, grade not stated in the listing",
+  "e": "Postdoc taking a leading role in assembly and quality control of pixel modules for the CMS Inner Tracker upgrade for the HL-LHC, plus test-beam work on LGAD sensors. Requires a doctorate in physics; no citizenship limit stated, but the hire is subject to a Hamburg state background check.",
+  "u": "https://www.uni-hamburg.de/stellenangebote/ausschreibung.html?jobID=2a84c996a0f877f65d2c53197f13a63bb1b88084",
+  "unv": "Details from the INSPIRE listing; the university job page was not opened. Salary grade and contract length not stated.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-30",
+  "added": "2026-12-30",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "uiowa-hep-qis-lattice-quantum-sim-postdoc",
   "n": "University of Iowa: Postdoc in Quantum Simulation of Lattice Gauge Theory (HEP-QIS)",
   "f": "University of Iowa",
@@ -17281,6 +17305,29 @@
   "added": "2026-12-28",
   "stages": [
    "ug"
+  ]
+ },
+ {
+  "id": "unam-icn-hep-postdoc-2027",
+  "n": "UNAM Institute of Nuclear Sciences: Postdoctoral position in high-energy physics (2027)",
+  "f": "Universidad Nacional Autónoma de México, Instituto de Ciencias Nucleares, High Energy Physics Department",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-02-12",
+  "dt": "All materials, including three letters, due Feb 12, 2027; start September 2027",
+  "a": "1+1 year postdoc; salary not stated",
+  "e": "One- plus one-year postdoc in theoretical or experimental particle physics in the ICN high-energy department (topics include astroparticle and neutrino physics, black holes, gauge/gravity duality, ALICE, Auger and HAWC). PhD within five years of the start date; no citizenship limit stated.",
+  "u": "https://secretaria.nucleares.unam.mx/convocatorias/posdoc/altasenergias2027I",
+  "unv": "Salary not stated; selection passes department, institute and university reviews, with a final decision around mid-June 2027.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-30",
+  "added": "2026-12-30",
+  "stages": [
+   "pd"
   ]
  },
  {
@@ -17959,6 +18006,29 @@
    "pd"
   ],
   "d": null
+ },
+ {
+  "id": "utokyo-belle-ii-project-researcher-koga",
+  "n": "University of Tokyo: Project Researcher in Belle II and SuperKEKB research",
+  "f": "University of Tokyo, Department of Physics (Taichiro Koga)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-02-26",
+  "dt": "Documents due Feb 26, 2027; request submission instructions by email by Feb 19, 2027",
+  "a": "Project Researcher; about JPY 500,000 a month; renewable yearly to March 2029",
+  "e": "Fixed-term experimental postdoc on Belle II physics analyses with work on SuperKEKB accelerator R&D, trigger upgrades or AI-based detector and accelerator operation. Requires a PhD by the start date; no citizenship limit stated.",
+  "u": "https://inspirehep.net/jobs/3248222",
+  "unv": "No host ad URL on INSPIRE (which lists the host as Tokyo U. of Science, while the text names the University of Tokyo Department of Physics); details from the INSPIRE text.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2026-12-30",
+  "added": "2026-12-30",
+  "stages": [
+   "pd"
+  ]
  },
  {
   "id": "utokyo-kusaka-cmb-quantum-sensing-postdoc-2027",

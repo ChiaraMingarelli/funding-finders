@@ -12549,6 +12549,38 @@
   "us": false
  },
  {
+  "a": "Two years; salary not stated",
+  "added": "2026-12-30",
+  "asub": [
+   "cos",
+   "he"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-30",
+  "d": null,
+  "dt": "Priority to applications received by Feb 21, 2027; accepted until filled; apply by email to Gang Li",
+  "e": "Two-year theory postdoc with Gang Li on high-energy and supernova neutrinos, neutrino cosmology, leptogenesis and multimessenger probes of new physics. Requires a PhD in physics, astronomy or a related field; no citizenship limit stated.",
+  "f": "Sun Yat-sen University, School of Physics and Astronomy (Gang Li)",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "sysu-zhuhai-li-neutrino-astrophysics-cosmology-postdoc",
+  "n": "Sun Yat-sen University (Zhuhai): Postdoc in neutrino astrophysics, particle cosmology and new physics",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "inspire:3248230",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3248230",
+  "unv": "No host ad found; details from the INSPIRE listing. Salary not stated.",
+  "us": false
+ },
+ {
   "a": "Two-year postdoc, extendable by up to one year; salary not stated",
   "added": "2026-10-26",
   "asub": [
