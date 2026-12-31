@@ -12,8 +12,8 @@
  ],
  "c": "Group postdoc",
  "checked": "2026-09-30",
- "d": "2026-12-30",
- "dt": "Dec 30, 2026",
+ "d": null,
+ "dt": "Last deadline Dec 30, 2026; the ad could not be reread to see whether it is still open",
  "e": "Theory and simulation in high-energy astrophysics and exoplanets. Requires a PhD and strong computational skills.",
  "f": "Open University of Israel, Astrophysics Research Center; Yossef Zenati, Paz Beniamini, Alona Vazan",
  "fields": [
@@ -25,12 +25,12 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "watch",
  "src": "aas:9ab70683",
  "stages": [
   "pd"
  ],
  "u": "https://aas.org/jobregister/ad/9ab70683",
- "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026.",
+ "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026. On Dec 31, 2026 the AAS ad was again blocked (HTTP 403), so the row was set to watch instead of deleted.",
  "us": false
 }
