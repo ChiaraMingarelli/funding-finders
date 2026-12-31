@@ -1002,29 +1002,6 @@
   "d": null
  },
  {
-  "id": "basel-greljo-pd-particle-cosmo-2027",
-  "n": "University of Basel: Two postdocs in theoretical particle physics and cosmology (Greljo group)",
-  "f": "University of Basel",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-30",
-  "dt": "Apply via AcademicJobsOnline by Dec 30, 2026",
-  "a": "Not listed",
-  "e": "Two 2-year postdocs (extendable to a third year) on flavor physics, SMEFT/precision probes and particle cosmology (dark matter, axions, phase transitions, gravitational waves), funded by the SNSF; start Fall 2027. Open to PhDs in theoretical particle physics, cosmology or related fields; no citizenship limits stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33426",
-  "unv": "Salary figure not stated",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Medium",
-  "checked": "2026-12-28",
-  "added": "2026-11-13",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "ben-gurion-palti-string-theory-postdoc",
   "n": "Ben-Gurion University of the Negev: Postdoc in theoretical high-energy physics (Palti group)",
   "f": "Ben-Gurion University of the Negev",
@@ -3341,9 +3318,8 @@
   "n": "Fermilab: Research Associate in AI for Science (Ciprijanovic group)",
   "f": "Fermi National Accelerator Laboratory, Computational Science and AI Directorate",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-30",
-  "dt": "Full consideration for applications received by Dec 30, 2026, 11:59 pm CST",
+  "s": "rolling",
+  "dt": "Full consideration for applications received by Dec 30, 2026; the AJO listing still accepts applications (listed until Apr 29, 2027)",
   "a": "2-year term, renewable for a third year; salary not stated",
   "e": "Postdoc with Aleksandra Ciprijanovic's group on deep learning for cosmology, neutrino and collider physics (graph neural networks, domain adaptation, uncertainty quantification, interpretability). Requires a PhD in astrophysics, physics, computer science or a related field.",
   "u": "https://academicjobsonline.org/ajo/jobs/33283",
@@ -3353,11 +3329,12 @@
   "pt": "group",
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "added": "2026-10-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "fermilab-fcsi-2027",
@@ -12996,13 +12973,12 @@
   "n": "Open University of Israel: 2–3 postdocs at ARCO",
   "f": "Open University of Israel, Astrophysics Research Center; Yossef Zenati, Paz Beniamini, Alona Vazan",
   "c": "Group postdoc",
-  "s": "open",
-  "d": "2026-12-30",
-  "dt": "Dec 30, 2026",
+  "s": "watch",
+  "dt": "Last deadline Dec 30, 2026; the ad could not be reread to see whether it is still open",
   "a": "not listed; 2+1 years",
   "e": "Theory and simulation in high-energy astrophysics and exoplanets. Requires a PhD and strong computational skills.",
   "u": "https://aas.org/jobregister/ad/9ab70683",
-  "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026.",
+  "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026. On Dec 31, 2026 the AAS ad was again blocked (HTTP 403), so the row was set to watch instead of deleted.",
   "us": false,
   "nom": false,
   "pt": "group",
@@ -13012,7 +12988,8 @@
   "added": "2026-09-30",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "oracle-research-cloud-starter-award",
@@ -15318,6 +15295,29 @@
   ]
  },
  {
+  "id": "tdli-sjtu-ai-early-universe-qft-postdocs-2027",
+  "n": "Tsung-Dao Lee Institute (SJTU): Postdoctoral positions in particle physics and cosmology (Wenyuan Ai group)",
+  "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University; Wenyuan Ai",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-06",
+  "dt": "Jan 6, 2027 (apply by Dec 30, 2026 to be considered for the TDLI Postdoctoral Fellowships)",
+  "a": "Two positions; 2 years, possible 1-year extension; salary not stated (described as comparable to US positions); exceptional candidates may be considered for TDLI Postdoctoral Fellowships with CNY 100,000 in start-up funds",
+  "e": "Two theory postdocs in Wenyuan Ai's group on early-Universe phenomenology (cosmological phase transitions, primordial black holes), thermal and nonequilibrium quantum field theory, and nonperturbative QFT, starting fall 2027. Open to all nationalities; apply through the TDLI theory posting on Academic Jobs Online.",
+  "u": "https://inspirehep.net/jobs/3248227",
+  "unv": "The INSPIRE deadline field says Jan 11, 2027, but the ad text gives Jan 6, 2027; the earlier date is used. Applications go through AJO posting 32303, whose own listed deadline was Dec 20, 2026.",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Medium",
+  "checked": "2026-12-31",
+  "added": "2026-12-31",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "tdli-sjtu-lattice-qcd-hadron-structure-postdoc",
   "n": "TDLI (SJTU): Postdocs in Lattice QCD and Hadron Structure",
   "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University; lattice QCD group",
@@ -16612,8 +16612,8 @@
   "f": "University of California, Irvine; Experimental Particle Physics group (Prof. Anyes Taffard)",
   "c": "Group postdoc",
   "s": "open",
-  "d": "2026-12-30",
-  "dt": "Apply by Dec 30, 2026 for full consideration; final date Feb 28, 2027",
+  "d": "2027-02-28",
+  "dt": "Review began Dec 30, 2026; applications accepted until Feb 28, 2027 if the position is not yet filled",
   "a": "$69,073–$82,836/yr",
   "e": "Postdoc on the ATLAS experiment at the LHC, working on physics analyses and the HL-LHC Level-1 muon trigger upgrade. Needs a PhD in particle physics and at least two years on a major particle physics experiment.",
   "u": "https://recruit.ap.uci.edu/JPF10525",
@@ -16623,7 +16623,7 @@
   "pt": "group",
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "added": "2026-12-09",
   "stages": [
    "pd"

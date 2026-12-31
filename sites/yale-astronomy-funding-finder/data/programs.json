@@ -1086,37 +1086,6 @@
   "us": false
  },
  {
-  "a": "Not listed",
-  "added": "2026-11-13",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-30",
-  "dt": "Apply via AcademicJobsOnline by Dec 30, 2026",
-  "e": "Two 2-year postdocs (extendable to a third year) on flavor physics, SMEFT/precision probes and particle cosmology (dark matter, axions, phase transitions, gravitational waves), funded by the SNSF; start Fall 2027. Open to PhDs in theoretical particle physics, cosmology or related fields; no citizenship limits stated.",
-  "f": "University of Basel",
-  "fields": [
-   "ppt",
-   "astro"
-  ],
-  "id": "basel-greljo-pd-particle-cosmo-2027",
-  "n": "University of Basel: Two postdocs in theoretical particle physics and cosmology (Greljo group)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3227544",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33426",
-  "unv": "Salary figure not stated",
-  "us": false
- },
- {
   "a": "Initial 2-year appointment; salary not stated as a figure, travel support included",
   "added": "2026-10-11",
   "asub": [
@@ -3523,9 +3492,9 @@
    "cos"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-30",
-  "dt": "Full consideration for applications received by Dec 30, 2026, 11:59 pm CST",
+  "checked": "2026-12-31",
+  "d": null,
+  "dt": "Full consideration for applications received by Dec 30, 2026; the AJO listing still accepts applications (listed until Apr 29, 2027)",
   "e": "Postdoc with Aleksandra Ciprijanovic's group on deep learning for cosmology, neutrino and collider physics (graph neural networks, domain adaptation, uncertainty quantification, interpretability). Requires a PhD in astrophysics, physics, computer science or a related field.",
   "f": "Fermi National Accelerator Laboratory, Computational Science and AI Directorate",
   "fields": [
@@ -3539,7 +3508,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33283",
   "stages": [
    "pd"
@@ -10519,8 +10488,8 @@
   ],
   "c": "Group postdoc",
   "checked": "2026-09-30",
-  "d": "2026-12-30",
-  "dt": "Dec 30, 2026",
+  "d": null,
+  "dt": "Last deadline Dec 30, 2026; the ad could not be reread to see whether it is still open",
   "e": "Theory and simulation in high-energy astrophysics and exoplanets. Requires a PhD and strong computational skills.",
   "f": "Open University of Israel, Astrophysics Research Center; Yossef Zenati, Paz Beniamini, Alona Vazan",
   "fields": [
@@ -10532,13 +10501,13 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "watch",
   "src": "aas:9ab70683",
   "stages": [
    "pd"
   ],
   "u": "https://aas.org/jobregister/ad/9ab70683",
-  "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026.",
+  "unv": "The AAS Job Register blocks automated access (HTTP 403 \"Just a moment\" check); it blocked every recheck from Nov 9 to Dec 28, 2026, so the ad was not reread. No separate host ad was found on the Open University or ARCO websites on Nov 9, 2026. A Nov 2, 2026 web search summary of the ad showed materials due Dec 30, 2026. On Dec 31, 2026 the AAS ad was again blocked (HTTP 403), so the row was set to watch instead of deleted.",
   "us": false
  },
  {
@@ -12732,6 +12701,37 @@
    "pd"
   ],
   "u": "https://inspirehep.net/jobs/3188738",
+  "us": false
+ },
+ {
+  "a": "Two positions; 2 years, possible 1-year extension; salary not stated (described as comparable to US positions); exceptional candidates may be considered for TDLI Postdoctoral Fellowships with CNY 100,000 in start-up funds",
+  "added": "2026-12-31",
+  "asub": [
+   "cos"
+  ],
+  "c": "Group postdoc",
+  "checked": "2026-12-31",
+  "d": "2027-01-06",
+  "dt": "Jan 6, 2027 (apply by Dec 30, 2026 to be considered for the TDLI Postdoctoral Fellowships)",
+  "e": "Two theory postdocs in Wenyuan Ai's group on early-Universe phenomenology (cosmological phase transitions, primordial black holes), thermal and nonequilibrium quantum field theory, and nonperturbative QFT, starting fall 2027. Open to all nationalities; apply through the TDLI theory posting on Academic Jobs Online.",
+  "f": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University; Wenyuan Ai",
+  "fields": [
+   "ppt",
+   "astro"
+  ],
+  "id": "tdli-sjtu-ai-early-universe-qft-postdocs-2027",
+  "n": "Tsung-Dao Lee Institute (SJTU): Postdoctoral positions in particle physics and cosmology (Wenyuan Ai group)",
+  "nfit": "Medium",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "inspire:3248227",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://inspirehep.net/jobs/3248227",
+  "unv": "The INSPIRE deadline field says Jan 11, 2027, but the ad text gives Jan 6, 2027; the earlier date is used. Applications go through AJO posting 32303, whose own listed deadline was Dec 20, 2026.",
   "us": false
  },
  {
