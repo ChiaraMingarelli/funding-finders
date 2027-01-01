@@ -1,0 +1,33 @@
+{
+ "a": "",
+ "added": "2027-01-01",
+ "aud": [
+  "yale",
+  "ng",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "Open at least 5 days, then until filled",
+ "e": "A theory postdoc using first-principles calculations, model Hamiltonians and response functions to study chiral quantum interactions and phonon-mediated quasiparticle effects in quantum materials. For PhDs from the last five years in computational or theoretical physics, materials science or chemistry with DFT experience; no citizenship restriction is stated.",
+ "f": "Oak Ridge National Laboratory, Materials Science and Technology Division",
+ "fields": [
+  "cmt",
+  "mat"
+ ],
+ "id": "ornl-materials-theory-chiral-quantum-postdoc",
+ "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Materials Theory (chiral quantum interactions)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "US",
+ "s": "rolling",
+ "src": "other:ornl-17623-materials-theory",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Materials-Theory-TN-37830/1459878100/",
+ "unv": "Salary and posting date not stated.",
+ "us": false
+}

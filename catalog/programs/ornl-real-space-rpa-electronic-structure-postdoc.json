@@ -1,0 +1,32 @@
+{
+ "a": "",
+ "added": "2027-01-01",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "Open at least 5 days, then until filled",
+ "e": "A postdoc developing GPU-scalable real-space many-body electronic-structure methods, especially the random-phase approximation, for materials and condensed-matter applications on ORNL supercomputers. For applicants with electronic-structure theory and HPC experience; no citizenship restriction is stated.",
+ "f": "Oak Ridge National Laboratory, National Center for Computational Sciences",
+ "fields": [
+  "cmt",
+  "mat"
+ ],
+ "id": "ornl-real-space-rpa-electronic-structure-postdoc",
+ "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Large-Scale First-Principles Method Development and Simulations (NCCS)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "US",
+ "s": "rolling",
+ "src": "other:ornl-17336-first-principles-rpa",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Large-Scale-First-Principles-Method-Development-and-Simulations-TN-37830/1444983200/",
+ "unv": "Salary, posting date and PhD-recency limit not confirmed.",
+ "us": false
+}

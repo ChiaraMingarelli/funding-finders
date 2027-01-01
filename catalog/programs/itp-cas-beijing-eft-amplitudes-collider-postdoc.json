@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-28",
- "d": "2026-12-31",
- "dt": "AJO deadline Dec 31, 2026; review begins as early as Jan 1, 2027 and continues until filled",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "Review began Jan 1, 2027 and continues until filled",
  "e": "One or more theory postdocs in the new physics and effective field theory group (amplitudes, EFT, precision calculations, Higgs, neutrino and dark matter physics), starting spring or fall 2027. PhD required by the start date; no citizenship restriction stated.",
  "f": "Institute of Theoretical Physics, Chinese Academy of Sciences (Jiang-Hao Yu group)",
  "fields": [
@@ -20,7 +20,7 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33135",
  "stages": [
   "pd"

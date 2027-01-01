@@ -10,9 +10,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-28",
- "d": "2026-12-31",
- "dt": "2026/12/31 23:59:59 (time zone not stated on page); screening starts Jan 1, 2027 and late applications are considered until the positions are filled",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "Screening from Jan 1, 2027; late applications considered until filled",
  "e": "Neutrino astrophysics, heavy-element nucleosynthesis and astrophysical probes of physics beyond the Standard Model (Taipei). CV, research statement, publication list and 2+ letters.",
  "f": "Academia Sinica, Institute of Physics, Theoretical Nuclear and Particle Astrophysics Group (Meng-Ru Wu)",
  "fields": [
@@ -26,7 +26,7 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32878",
  "stages": [
   "pd"

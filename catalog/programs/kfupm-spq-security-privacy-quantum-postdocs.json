@@ -1,0 +1,31 @@
+{
+ "a": "USD 48,000/yr tax-free plus USD 12,000 housing allowance",
+ "added": "2027-01-01",
+ "aud": [
+  "yale",
+  "ap"
+ ],
+ "c": "Group postdoc",
+ "checked": "2027-01-01",
+ "d": "2027-08-31",
+ "dt": "Listed until Aug 31, 2027; screening starts immediately",
+ "e": "Several postdoc positions in Dhahran, Saudi Arabia, in post-quantum cryptography, homomorphic encryption and quantum computing (quantum software, variational algorithms, quantum error correction). Open to candidates with a PhD from the past 5 years or expected within a year; 24 months, extendable to 48.",
+ "f": "King Fahd University of Petroleum and Minerals, Intelligent Secure Systems Center",
+ "fields": [
+  "qp"
+ ],
+ "id": "kfupm-spq-security-privacy-quantum-postdocs",
+ "n": "KFUPM: Postdoctoral Fellows in Security, Privacy and Quantum (SPQ group)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "ajo:33754",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://academicjobsonline.org/ajo/jobs/33754",
+ "unv": "Mainly a computer-science and security group.",
+ "us": false
+}

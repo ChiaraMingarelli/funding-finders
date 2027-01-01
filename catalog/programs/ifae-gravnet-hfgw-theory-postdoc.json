@@ -10,9 +10,9 @@
   "ast"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-28",
- "d": "2026-12-31",
- "dt": "Dec 31, 2026 (AJO #33210); IFAE's own ad (ref. IFAE2026/46_THEORY_2Postdoc) says applications are accepted until filled",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "AJO deadline Dec 31, 2026 has passed; IFAE's own ad (ref. IFAE2026/46_THEORY_2Postdoc) lists the closing date as until filled",
  "e": "One or two 2-3-year postdocs in the IFAE theory group (Diego Blas) modelling detector response and network strategies for high-frequency gravitational-wave searches with EM cavities and quantum sensing, starting fall 2027. Requires PhD in physics or related field by contract start.",
  "f": "IFAE (ERC Synergy Grant GravNet)",
  "fields": [
@@ -25,7 +25,7 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33210",
  "stages": [
   "pd"

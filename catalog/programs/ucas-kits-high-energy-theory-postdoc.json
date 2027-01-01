@@ -6,9 +6,9 @@
   "ng"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-28",
- "d": "2026-12-31",
- "dt": "Full consideration for applications received by Dec 30, 2026 (AJO deadline Dec 31); later applications may be considered until filled",
+ "checked": "2027-01-01",
+ "d": null,
+ "dt": "Full consideration by Dec 30, 2026; later applications considered until filled",
  "e": "Postdocs in the KITS high energy theory group on AdS/CFT, quantum gravity, entanglement and chaos, quantum field theory, conformal bootstrap and generalized symmetries, starting September 2027. Requires a PhD in theoretical physics; no citizenship limits stated.",
  "f": "Kavli Institute for Theoretical Sciences (KITS), University of Chinese Academy of Sciences, Beijing",
  "fields": [
@@ -20,7 +20,7 @@
  "nom": false,
  "pt": "group",
  "region": "International",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:33262",
  "stages": [
   "pd"
