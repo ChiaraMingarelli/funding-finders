@@ -60,9 +60,9 @@
   "a": "EUR 4,229-4,649/month",
   "added": "2026-11-11",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Deadline Dec 31, 2026; rolling screening",
+  "checked": "2027-01-01",
+  "d": "2027-03-31",
+  "dt": "Deadline Mar 31, 2027; screening is rolling, and the post is filled once a suitable candidate is found",
   "e": "Two-year postdoc on superconducting qubit/resonator circuits: axion detection with qubits, microwave/optical control, and continuous-variable processing with parametric amplifiers. PhD in physics, EE or CS (or nearly done); people from other quantum platforms may be considered.",
   "f": "Aalto University, Department of Applied Physics",
   "fields": [
@@ -88,9 +88,9 @@
   "a": "not listed",
   "added": "2026-09-30",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31; accepted until filled; apply via group website",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; apply via the group website",
   "e": "Theory of quantum matter in nanoscale systems: quantum wires, 2D van der Waals structures, topological insulators/superconductors, correlated, non-Hermitian and disordered systems. Flexible start, earlier preferred.",
   "f": "Academia Sinica, Institute of Physics, Quantum Matter Theory Group (Chen-Hsuan Hsu)",
   "fields": [
@@ -100,7 +100,7 @@
   "n": "Academia Sinica: Postdoctoral Researcher, Quantum Matter Theory",
   "nom": false,
   "pt": "group",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:31469",
   "stages": [
    "pd"
@@ -498,6 +498,62 @@
   "us": true
  },
  {
+  "a": "NWO-I scale 10, from EUR 4,552 gross/month; 3 years",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "No deadline stated; listed as open",
+  "e": "A 3-year postdoc using electron-photon correlations in cathodoluminescence for nanoscale optical metrology, including multi-beam SEM work on compound semiconductors, within the NXTGEN Hightech programme with TU Delft and industry partners. Open to PhD holders; no citizenship restriction is stated.",
+  "f": "AMOLF (NWO-I), Photonic Materials group",
+  "fields": [
+   "phot",
+   "qp",
+   "inst"
+  ],
+  "id": "amolf-cl-electron-photon-correlations-postdoc",
+  "n": "AMOLF: Postdoc, Probing electron-photon correlations using cathodoluminescence spectroscopy",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "rolling",
+  "src": "other:amolf-1353568-cl-correlations",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.amolf.nl/vacancy/1353568/",
+  "unv": "Posting date and deadline not stated on the page.",
+  "us": false
+ },
+ {
+  "a": "NWO-I scale 10, from EUR 4,552 gross/month; 2 years",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": "2027-01-31",
+  "dt": "Apply by Jan 31, 2027",
+  "e": "An experimental and theoretical postdoc in Amsterdam developing reconfigurable, nonlinear and non-local metasurfaces for optical wave-based computing, with the Koenderink and Rodriguez groups (NL-ECO consortium). Requires a PhD in physics or engineering with experimental optics or photonics experience; no citizenship restriction is stated.",
+  "f": "AMOLF (NWO-I), Photonic Forces group (Ewold Verhagen)",
+  "fields": [
+   "phot",
+   "dev"
+  ],
+  "id": "amolf-verhagen-metasurface-wave-computing-postdoc",
+  "n": "AMOLF: Postdoc, Wave-based computing with programmable optical metasurfaces",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:amolf-1372626-metasurfaces",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.amolf.nl/vacancy/1372626/",
+  "us": false
+ },
+ {
   "a": "$72,879-$121,465 expected hiring range",
   "added": "2026-11-21",
   "c": "Group postdoc",
@@ -524,6 +580,60 @@
   ],
   "u": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Autonomous-Discovery-Boron-Doped-Diamond_423704",
   "unv": "Posted Nov 16, 2026 per Workday; the ad (read Dec 28, 2026) states no deadline and still accepts applications. No INSPIRE cross-listing found.",
+  "us": false
+ },
+ {
+  "a": "$75,100–$125,100",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; posted Dec 23, 2026",
+  "e": "A postdoc building a closed-loop platform that combines sputter beam epitaxy, in situ diagnostics and synchrotron X-ray diffraction with physics-informed machine learning to grow metastable epitaxial phases for microelectronics and quantum technologies. For PhDs within 0–5 years with thin-film epitaxy experience; no citizenship limit is stated, and DOE disclosure and access-authorization rules apply.",
+  "f": "Argonne National Laboratory, Center for Nanoscale Materials",
+  "fields": [
+   "mat",
+   "cmx"
+  ],
+  "id": "anl-ai-autonomous-thin-film-synthesis-postdoc",
+  "n": "Argonne National Laboratory: Postdoctoral Appointee, AI-Driven Autonomous Thin-Film Synthesis with In Situ Synchrotron X-rays (CNM)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:anl-423926-autonomous-thin-film",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---AI-Driven-Autonomous-Thin-Film-Synthesis-with-In-Situ-Synchrotron-X-rays--NST-_423926-1",
+  "us": false
+ },
+ {
+  "a": "$72,879–$121,465",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; posted Dec 1, 2026",
+  "e": "A DOE-funded postdoc studying optical and field-driven dynamics of polar and magnetic textures in ferroelectric and magnetic oxide heterostructures, using APS synchrotron and XFEL experiments. For PhDs within 0–5 years in physics, materials science or electrical engineering; no citizenship limit is stated, but DOE foreign-activity disclosure and an access authorization may be required.",
+  "f": "Argonne National Laboratory, X-ray Science Division (APS)",
+  "fields": [
+   "cmx",
+   "mat"
+  ],
+  "id": "anl-ultrafast-xray-complex-materials-postdoc",
+  "n": "Argonne National Laboratory: Postdoctoral Appointee, Ultrafast X-ray Scattering/Spectroscopy from Complex Materials",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:anl-423761-ultrafast-xray-complex",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Ultrafast-X-ray-Scattering-Spectroscopy-from-Complex-Materials_423761",
   "us": false
  },
  {
@@ -816,34 +926,6 @@
   "us": false
  },
  {
-  "a": "Not stated",
-  "added": "2026-10-16",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Apply by Dec 31, 2026 to guarantee full consideration",
-  "e": "Postdoc in the Materials Science Division Condensed Matter Theory group on an LDRD project simulating quantum materials on quantum computers (Agarwal, Martin, Clerk, Knight). Applicants need a PhD; no citizenship restriction is stated in the posting.",
-  "f": "Argonne National Laboratory",
-  "fields": [
-   "cmt",
-   "qp"
-  ],
-  "id": "argonne-cmt-quantum-materials-quantum-computers-postdoc",
-  "n": "Argonne National Laboratory: Postdoctoral Researcher, Condensed Matter Theory (quantum materials simulation on quantum computers)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33102",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33102",
-  "unv": "Salary, start date and any citizenship requirements not stated on AJO.",
-  "us": false
- },
- {
   "a": "$75,100–$125,100/yr (expected hiring range)",
   "added": "2026-10-09",
   "c": "Group postdoc",
@@ -958,32 +1040,6 @@
   ],
   "u": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Characterizing-high-pressure-melts-using-coherence-and-nano-beams-at-HPCAT_422749",
   "unv": "Read on Dec 28, 2026 through the Argonne careers site's job data; still listed and accepting applications. No closing date stated.",
-  "us": false
- },
- {
-  "a": "not listed",
-  "added": "2026-09-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page)",
-  "e": "Topological and strongly correlated electrons, quantum dynamics and information (incl. quantum simulators/computers) and machine learning such as neural quantum states. Cover letter, CV, research statement, 3 letters.",
-  "f": "Argonne National Laboratory, Materials Science Division, Condensed Matter Theory Group (Ivar Martin, group leader; Mike Norman, Hyowon Park, Kartiek Agarwal)",
-  "fields": [
-   "cmt",
-   "qp",
-   "ds"
-  ],
-  "id": "argonne-postdoc-condensed-matter-theory",
-  "n": "Argonne: Postdoc, Condensed Matter Theory",
-  "nom": false,
-  "pt": "group",
-  "s": "open",
-  "src": "ajo:32801",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32801",
   "us": false
  },
  {
@@ -1220,9 +1276,9 @@
   "a": "not listed",
   "added": "2026-09-30",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page); applications considered until the position is filled; start 2027 (negotiable)",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; apply by email to Mikhail Zubkov",
   "e": "Topological phenomena at the interface of relativistic QFT and condensed matter. PhD in theoretical physics with hep-th and/or cond-mat theory experience; 3 letters.",
   "f": "Ariel University, Physics Department (Mikhail Zubkov)",
   "fields": [
@@ -1233,7 +1289,7 @@
   "n": "Ariel University: Postdoc in Quantum Field Theory",
   "nom": false,
   "pt": "group",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32601",
   "stages": [
    "pd"
@@ -1799,6 +1855,33 @@
   "us": false
  },
  {
+  "a": "$71,900–$82,400",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; posted Dec 11, 2026",
+  "e": "A 2-year postdoc developing an AI-controlled autonomous platform for assembling 2D-material heterostructures with the Quantum Material Press (QPress) facility. For PhDs from the past five years in materials science, engineering, computer science or a related field; no citizenship restriction is stated.",
+  "f": "Brookhaven National Laboratory, Center for Functional Nanomaterials",
+  "fields": [
+   "mat",
+   "cmx"
+  ],
+  "id": "bnl-ai-automation-2d-materials-postdoc",
+  "n": "Brookhaven National Laboratory: Postdoctoral Research Associate, AI-Driven Automation for 2D Materials (CFN QPress)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:bnl-jr102847-2d-automation",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://bnl.wd1.myworkdayjobs.com/Externa/job/Upton-NY/Postdoctoral-Research-Associate---AI-Driven-Automation-for-2D-Materials_JR102847",
+  "us": false
+ },
+ {
   "a": "3 years, starting salary $108,000, plus modest independent funds. Must submit an LDRD proposal within 30 days of starting.",
   "added": "2026-09-28",
   "c": "Fellowship",
@@ -2343,6 +2426,35 @@
   "us": true
  },
  {
+  "a": "Salary range from £34,610 to £46,049 (grade not confirmed)",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": "2027-01-04",
+  "dt": "Closing date Jan 4, 2027; references needed by Jan 8, 2027",
+  "e": "A 2-year theory postdoc starting in autumn 2027, funded by the EPSRC programme grant Quantum Advantage in Quantitative Quantum Simulation; topics include quantum gases, topological order under decoherence and collective light-matter coupling in emitter arrays. Requires a PhD (or near completion) in quantum many-body theory; the appointee must be eligible to work in the UK.",
+  "f": "University of Cambridge, Cavendish Laboratory (Nigel Cooper)",
+  "fields": [
+   "cmt",
+   "amo",
+   "qp"
+  ],
+  "id": "cambridge-cooper-cmt-quantum-simulation-ra-ka51845",
+  "n": "University of Cambridge: Research Associate in Theoretical Condensed Matter Physics (Cooper group, QQQS)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:cam-ka51845-cooper-cmt",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://www.cam.ac.uk/jobs/research-associate-in-theoretical-condensed-matter-physics-fixed-term-ka51845",
+  "unv": "The posting lists several salary figures; the exact grade was not confirmed.",
+  "us": false
+ },
+ {
   "a": "$70,000/yr for 24 months",
   "added": "2026-09-29",
   "c": "Fellowship",
@@ -2396,47 +2508,12 @@
   "us": false
  },
  {
-  "a": "CNY 250,000 + X (negotiable) before tax; 1+1 years",
-  "added": "2026-09-30",
-  "asub": [
-   "cos"
-  ],
-  "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Applications received by Dec 31, 2026 are fully considered (no time given)",
-  "e": "Particle, nuclear, astroparticle and cosmology theory/experiment, quantum computing and AI for theoretical physics. PhD required; applicants must be under 35.",
-  "f": "China Center of Advanced Science and Technology (with IHEP, Chinese Academy of Sciences), Beijing",
-  "fields": [
-   "ppt",
-   "ppx",
-   "nut",
-   "nux",
-   "astro",
-   "qp",
-   "ds"
-  ],
-  "id": "ccast-ihep-postdoctoral-fellow-positions",
-  "n": "CCAST/IHEP: Postdoctoral Fellow Positions",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:32628",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32628",
-  "us": false
- },
- {
   "a": "not listed; 2 years",
   "added": "2026-10-27",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Quantiki lists Dec 31, 2026; the ad says open until filled; start by Apr 1, 2027",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled; start no later than Apr 1, 2027",
   "e": "Two-year postdoc on theory and numerical modeling of electron and hole spin qubits in Si/Ge heterostructures within the EU SPINS pilot-line project. Requires a PhD in quantum, condensed-matter or solid-state physics.",
   "f": "CEA Grenoble, IRIG, L_Sim group (Yann-Michel Niquet); EU SPINS project",
   "fields": [
@@ -2450,40 +2527,13 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "other:quantiki-cea-grenoble-spin-qubits",
   "stages": [
    "pd"
   ],
   "u": "https://quantiki.org/position/postdoctoral-position-modeling-sisige-and-gegesi-spin-qubits-cea-grenoble-france-1",
   "unv": "Salary not stated; did not open the announcement PDF; nationality or security checks not confirmed. Apply by email to the PI.",
-  "us": false
- },
- {
-  "a": "Postdoc funded by a WACQT grant; salary and term not stated",
-  "added": "2026-11-23",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Application deadline Dec 31, 2026",
-  "e": "Postdoc in quantum Shannon theory, entanglement and nonlocality, and operator-algebraic methods, including security proofs for continuous-variable and device-independent QKD. No citizenship limit stated.",
-  "f": "Chalmers University of Technology, Department of Mathematical Sciences (Mizanur Rahaman)",
-  "fields": [
-   "qp"
-  ],
-  "id": "chalmers-rahaman-quantum-info-theory-postdoc",
-  "n": "Chalmers University of Technology: Postdoc in quantum information theory (Rahaman, WACQT)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "other:quantiki-chalmers-rahaman-qit",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://quantiki.org/position/postdoctoral-position-quantum-information-theory-sweden",
-  "unv": "Chalmers' own vacancy page (job 15161) was not reached; details from the PI's Quantiki posting (moved to a new address by Nov 30, 2026). Salary and term not stated.",
   "us": false
  },
  {
@@ -2942,9 +2992,9 @@
   "a": "$55,000–$62,652 base",
   "added": "2026-11-01",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Review begins Nov 17, 2026; AJO lists Dec 31, 2026; open until filled",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Review began Nov 17, 2026 and continues until filled; apply via Interfolio",
   "e": "One-year renewable postdoc with Hari Padma doing time-resolved optical spectroscopy and x-ray scattering of quantum materials, starting by March 2027. Applicants need a doctorate in physics, materials science, chemistry or a related field with ultrafast/nonlinear optics experience and must be eligible to work in the US.",
   "f": "Case Western Reserve University, Department of Physics",
   "fields": [
@@ -2957,7 +3007,7 @@
   "nom": false,
   "pt": "group",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:31834",
   "stages": [
    "pd"
@@ -3551,9 +3601,9 @@
   "a": "Typical single-PI university grants; narratives 15–20 pp; no fixed cap",
   "added": "2026-09-28",
   "c": "Federal grant",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "FY2027 Open Call (DE-FOA-0003665, open to Sep 30, 2027) target dates: Theoretical CMP and QIS in Materials white papers encouraged by Nov 30, 2026; Ultrafast Molecular and Optical Sciences (AMO) white papers by Dec 31, 2026. Applications by Feb 1, 2027 (QIS in Materials: Jan 15, 2027) are considered for FY2027 funding. Applications are accepted all year.",
+  "checked": "2027-01-01",
+  "d": "2027-01-15",
+  "dt": "FY2027 Open Call (DE-FOA-0003665), open to Sep 30, 2027. Applications by Jan 15, 2027 (QIS in Materials) or Feb 1, 2027 (other programs) are considered for FY2027 funding. Applications are accepted all year.",
   "e": "US university faculty. Talking to the BES program manager and sending a pre-application first is strongly encouraged. BES AMOS is limited to ultrafast chemical sciences and excludes ultracold atoms. ECMP excludes cold atoms, conventional superconductivity and bulk semiconductors.",
   "f": "DOE Office of Science, Basic Energy Sciences",
   "fields": [
@@ -3651,9 +3701,9 @@
   "a": "not listed",
   "added": "2026-10-03",
   "c": "Federal grant",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "CTC white papers by Nov 30, 2026 (applications Feb 15, 2027). UMOS white papers by Dec 31, 2026 (applications Feb 1, 2027). mQIS and CPIMS have no target date.",
+  "checked": "2027-01-01",
+  "d": "2027-02-01",
+  "dt": "FY2027 Open Call: UMOS applications Feb 1, 2027; CTC applications Feb 15, 2027. mQIS and CPIMS have no target date.",
   "e": "Grants for ultrafast optical and x-ray science, molecular quantum information science, electronic-structure theory and interfacial chemistry, including light-matter coupling and topological-material surfaces. U.S. universities may apply under DE-FOA-0003665.",
   "f": "DOE Office of Science (BES)",
   "fields": [
@@ -3828,6 +3878,34 @@
    "pd"
   ],
   "u": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8663",
+  "us": false
+ },
+ {
+  "a": "Danish collective-agreement salary; 2-year appointment",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": "2027-01-24",
+  "dt": "Apply by Jan 24, 2027, 23:59 Danish time",
+  "e": "A 2-year postdoc, starting Mar 1, 2027, that uses a new variable-temperature scanning NV magnetometer to image buried currents and magnetization in energy and electronic materials and devices. Open to PhD holders with scanning-probe or magnetic-imaging experience; no citizenship restriction is stated.",
+  "f": "Technical University of Denmark (DTU Energy)",
+  "fields": [
+   "cmx",
+   "qp",
+   "mat"
+  ],
+  "id": "dtu-scanning-nv-magnetometry-postdoc",
+  "n": "DTU Energy: Postdoc in Nanoscale Quantum Imaging with Scanning NV Magnetometry",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "other:dtu-8888-scanning-nv",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8888",
   "us": false
  },
  {
@@ -4968,6 +5046,34 @@
   "us": true
  },
  {
+  "a": "$67,600–$80,000",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Rolling review until filled",
+  "e": "An experimental postdoc building new hardware for ultracold molecule assembly and studying coherence, entanglement and quantum many-body physics in chemical systems. Requires a PhD in physics, physical chemistry or a related field; applicants send a cover letter, CV and a 1–2 page research proposal. No citizenship restriction is stated.",
+  "f": "Harvard University, Department of Chemistry and Chemical Biology (Kang-Kuen Ni)",
+  "fields": [
+   "amo",
+   "qp"
+  ],
+  "id": "harvard-ni-lab-ultracold-molecules-postdoc",
+  "n": "Harvard University: Postdoctoral Fellow, Ni Lab (ultracold molecules)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:harvard-17134-ni-lab",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicpositions.harvard.edu/postings/17134",
+  "unv": "Posting date not shown.",
+  "us": false
+ },
+ {
   "a": "$67,600-$80,000",
   "added": "2026-10-07",
   "c": "Group postdoc",
@@ -5104,6 +5210,32 @@
   ],
   "u": "https://academicpositions.harvard.edu/postings/16891",
   "unv": "Harvard academic positions site returned HTTP 503 (Incapsula bot check) on Dec 28, 2026; values not rechecked.",
+  "us": false
+ },
+ {
+  "a": "$67,600–$74,000",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": "2027-01-08",
+  "dt": "Apply by Jan 8, 2027",
+  "e": "An NIH-funded postdoc using optical neural recording and behavior quantification in C. elegans mating to study how experience reshapes neural circuits; ideal start March 2027. Requires a PhD in neuroscience, biophysics, physics or a related field; no citizenship restriction is stated.",
+  "f": "Harvard University, Department of Physics (Aravinthan Samuel)",
+  "fields": [
+   "bio"
+  ],
+  "id": "harvard-samuel-lab-neural-biophysics-postdoc",
+  "n": "Harvard University: Postdoctoral Fellow in Neurobiology and Biophysics of Behavior (Samuel Lab, Physics)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "open",
+  "src": "other:harvard-17201-samuel-lab",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicpositions.harvard.edu/postings/17201",
   "us": false
  },
  {
@@ -5553,9 +5685,9 @@
   "a": "1 year, renewable for a 2nd",
   "added": "2026-10-03",
   "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Apply by Dec 31, 2026 for the 2027–2028 fellowship (AJO fellowship #33307)",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Last deadline Dec 31, 2026; the next cycle is not posted yet",
   "e": "Postdoctoral fellowship at IBM Research in algorithm theory, with emphasis on quantum algorithms, mathematics of AI, optimization and matrix/tensor algebra. No citizenship restriction stated.",
   "f": "IBM Research",
   "fields": [
@@ -5566,7 +5698,7 @@
   "n": "IBM Herman Goldstine Memorial Postdoctoral Fellowship (incl. quantum algorithms)",
   "nom": false,
   "pt": "prize",
-  "s": "open",
+  "s": "watch",
   "src": "other:ibm-goldstine",
   "stages": [
    "pd"
@@ -6333,9 +6465,9 @@
   "a": "Salary 'comparable to other prestigious institutions' (not stated); annual contract, up to 3 years",
   "added": "2026-11-11",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Apply by 31 Dec 2026 for full consideration; open until filled",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled (Dec 31, 2026 was the full-consideration date)",
   "e": "Several experimental postdocs at QUP Tsukuba on quantum-sensor searches (light dark matter, axions, NV centers, superconducting qubits, TES, SRF cavities for high-frequency GW, antimatter gravity, detectors). Open worldwide; exceptional candidates may be appointed Assistant Professor.",
   "f": "KEK International Center for Quantum-field Measurement Systems (QUP, WPI)",
   "fields": [
@@ -6351,7 +6483,7 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:33354",
   "stages": [
    "pd"
@@ -6408,6 +6540,33 @@
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/31641",
+  "us": false
+ },
+ {
+  "a": "USD 48,000/yr tax-free plus USD 12,000 housing allowance",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": "2027-08-31",
+  "dt": "Listed until Aug 31, 2027; screening starts immediately",
+  "e": "Several postdoc positions in Dhahran, Saudi Arabia, in post-quantum cryptography, homomorphic encryption and quantum computing (quantum software, variational algorithms, quantum error correction). Open to candidates with a PhD from the past 5 years or expected within a year; 24 months, extendable to 48.",
+  "f": "King Fahd University of Petroleum and Minerals, Intelligent Secure Systems Center",
+  "fields": [
+   "qp"
+  ],
+  "id": "kfupm-spq-security-privacy-quantum-postdocs",
+  "n": "KFUPM: Postdoctoral Fellows in Security, Privacy and Quantum (SPQ group)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "s": "open",
+  "src": "ajo:33754",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://academicjobsonline.org/ajo/jobs/33754",
+  "unv": "Mainly a computer-science and security group.",
   "us": false
  },
  {
@@ -7506,33 +7665,6 @@
   ],
   "u": "https://inspirehep.net/jobs/3194860",
   "unv": "The INSPIRE listing is closed (deadline field Oct 11, 2026); the ad says review continues until the position is filled.",
-  "us": false
- },
- {
-  "a": "Initially two years, possible extension; salary not listed",
-  "added": "2026-10-02",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "INSPIRE deadline Dec 31, 2026",
-  "e": "Postdoctoral research associate developing discharge-capillary plasma sources for laser wakefield acceleration, with experiments at CLARA/FEBE, EPAC and ELI. No citizenship limit stated.",
-  "f": "University of Manchester / Cockcroft Institute",
-  "fields": [
-   "inst"
-  ],
-  "id": "manchester-plasma-acceleration-postdoc",
-  "n": "University of Manchester / Cockcroft Institute: Postdoc in Plasma Acceleration",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "inspire:3206656",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3206656",
-  "unv": "No official university job-portal link given; deadline taken from INSPIRE record",
   "us": false
  },
  {
@@ -11440,33 +11572,6 @@
   "us": false
  },
  {
-  "a": "JPY 4.5M-5.9M/yr plus relocation and housing allowances; 2-year fixed term, renewable",
-  "added": "2026-10-17",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "AJO deadline Dec 31, 2026; start Fall 2027",
-  "e": "Two-year postdoc in a theory group working on dynamics and transport in magnetic and spin systems, including light-matter interactions, open quantum systems and quantum sensing. Open to PhDs in theoretical condensed matter or related fields; no citizenship limits stated.",
-  "f": "Okinawa Institute of Science and Technology (OIST)",
-  "fields": [
-   "cmt",
-   "qp"
-  ],
-  "id": "oist-cdqt-postdoc-cmt-2027",
-  "n": "OIST: Postdoctoral Scholar in Theoretical Condensed Matter Physics (Collective Dynamics and Quantum Transport Unit)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "s": "open",
-  "src": "ajo:33032",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33032",
-  "us": false
- },
- {
   "a": "¥4.6–5.9 million/yr (Postdoctoral Researcher)",
   "added": "2026-10-14",
   "c": "Group postdoc",
@@ -11935,6 +12040,34 @@
   "us": false
  },
  {
+  "a": "",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open at least 5 days, then until filled",
+  "e": "A theory postdoc using first-principles calculations, model Hamiltonians and response functions to study chiral quantum interactions and phonon-mediated quasiparticle effects in quantum materials. For PhDs from the last five years in computational or theoretical physics, materials science or chemistry with DFT experience; no citizenship restriction is stated.",
+  "f": "Oak Ridge National Laboratory, Materials Science and Technology Division",
+  "fields": [
+   "cmt",
+   "mat"
+  ],
+  "id": "ornl-materials-theory-chiral-quantum-postdoc",
+  "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Materials Theory (chiral quantum interactions)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:ornl-17623-materials-theory",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Materials-Theory-TN-37830/1459878100/",
+  "unv": "Salary and posting date not stated.",
+  "us": false
+ },
+ {
   "a": "Neutron beamtime at the Spallation Neutron Source and High Flux Isotope Reactor",
   "added": "2026-10-12",
   "c": "Instrumentation",
@@ -11962,6 +12095,34 @@
   ],
   "u": "https://neutrons-user-facilities.ornl.gov/proposal-calls/",
   "unv": "Which SNS and HFIR instruments are offered in 2027-B, the cost policy and eligibility of non-US users not confirmed. On Dec 28, 2026 the proposal-calls page returned HTTP 403 to automated access, so it was not reread."
+ },
+ {
+  "a": "",
+  "added": "2027-01-01",
+  "c": "Group postdoc",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open at least 5 days, then until filled",
+  "e": "A postdoc developing GPU-scalable real-space many-body electronic-structure methods, especially the random-phase approximation, for materials and condensed-matter applications on ORNL supercomputers. For applicants with electronic-structure theory and HPC experience; no citizenship restriction is stated.",
+  "f": "Oak Ridge National Laboratory, National Center for Computational Sciences",
+  "fields": [
+   "cmt",
+   "mat"
+  ],
+  "id": "ornl-real-space-rpa-electronic-structure-postdoc",
+  "n": "Oak Ridge National Laboratory: Postdoctoral Research Associate, Large-Scale First-Principles Method Development and Simulations (NCCS)",
+  "nfit": "Low",
+  "nom": false,
+  "pt": "group",
+  "region": "US",
+  "s": "rolling",
+  "src": "other:ornl-17336-first-principles-rpa",
+  "stages": [
+   "pd"
+  ],
+  "u": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-Large-Scale-First-Principles-Method-Development-and-Simulations-TN-37830/1444983200/",
+  "unv": "Salary, posting date and PhD-recency limit not confirmed.",
+  "us": false
  },
  {
   "a": "$750-$950/week by academic level plus $250/week housing allowance",
@@ -12277,9 +12438,9 @@
   "a": "not listed",
   "added": "2026-10-03",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Review began immediately and continues until filled; listing deadline Dec 31, 2026",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Review began immediately and continues until the position is filled",
   "e": "QuantERA ENTUNE project building vacuum-gap Josephson junctions that couple nanomechanical motion to superconducting phase, aiming at mechanical cat states. Based in Pohang, South Korea.",
   "f": "POSTECH, Department of Physics, Hybrid Quantum Devices Lab (Junho Suh)",
   "fields": [
@@ -12683,9 +12844,9 @@
   "a": "Up to $50,000 for 3 to 6 months; indirect costs up to 10% of the budget",
   "added": "2026-12-10",
   "c": "Foundation",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Proposals (5 pages max) due Dec 31, 2026; decisions by mid-March 2027; projects run Apr to Sep 2027. A larger Impact Fund track (up to $200k for 9 to 12 months) is planned to open in 2027.",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Last deadline Dec 31, 2026; the next cycle is not posted yet",
   "e": "Funds short projects that make AI-assisted research software trustworthy, such as verification tools, maintenance agents, case-study collections, frameworks and training, each leaving an openly licensed output others can reuse. Individuals, informal teams, institutions and non-profits anywhere may apply (not companies), and no institutional affiliation is needed.",
   "f": "Catalyst Fund (supported by Schmidt Sciences)",
   "fields": [
@@ -12698,7 +12859,7 @@
   "nom": false,
   "pt": "other",
   "region": "International",
-  "s": "open",
+  "s": "watch",
   "src": "other:research-software-catalyst-fund",
   "stages": [
    "tt",
@@ -12961,9 +13122,9 @@
   "a": "Competitive salary, moving expenses and travel allowance; 2 years, possible 3rd",
   "added": "2026-10-07",
   "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Complete applications (Job ID 699061 plus 3 letters to herrerafellow@sandia.gov) received through Dec 31, 2026 get full consideration",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Last deadline Dec 31, 2026; the next cycle is not posted yet",
   "e": "Two-year postdoctoral fellowship (possible third year) for self-directed QIS research (quantum devices, qubit control, error mitigation, algorithms) with Sandia mentors in Albuquerque or Livermore. Requires ability to obtain a DOE security clearance, which requires US citizenship.",
   "f": "Sandia National Laboratories",
   "fields": [
@@ -12977,7 +13138,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "watch",
   "src": "other:sandia-herrera-qis",
   "stages": [
    "pd"
@@ -13321,62 +13482,12 @@
   "us": false
  },
  {
-  "a": "at least RMB 300,000/yr; 2 years + 1",
-  "added": "2026-09-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Sep 30, 2026 for full consideration; final 2026/12/31",
-  "e": "Non-Fermi liquids, spin liquids, unconventional superconductivity, quantum criticality and quantum computation, with QMC/DMRG/ML methods.",
-  "f": "Shanghai Jiao Tong University, School of Physics and Astronomy (Xiao Yan Xu)",
-  "fields": [
-   "cmt",
-   "qp",
-   "ds"
-  ],
-  "id": "shanghai-jiao-tong-postdoc-in-condensed-matter-theory-xu",
-  "n": "Shanghai Jiao Tong: Postdoc in Condensed Matter Theory (Xu group)",
-  "nom": false,
-  "pt": "group",
-  "s": "open",
-  "src": "ajo:30121",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/30121",
-  "us": false
- },
- {
-  "a": "at least RMB 300,000/yr; 2 years + 1",
-  "added": "2026-09-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page)",
-  "e": "Unconventional/topological superconductivity, correlated 2D quantum materials, Majorana physics and quantum geometry. PhD in physics or related.",
-  "f": "Shanghai Jiao Tong University, Institute of Condensed Matter Physics (Ying-Ming Xie)",
-  "fields": [
-   "cmt"
-  ],
-  "id": "shanghai-jiao-tong-postdocs-in-theoretical-quantum-matte",
-  "n": "Shanghai Jiao Tong: Postdocs in Theoretical Quantum Matter (Xie group)",
-  "nom": false,
-  "pt": "group",
-  "s": "open",
-  "src": "ajo:32306",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/32306",
-  "us": false
- },
- {
   "a": "Two years, extendable; start spring 2027",
   "added": "2026-11-12",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Apply before Dec 31, 2026 for full consideration; applications considered until the role is filled (AJO lists Jan 31, 2027)",
+  "checked": "2027-01-01",
+  "d": "2027-01-31",
+  "dt": "Jan 31, 2027 (AJO); apply by email to the hosts, considered until filled",
   "e": "Postdoc on constructing universal logical gate sets and hardware/algorithm co-design for fault-tolerant quantum computing, co-hosted by the Grans-Samuelsson and Kourtis groups.",
   "f": "Université de Sherbrooke, Institut quantique (Linnea Grans-Samuelsson, Stefanos Kourtis)",
   "fields": [
@@ -14263,33 +14374,6 @@
    "pd"
   ],
   "u": "https://www.sujobopps.com/postings/115247",
-  "us": false
- },
- {
-  "a": "Up to 3 years, start Fall 2027; salary not stated",
-  "added": "2026-10-23",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Deadline Dec 31, 2026; Zoom interviews Jan 2027",
-  "e": "Postdoc in Jason Pollack's group on theoretical quantum information (error correction, unitary synthesis, magic/entropy, thermalization in quantum computation). PhD in CS, physics, math, EE or related; no citizenship restriction stated.",
-  "f": "Syracuse University, Institute for Quantum and Information Sciences",
-  "fields": [
-   "qp"
-  ],
-  "id": "syracuse-postdoc-theoretical-quantum-information",
-  "n": "Syracuse University: Postdoctoral Researcher, Theoretical Quantum Information and its Applications (Pollack group)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33207",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33207",
-  "unv": "Salary not stated",
   "us": false
  },
  {
@@ -15762,9 +15846,9 @@
   "a": "3 years",
   "added": "2026-09-30",
   "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page); evaluated until filled",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Evaluated until filled (AJO listing itself now shows closed)",
   "e": "Spin-based quantum computing/simulation, complex and topological quantum systems and quantum materials. Recent PhD in theoretical physics or related.",
   "f": "University of Basel, NCCR SPIN, Department of Physics (Jelena Klinovaja, Daniel Loss)",
   "fields": [
@@ -15775,7 +15859,7 @@
   "n": "University of Basel: NCCR SPIN Postdoctoral Fellowship",
   "nom": false,
   "pt": "prize",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:27103",
   "stages": [
    "pd"
@@ -16111,9 +16195,9 @@
    "cos"
   ],
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page); open until filled",
+  "checked": "2027-01-01",
+  "d": null,
+  "dt": "Open until filled (not via AJO; contact Yu Shi)",
   "e": "CM theory and stat phys, quantum computing/foundations, cosmology, entanglement in HEP and lattice gauge simulation. Apply by email.",
   "f": "USTC Shanghai Institute of Advanced Study (Yu Shi)",
   "fields": [
@@ -16128,63 +16212,12 @@
   "nom": false,
   "pt": "group",
   "region": "International",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:29470",
   "stages": [
    "pd"
   ],
   "u": "https://academicjobsonline.org/ajo/jobs/29470",
-  "us": false
- },
- {
-  "a": "not listed",
-  "added": "2026-09-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "2026/12/31 23:59:59 (time zone not stated on page)",
-  "e": "Quantum simulation of gauge theories, quantum observables at colliders, topological states and quantum computing/information.",
-  "f": "USTC Shanghai Institute of Advanced Study, Wilczek Quantum Center (Yu Shi)",
-  "fields": [
-   "qp",
-   "ppt",
-   "cmt"
-  ],
-  "id": "ustc-shanghai-ias-postdoc-wilczek-quantum-center",
-  "n": "USTC Shanghai IAS: Postdoc, Wilczek Quantum Center",
-  "nom": false,
-  "pt": "group",
-  "s": "open",
-  "src": "ajo:31896",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/31896",
-  "us": false
- },
- {
-  "a": "not listed; 2 years",
-  "added": "2026-09-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2026-12-31",
-  "dt": "Dec 31, 2026",
-  "e": "Quantum simulation, topological states and quantum information. Requires a PhD in theoretical physics.",
-  "f": "SIAS, University of Science and Technology of China; PI Yu Shi",
-  "fields": [
-   "qp",
-   "cmt"
-  ],
-  "id": "ustc-sias-theoretical-physics-postdoc",
-  "n": "USTC SIAS: Theoretical physics postdoc",
-  "nom": false,
-  "pt": "group",
-  "s": "open",
-  "src": "inspire:3137865",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://inspirehep.net/jobs/3137865",
   "us": false
  },
  {
