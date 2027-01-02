@@ -6,9 +6,9 @@
   "ap"
  ],
  "c": "Group postdoc",
- "checked": "2026-12-28",
- "d": "2027-01-01",
- "dt": "Applications received before Jan 1, 2027 get full consideration; review continues until the position is filled",
+ "checked": "2027-01-02",
+ "d": null,
+ "dt": "Applications received before Jan 1, 2027 got full consideration; review continues until the position is filled (apply via Wake Forest Workday)",
  "e": "QMC, ED, tensor networks, conformal bootstrap and ML/quantum simulation of strongly correlated systems. No visa sponsorship; start Fall 2027.",
  "f": "Wake Forest University, Department of Physics (Emilie Huffman)",
  "fields": [
@@ -19,7 +19,7 @@
  "n": "Wake Forest: Postdoc in Theoretical Many-Body Physics (Huffman group)",
  "nom": false,
  "pt": "group",
- "s": "open",
+ "s": "rolling",
  "src": "ajo:32711",
  "stages": [
   "pd"

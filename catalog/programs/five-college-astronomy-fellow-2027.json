@@ -9,9 +9,9 @@
   "ast"
  ],
  "c": "Fellowship",
- "checked": "2026-12-28",
- "d": "2027-01-01",
- "dt": "Review of applications begins Jan 1, 2027 and continues until the position is filled",
+ "checked": "2027-01-02",
+ "d": null,
+ "dt": "Review of applications began Jan 1, 2027 and continues until the position is filled",
  "e": "Fellowship in the Five College Astronomy Department pairing observational research (possibly with the Large Millimeter Telescope) with undergraduate mentoring. PhD (or anticipated) in astronomy, planetary science, physics or related field; no citizenship limits stated.",
  "f": "Mount Holyoke College / Five College Astronomy Department",
  "fields": [
@@ -23,7 +23,7 @@
  "nom": false,
  "pt": "prize",
  "region": "US",
- "s": "open",
+ "s": "rolling",
  "src": "aas:9aa8239b",
  "stages": [
   "pd"

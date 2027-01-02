@@ -1,0 +1,32 @@
+{
+ "a": "One research contract (Italian Law 240/2010, art. 22); salary and duration not confirmed",
+ "added": "2027-01-02",
+ "aud": [
+  "yale",
+  "ng"
+ ],
+ "c": "Group postdoc",
+ "checked": "2027-01-02",
+ "d": "2027-01-29",
+ "dt": "Apply by Jan 29, 2027, 13:00 Italian time, through the PICA/Cineca portal",
+ "e": "A postdoctoral research contract to develop and test machine-learning models that detect anomalies in CAEN multichannel power supplies, working with CAEN and Mediaus on the PRIME-PS project. The INSPIRE listing states no citizenship limit.",
+ "f": "University of Pisa, Department of Physics (with INFN Pisa, CAEN and Mediaus)",
+ "fields": [
+  "inst",
+  "ds"
+ ],
+ "id": "pisa-prime-ps-ml-anomaly-detection-postdoc",
+ "n": "University of Pisa: Research contract in machine learning for anomaly detection in multichannel power supplies (PRIME-PS)",
+ "nfit": "Low",
+ "nom": false,
+ "pt": "group",
+ "region": "International",
+ "s": "open",
+ "src": "inspire:3249633",
+ "stages": [
+  "pd"
+ ],
+ "u": "https://bandi.unipi.it/public/Bandi/Detail/7cff39df-51c0-4838-be22-b8a77a1c1d87",
+ "unv": "Salary, duration and exact eligibility rules are in the call PDF, which was not read; contact Giulia Casarosa (INFN Pisa).",
+ "us": false
+}
