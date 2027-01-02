@@ -1637,33 +1637,6 @@
   "us": false
  },
  {
-  "a": "$3,000 award plus travel expenses",
-  "added": "2026-10-10",
-  "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "All materials, including 3 letters of support, due Jan 1, 2027",
-  "e": "Annual prize lectureship for a junior scholar in any field of physics: one week in residence at Case Western in spring 2027, giving two technical lectures and a colloquium. Nominees need a PhD awarded between Aug 31, 2018 and Aug 31, 2026 and may not hold a tenured or tenure-track position as of Jan 1, 2027; no citizenship restriction stated.",
-  "f": "Case Western Reserve University, Department of Physics",
-  "fields": [
-   "all"
-  ],
-  "id": "case-western-michelson-prize-lectureship-2027",
-  "n": "Case Western Reserve University: Michelson Postdoctoral Prize Lectureship (2027)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "other",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33023",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33023",
-  "unv": "A one-week residency award, not a postdoc appointment.",
-  "us": false
- },
- {
   "a": "About EUR 42,695 gross/yr; 48 months; 4 fellowships",
   "added": "2026-10-02",
   "asub": [
@@ -3452,9 +3425,9 @@
    "exo"
   ],
   "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "Review of applications begins Jan 1, 2027 and continues until the position is filled",
+  "checked": "2027-01-02",
+  "d": null,
+  "dt": "Review of applications began Jan 1, 2027 and continues until the position is filled",
   "e": "Fellowship in the Five College Astronomy Department pairing observational research (possibly with the Large Millimeter Telescope) with undergraduate mentoring. PhD (or anticipated) in astronomy, planetary science, physics or related field; no citizenship limits stated.",
   "f": "Mount Holyoke College / Five College Astronomy Department",
   "fields": [
@@ -3466,7 +3439,7 @@
   "nom": false,
   "pt": "prize",
   "region": "US",
-  "s": "open",
+  "s": "rolling",
   "src": "aas:9aa8239b",
   "stages": [
    "pd"
@@ -10874,37 +10847,6 @@
   ],
   "u": "https://apply.interfolio.com/193062",
   "unv": "Last read on Dec 21, 2026 from the data the Interfolio page loads (posting end date Aug 31, 2027; applications accepted until all positions are filled). On Dec 28, 2026 the Interfolio page's data could not be loaded without a login and the AAS listing returned HTTP 403, so it was not re-read.",
-  "us": false
- },
- {
-  "a": "Postdoctoral Scholar starting fall 2027",
-  "added": "2026-12-03",
-  "asub": [
-   "cos"
-  ],
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "Full consideration by Jan 1, 2027; apply on both Workday and AJO",
-  "e": "Postdoc in Carlos Blanco's group on direct probes of physics beyond the Standard Model, including new dark-matter detection methods, sub-GeV dark matter and astrophysical searches. PhD in physics, astronomy or a related field required; no citizenship limit stated.",
-  "f": "Pennsylvania State University, Department of Physics",
-  "fields": [
-   "ppt",
-   "astro"
-  ],
-  "id": "psu-blanco-particle-astroparticle-theory-postdoc",
-  "n": "Penn State: Postdoc in Theoretical Particle and Astroparticle Physics (Blanco group)",
-  "nfit": "Medium",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33582",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33582",
-  "unv": "Salary not stated.",
   "us": false
  },
  {

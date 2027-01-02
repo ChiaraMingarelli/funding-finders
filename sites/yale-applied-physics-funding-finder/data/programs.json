@@ -2481,33 +2481,6 @@
   "us": false
  },
  {
-  "a": "$3,000 award plus travel expenses",
-  "added": "2026-10-10",
-  "c": "Fellowship",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "All materials, including 3 letters of support, due Jan 1, 2027",
-  "e": "Annual prize lectureship for a junior scholar in any field of physics: one week in residence at Case Western in spring 2027, giving two technical lectures and a colloquium. Nominees need a PhD awarded between Aug 31, 2018 and Aug 31, 2026 and may not hold a tenured or tenure-track position as of Jan 1, 2027; no citizenship restriction stated.",
-  "f": "Case Western Reserve University, Department of Physics",
-  "fields": [
-   "all"
-  ],
-  "id": "case-western-michelson-prize-lectureship-2027",
-  "n": "Case Western Reserve University: Michelson Postdoctoral Prize Lectureship (2027)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "other",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33023",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33023",
-  "unv": "A one-week residency award, not a postdoc appointment.",
-  "us": false
- },
- {
   "a": "not listed; 2 years",
   "added": "2026-10-27",
   "c": "Group postdoc",
@@ -13293,9 +13266,9 @@
   "a": "About $2,800 per month",
   "added": "2026-11-03",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "Jan 1, 2027 (per INSPIRE)",
+  "checked": "2027-01-02",
+  "d": "2027-02-01",
+  "dt": "Feb 1, 2027 (per INSPIRE; extended from Jan 1)",
   "e": "Postdoc (PhD positions also offered) in the mathematical foundations of quantum mechanics, hyper-entangled states, mathematical physics or high-energy QCD. Apply by email with CV and publication list; no citizenship limit is stated.",
   "f": "SCE Sami Shamoon College of Engineering, Physics Unit",
   "fields": [
@@ -14377,34 +14350,6 @@
   "us": false
  },
  {
-  "a": "Flexible start; salary not stated",
-  "added": "2026-10-29",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "AJO application deadline Jan 1, 2027; start Sep 2027 (flexible)",
-  "e": "Postdoc in the Simons Collaboration on the Physics of Learning and Neural Computation, applying field theory, random matrix theory and statistical mechanics to neural networks. Open to physicists with or without a machine-learning background; no citizenship limits stated.",
-  "f": "Syracuse University, Institute for Quantum and Information Sciences (Alexander Maloney)",
-  "fields": [
-   "ds",
-   "cmt"
-  ],
-  "id": "syracuse-simons-physics-of-learning-postdoc",
-  "n": "Syracuse University: Simons Postdoc in the Physics of Learning and Neural Computation (Maloney group)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33274",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33274",
-  "unv": "Salary and appointment length not stated. The ad no longer mentions the Dec 1, 2026 review start or open-until-filled wording.",
-  "us": false
- },
- {
   "a": "$62,400–$65,000; start Sep 2027; up to three offers",
   "added": "2026-10-29",
   "c": "Group postdoc",
@@ -15349,33 +15294,6 @@
   ],
   "u": "https://www.ucl.ac.uk/mathematical-physical-sciences/dpi-qis/opportunities",
   "unv": "UCL's opportunities page (read Dec 28, 2026) gives no job reference or citizenship terms; earlier details came from the Hyperspace@GU post of Dec 15, 2026.",
-  "us": false
- },
- {
-  "a": "About $75K, may be adjusted by experience; 2-3 years",
-  "added": "2026-10-30",
-  "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "Apply by Jan 1, 2027 (AJO); start Winter Quarter 2027",
-  "e": "Postdoc with Jason Cong and Yizhou Sun on AI methods for quantum error-correction decoding (including qLDPC codes), noise prediction and quantum algorithms on early fault-tolerant hardware. Open to AI researchers moving into quantum computing and to quantum researchers developing AI methods.",
-  "f": "University of California, Los Angeles, Computer Science Department",
-  "fields": [
-   "qp",
-   "ds"
-  ],
-  "id": "ucla-cs-ai-quantum-computing-postdoc",
-  "n": "UCLA Computer Science: Postdoctoral Scholar in AI and Quantum Computing (Cong and Sun)",
-  "nfit": "Low",
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "s": "open",
-  "src": "ajo:33275",
-  "stages": [
-   "pd"
-  ],
-  "u": "https://academicjobsonline.org/ajo/jobs/33275",
   "us": false
  },
  {
@@ -16602,9 +16520,9 @@
   "a": "2 years, possible 3rd",
   "added": "2026-09-30",
   "c": "Group postdoc",
-  "checked": "2026-12-28",
-  "d": "2027-01-01",
-  "dt": "Applications received before Jan 1, 2027 get full consideration; review continues until the position is filled",
+  "checked": "2027-01-02",
+  "d": null,
+  "dt": "Applications received before Jan 1, 2027 got full consideration; review continues until the position is filled (apply via Wake Forest Workday)",
   "e": "QMC, ED, tensor networks, conformal bootstrap and ML/quantum simulation of strongly correlated systems. No visa sponsorship; start Fall 2027.",
   "f": "Wake Forest University, Department of Physics (Emilie Huffman)",
   "fields": [
@@ -16615,7 +16533,7 @@
   "n": "Wake Forest: Postdoc in Theoretical Many-Body Physics (Huffman group)",
   "nom": false,
   "pt": "group",
-  "s": "open",
+  "s": "rolling",
   "src": "ajo:32711",
   "stages": [
    "pd"

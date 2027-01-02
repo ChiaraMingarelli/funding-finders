@@ -1720,29 +1720,6 @@
   "d": null
  },
  {
-  "id": "case-western-michelson-prize-lectureship-2027",
-  "n": "Case Western Reserve University: Michelson Postdoctoral Prize Lectureship (2027)",
-  "f": "Case Western Reserve University, Department of Physics",
-  "c": "Fellowship",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "All materials, including 3 letters of support, due Jan 1, 2027",
-  "a": "$3,000 award plus travel expenses",
-  "e": "Annual prize lectureship for a junior scholar in any field of physics: one week in residence at Case Western in spring 2027, giving two technical lectures and a colloquium. Nominees need a PhD awarded between Aug 31, 2018 and Aug 31, 2026 and may not hold a tenured or tenure-track position as of Jan 1, 2027; no citizenship restriction stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33023",
-  "unv": "A one-week residency award, not a postdoc appointment.",
-  "us": false,
-  "nom": false,
-  "pt": "other",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-10-10",
-  "stages": [
-   "pd"
-  ]
- },
- {
   "id": "ccnu-c3nt-postdocs-nuclear-theory-2027",
   "n": "Central China Normal University (C3NT/IOPP): Postdocs in nuclear theory (2027)",
   "f": "Central China Normal University",
@@ -3428,9 +3405,8 @@
   "n": "Five College Astronomy Department (Mount Holyoke): Five College Astronomy Fellow",
   "f": "Mount Holyoke College / Five College Astronomy Department",
   "c": "Fellowship",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "Review of applications begins Jan 1, 2027 and continues until the position is filled",
+  "s": "rolling",
+  "dt": "Review of applications began Jan 1, 2027 and continues until the position is filled",
   "a": "$65,000/yr; 3 years, non-extendable",
   "e": "Fellowship in the Five College Astronomy Department pairing observational research (possibly with the Large Millimeter Telescope) with undergraduate mentoring. PhD (or anticipated) in astronomy, planetary science, physics or related field; no citizenship limits stated.",
   "u": "https://mtholyoke.wd504.myworkdayjobs.com/External/job/Mount-Holyoke-College---Main-Campus/Five-College-Astronomy-Department-Fellow_R-0000003668",
@@ -3440,11 +3416,12 @@
   "pt": "prize",
   "region": "US",
   "nfit": "Medium",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "added": "2026-10-02",
   "stages": [
    "pd"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "fj-academia-sinica-iams-amo-faculty",
@@ -5704,8 +5681,7 @@
   "f": "University of Massachusetts Amherst",
   "c": "Faculty job",
   "s": "rolling",
-  "d": "2027-01-01",
-  "dt": "Review begins Jan 1, 2027 and may continue until a suitable pool is found",
+  "dt": "Review began Jan 1, 2027 and may continue until a suitable pool is found",
   "a": "About $79,350-$124,620",
   "e": "Tenure-track assistant professor in experimental quantum matter and many-body physics (correlated and quantum materials, magnetism, unconventional superconductivity, topological phenomena). Applicants need a PhD and postdoctoral experience; no citizenship limit is stated.",
   "u": "https://careers.umass.edu/jobs/assistant-professor-quantum-experimentalist-amherst-massachusetts-united-states",
@@ -5713,11 +5689,12 @@
   "nom": false,
   "region": "US",
   "nfit": "Low",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "added": "2026-10-31",
   "stages": [
    "fj"
-  ]
+  ],
+  "d": null
  },
  {
   "id": "fj-umd-jqi-fellow-2027",
@@ -6948,29 +6925,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "geneva-grassi-quantum-curves-black-holes-postdoc",
-  "n": "University of Geneva: Postdoc in Mathematical Physics and Theoretical High-Energy Physics (Grassi group)",
-  "f": "University of Geneva (SNSF Starting Grant)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "Preference to applications by Jan 1, 2027; later ones considered until filled",
-  "a": "2 years, possible third year; some teaching in the Section of Mathematics; start fall 2027",
-  "e": "Postdoc in Alba Grassi's group on the SNSF project 'Quantum Curves and Black Holes'. Applicants should have at most three years of postdoctoral experience at appointment.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33221",
-  "unv": "Salary not listed. Same post is AJO #33221.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-10-24",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "geneva-riva-hep-theory-postdoc-2027",
@@ -13167,6 +13121,29 @@
   ]
  },
  {
+  "id": "pisa-prime-ps-ml-anomaly-detection-postdoc",
+  "n": "University of Pisa: Research contract in machine learning for anomaly detection in multichannel power supplies (PRIME-PS)",
+  "f": "University of Pisa, Department of Physics (with INFN Pisa, CAEN and Mediaus)",
+  "c": "Group postdoc",
+  "s": "open",
+  "d": "2027-01-29",
+  "dt": "Apply by Jan 29, 2027, 13:00 Italian time, through the PICA/Cineca portal",
+  "a": "One research contract (Italian Law 240/2010, art. 22); salary and duration not confirmed",
+  "e": "A postdoctoral research contract to develop and test machine-learning models that detect anomalies in CAEN multichannel power supplies, working with CAEN and Mediaus on the PRIME-PS project. The INSPIRE listing states no citizenship limit.",
+  "u": "https://bandi.unipi.it/public/Bandi/Detail/7cff39df-51c0-4838-be22-b8a77a1c1d87",
+  "unv": "Salary, duration and exact eligibility rules are in the call PDF, which was not read; contact Giulia Casarosa (INFN Pisa).",
+  "us": false,
+  "nom": false,
+  "pt": "group",
+  "region": "International",
+  "nfit": "Low",
+  "checked": "2027-01-02",
+  "added": "2027-01-02",
+  "stages": [
+   "pd"
+  ]
+ },
+ {
   "id": "pitt-langley-postdoc-fellow-2027",
   "n": "University of Pittsburgh (PITT PACC): Samuel P. Langley Postdoctoral Fellow",
   "f": "University of Pittsburgh, PITT PACC, Department of Physics and Astronomy",
@@ -13280,29 +13257,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "psu-blanco-particle-astroparticle-theory-postdoc",
-  "n": "Penn State: Postdoc in Theoretical Particle and Astroparticle Physics (Blanco group)",
-  "f": "Pennsylvania State University, Department of Physics",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "Full consideration by Jan 1, 2027; apply on both Workday and AJO",
-  "a": "Postdoctoral Scholar starting fall 2027",
-  "e": "Postdoc in Carlos Blanco's group on direct probes of physics beyond the Standard Model, including new dark-matter detection methods, sub-GeV dark matter and astrophysical searches. PhD in physics, astronomy or a related field required; no citizenship limit stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33582",
-  "unv": "Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "nfit": "Medium",
-  "checked": "2026-12-28",
-  "added": "2026-12-03",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "psu-redwing-mocvd-2d-tmd-postdocs",
@@ -13881,8 +13835,8 @@
   "f": "SCE Sami Shamoon College of Engineering, Physics Unit",
   "c": "Group postdoc",
   "s": "open",
-  "d": "2027-01-01",
-  "dt": "Jan 1, 2027 (per INSPIRE)",
+  "d": "2027-02-01",
+  "dt": "Feb 1, 2027 (per INSPIRE; extended from Jan 1)",
   "a": "About $2,800 per month",
   "e": "Postdoc (PhD positions also offered) in the mathematical foundations of quantum mechanics, hyper-entangled states, mathematical physics or high-energy QCD. Apply by email with CV and publication list; no citizenship limit is stated.",
   "u": "https://inspirehep.net/jobs/3220857",
@@ -13892,7 +13846,7 @@
   "pt": "group",
   "region": "International",
   "nfit": "Low",
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "added": "2026-11-03",
   "stages": [
    "pd"
@@ -14659,29 +14613,6 @@
    "pd"
   ],
   "d": null
- },
- {
-  "id": "syracuse-simons-physics-of-learning-postdoc",
-  "n": "Syracuse University: Simons Postdoc in the Physics of Learning and Neural Computation (Maloney group)",
-  "f": "Syracuse University, Institute for Quantum and Information Sciences (Alexander Maloney)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "AJO application deadline Jan 1, 2027; start Sep 2027 (flexible)",
-  "a": "Flexible start; salary not stated",
-  "e": "Postdoc in the Simons Collaboration on the Physics of Learning and Neural Computation, applying field theory, random matrix theory and statistical mechanics to neural networks. Open to physicists with or without a machine-learning background; no citizenship limits stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33274",
-  "unv": "Salary and appointment length not stated. The ad no longer mentions the Dec 1, 2026 review start or open-until-filled wording.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-10-29",
-  "stages": [
-   "pd"
-  ]
  },
  {
   "id": "syracuse-theoretical-physics-postdocs-2027",
@@ -16286,28 +16217,6 @@
   "nfit": "Low",
   "checked": "2026-11-14",
   "added": "2026-11-14",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "ucla-cs-ai-quantum-computing-postdoc",
-  "n": "UCLA Computer Science: Postdoctoral Scholar in AI and Quantum Computing (Cong and Sun)",
-  "f": "University of California, Los Angeles, Computer Science Department",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "Apply by Jan 1, 2027 (AJO); start Winter Quarter 2027",
-  "a": "About $75K, may be adjusted by experience; 2-3 years",
-  "e": "Postdoc with Jason Cong and Yizhou Sun on AI methods for quantum error-correction decoding (including qLDPC codes), noise prediction and quantum algorithms on early fault-tolerant hardware. Open to AI researchers moving into quantum computing and to quantum researchers developing AI methods.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33275",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "US",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-10-30",
   "stages": [
    "pd"
   ]
@@ -18337,29 +18246,6 @@
   "nfit": "Medium",
   "checked": "2026-12-28",
   "added": "2026-09-30",
-  "stages": [
-   "pd"
-  ]
- },
- {
-  "id": "yonsei-string-theory-postdoc-lee",
-  "n": "Yonsei University: Postdoctoral Research Associate (String Theory Group)",
-  "f": "Yonsei University, Department of Physics, String Theory Group (Seung-Joo Lee)",
-  "c": "Group postdoc",
-  "s": "open",
-  "d": "2027-01-01",
-  "dt": "AJO deadline Jan 1, 2027; applications received by Dec 31, 2026 get priority",
-  "a": "2 years from Sep 1, 2027, possible 1-year extension; salary not stated",
-  "e": "One or more postdoctoral positions in string theory and quantum field theory in Seoul, with freedom to pursue independent projects. No citizenship limit stated.",
-  "u": "https://academicjobsonline.org/ajo/jobs/33606",
-  "unv": "Salary not stated.",
-  "us": false,
-  "nom": false,
-  "pt": "group",
-  "region": "International",
-  "nfit": "Low",
-  "checked": "2026-12-28",
-  "added": "2026-12-05",
   "stages": [
    "pd"
   ]
